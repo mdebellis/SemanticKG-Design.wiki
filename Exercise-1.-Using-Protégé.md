@@ -1,0 +1,1 @@
+This exercise goes into detail on how to use Protégé. 
