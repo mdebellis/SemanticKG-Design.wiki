@@ -54,7 +54,11 @@ Alternatively, you can clone the full GitHub repo using Git if you're comfortabl
 - Under that there is another sub-heading: ** * Import RDF**
 - There are three links under that. Choose the first one: **From an uploaded file**
 - That should take you to a new page for loading files. Click on the grey box that says **Choose Files**
-- Navigate to where you saved the People Ontology file and select it. Use the pulldown menu to change "AutoSelect" to "Turtle"
+- Navigate to where you saved the People Ontology file and select it. Use the pulldown menu to change "AutoSelect" to "Turtle" Your screen should look like:
+
+![LoadPeople](https://github.com/user-attachments/assets/3e8cc63e-a622-460a-8fa1-3e49c54e6acb)
+
+
 - Click on the grey **OK** button in the lower right corner.
 - You should go back to the Web View, only now it should say **Repository People — 1,246 statements** at the top.
 
@@ -63,7 +67,10 @@ Alternatively, you can clone the full GitHub repo using Git if you're comfortabl
 
 7. Scroll down to the last group of menu options on the left under **Repository Control**
 - There is a long list of links under that. Toward the bottom click on the link that says  Materialize Entailed Triples
-- Select that link. Use shift-<Left Click> to select every option. Click on the little checkbox as well. Then click OK. 
+- Select that link. Use shift-<Left Click> to select every option. Click on the little checkbox as well. Then click OK
+. Your screen should look like:
+![RunMaterializer](https://github.com/user-attachments/assets/4fa15e26-4654-4a32-8c57-261edfdfae05)
+
 - You should see a message like: "2392 materialized triples added". 
 
 ## 🧠 Step 4: Launch Gruff (Run and Visualize SPARQL Queries)
@@ -79,4 +86,5 @@ Alternatively, you can clone the full GitHub repo using Git if you're comfortabl
 
 ---
 
-That’s it! You’ve loaded the ontology, materialized inferred data, and opened up the full power of SPARQL through Gruff.
+That’s it! You’ve loaded the ontology, materialized inferred data, and opened up the full power of SPARQL through Gruff. To do that, go to the next exercise:
+[Executing and Visualizing Queries in Gruff](https://github.com/mdebellis/SemanticKG-Design/wiki/Exploring-SPARQL-Queries-in-Gruff)
