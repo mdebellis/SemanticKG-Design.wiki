@@ -8,4 +8,4 @@ Exercise 2. [Installing AllegroGraph with Docker on Mac OS](https://github.com/m
 
 Exercise 3. [Installing AllegroGraph With Docker on Windows OS](https://github.com/mdebellis/SemanticKG-Design/wiki/AllegroGraph-with-Docker-(on-Windows))
 
-Exercise 4. [Loading the People Ontology Into AllegroGraph](https://github.com/mdebellis/SemanticKG-Design/wiki/Loading-the-People-Ontology-into-AllegroGraph)
+Exercise 4. [Load the People Ontology (Traditional WebView)](https://github.com/mdebellis/SemanticKG-Design/wiki/Loading-the-People-Ontology-in-AllegroGraph-(Traditional-Web-View))
