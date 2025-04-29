@@ -72,7 +72,7 @@ WHERE {:Albert_Einstein !rdf:type ?o}
 ---
 
 🧩 **Why this matters:**  
-Even in a small ontology like the People Ontology, the class hierarchy (e.g., `Person → Adult → Man → Employee`) generates many type relationships. Excluding these gives you a clearer view of meaningful links. However, because of the way path operators work, while you can see the results in the results window below the query, you don't have anything that Gruff can create a graph for. 
+Even in a small ontology like the People Ontology, the class hierarchy (e.g., `Person → Adult → Man` and `Mammal → Human → Employee`) generates many type relationships. Excluding these gives you a clearer view of meaningful links. However, because of the way path operators work, while you can see the results in the results window below the query, you don't have anything that Gruff can create a graph for. 
 
 ---
 ### ➤ Step 5: List all of Einstein's Social Relations
