@@ -65,6 +65,8 @@ Alternatively, you can clone the full GitHub repo using Git if you're comfortabl
 - There is a long list of links under that. Toward the bottom click on the link that says  Materialize Entailed Triples
 - Select that link. Use shift-<Left Click> to select every option. Click on the little checkbox as well. Then click OK. 
 - You should see a message like: "2392 materialized triples added". 
+
+## 🧠 Step 4: Launch Gruff (Run and Visualize SPARQL Queries)
 - To the right on the top of the page you should see a heading: **Tools* Under that it should say: "Explore People using Gruff"
 - Click on the AllegroGraph icon below Tools. That should take you into Gruff.
 
