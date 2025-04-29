@@ -9,3 +9,5 @@ Exercise 2. [Installing AllegroGraph with Docker on Mac OS](https://github.com/m
 Exercise 3. [Installing AllegroGraph With Docker on Windows OS](https://github.com/mdebellis/SemanticKG-Design/wiki/AllegroGraph-with-Docker-(on-Windows))
 
 Exercise 4. [Load the People Ontology (Traditional WebView)](https://github.com/mdebellis/SemanticKG-Design/wiki/Loading-the-People-Ontology-in-AllegroGraph-(Traditional-Web-View))
+
+Exercise 5. [Executing and Visualizing Queries in Gruff](https://github.com/mdebellis/SemanticKG-Design/wiki/Exploring-SPARQL-Queries-in-Gruff)
