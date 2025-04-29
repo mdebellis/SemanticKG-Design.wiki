@@ -20,9 +20,7 @@ PREFIX rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
 PREFIX :     <http://michaeldebellis.com/people/>
 
 SELECT *
-WHERE {
-  :Albert_Einstein ?p :Kurt_Godel
-}
+WHERE {:Albert_Einstein ?p :Kurt_Godel}
 ```
 
 ✅ Click **Run Query** (the large button above the query box).
@@ -38,9 +36,7 @@ Replace the previous `SELECT` query with:
 
 ```
 SELECT *
-WHERE {
-  :Albert_Einstein ?p ?o
-}
+WHERE {:Albert_Einstein ?p ?o}
 ```
 
 (Keep the `PREFIX` statements from above.)
@@ -79,7 +75,7 @@ WHERE {:Albert_Einstein !rdf:type ?o}
 Even in a small ontology like the People Ontology, the class hierarchy (e.g., `Person → Adult → Man → Employee`) generates many type relationships. Excluding these gives you a clearer view of meaningful links. However, because of the way path operators work, while you can see the results in the results window below the query, you don't have anything that Gruff can create a graph for. 
 
 ---
-### ➤ Step 5: List all Social Relations that Einstein has
+### ➤ Step 5: List all of Einstein's Social Relations
 
 Now let's examine Einstein's social relations. Remember that :has_Social_Relationship is a super property so it is a great way to see all social relations such as spouse, friend, colleague, etc. 
 
@@ -112,4 +108,40 @@ That's a more interesting graph. You can also use Gruff in countless ways to exp
 3. Select As Subject (we want to see more triples that have Turing as their subject)
 5. Select **`has social relationship`**
 6. Select All
-That should add Alonzo Church and Claude Shannon to the graph. 
+That should add **Alonzo Church** and **Claude Shannon** to the graph.
+--- 
+### ➤ Step 6: Nodes Connected to Einstein's Social Relations
+Now let's look at all the connections to all of Einstein's social relations:
+1. Go back to:  
+**`View > Query View`**
+2. Replace the query with:
+
+```
+SELECT *
+WHERE {:Albert_Einstein :has_Social_Relationship ?person.
+       ?person :has_Social_Relationship ?person1;
+                ?p ?o.}
+```
+✅ Run the query again.
+🖼️ Click **Create Visual Graph**
+What you get is probably a big mess because there are lots of blank (anon) nodes and also literals (simple data types like strings). To get a somewhat less messy (but still pretty busy) graph: 
+3. Go back to:  
+**`View > Query View`**
+4. Replace the query with:
+```
+SELECT *
+WHERE {:Albert_Einstein :has_Social_Relationship ?person.
+       ?person :has_Social_Relationship ?person1;
+                ?p ?o. 
+       FILTER (isIRI(?o))}
+```
+✅ Run the query again.
+🖼️ Click **Create Visual Graph**
+That's still a mess but there is a lot less uninteresting info. To get a more readable view, select the following from the top level Gruff menu:
+**`Display> Display a recently selected node`**
+That should bring up a big menu with Einstein somewhere near the top. 
+🖼️ Click on **Albert Einstein** from the menu. That makes Einstein the currently selected node, again from the top level menu do:
+**`Layout> Do tree layout from selected node`**
+You should now see a big (but shallow) tree showing all the connections from Einstein in a way that is now readable. 
+
+
