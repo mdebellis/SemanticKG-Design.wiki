@@ -32,7 +32,7 @@ http://localhost:10035/
 
 ### Option A: Download the File
 1. Go to the ontology on GitHub:  
-[[People_Ontology.ttl](https://github.com/mdebellis/SemanticKG-Design/blob/main/ontologies/People_Ontology.ttl)](https://github.com/mdebellis/SemanticKG-Design/blob/main/ontologies/People_Ontology.ttl)
+[People_Ontology.ttl](https://github.com/mdebellis/SemanticKG-Design/blob/main/ontologies/People_Ontology.ttl)](https://github.com/mdebellis/SemanticKG-Design/blob/main/ontologies/People_Ontology.ttl)
 
 2. Click **Raw**, then right-click and choose **Save As…**
 
