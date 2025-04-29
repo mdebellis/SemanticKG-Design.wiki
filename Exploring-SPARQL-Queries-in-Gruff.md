@@ -106,3 +106,10 @@ WHERE {:Albert_Einstein :has_Social_Relationship ?person.
        ?person :has_Social_Relationship ?person1.}
 ```
 🖼️ Click **Create Visual Graph**
+That's a more interesting graph. You can also use Gruff in countless ways to expand this graph. Here is one way: 
+1. Click right on Alan Turing. 
+2. Select the first of the many pop-up menus: Display Linked Nodes from Menu
+3. Select As Subject (we want to see more triples that have Turing as their subject)
+5. Select **`has social relationship`**
+6. Select All
+That should add Alonzo Church and Claude Shannon to the graph. 
