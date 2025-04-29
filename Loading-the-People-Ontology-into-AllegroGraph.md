@@ -32,7 +32,6 @@ http://localhost:10035
 4. In the form that appears:
 - **Repository Name**: `People`
 - ⚠️ **Do NOT check** the box for “RDF* Semantics”
-- Click **`Create and Open`**
 
 5. The left-hand **Repository** menu should now be enabled.
 
