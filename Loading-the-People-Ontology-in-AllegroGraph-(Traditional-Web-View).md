@@ -3,7 +3,7 @@
 This page walks you through how to:
 
 1. Create a repository in AllegroGraph
-2. Load the [[People Ontology](https://github.com/mdebellis/SemanticKG-Design/blob/main/ontologies/People_Ontology.ttl)](https://github.com/mdebellis/SemanticKG-Design/blob/main/ontologies/People_Ontology.ttl)
+2. Load the [People Ontology](https://github.com/mdebellis/SemanticKG-Design/blob/main/ontologies/People_Ontology.ttl)(https://github.com/mdebellis/SemanticKG-Design/blob/main/ontologies/People_Ontology.ttl)
 3. Run the Materializer reasoner
 4. Launch Gruff for advanced SPARQL exploration
 
