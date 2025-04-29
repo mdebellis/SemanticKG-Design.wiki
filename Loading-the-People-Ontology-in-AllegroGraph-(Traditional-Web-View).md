@@ -42,13 +42,13 @@ http://localhost:10035/
 Alternatively, you can clone the full GitHub repo using Git if you're comfortable with that.
 ### Upload to AllegroGraph
 
-3. There are a list of menu options on the left side of the screen, click **`Traditional Web View`** This should be the last option on the bottom.
+4. There are a list of menu options on the left side of the screen, click **`Traditional Web View`** This should be the last option on the bottom.
 
-4. In the form that appears:
+5. In the form that appears:
 - **Create New Repository**: `People`
 - Click on the grey **Create** button.
 
-5. That should take you to a screen with the heading **Repository People — 0 statements**
+6. That should take you to a screen with the heading **Repository People — 0 statements**
 
 - Under that heading there should be a sub-heading: **Load and Delete Data**
 - Under that there is another sub-heading: ** * Import RDF**
@@ -61,14 +61,14 @@ Alternatively, you can clone the full GitHub repo using Git if you're comfortabl
 ---
 ## 🧠 Step 3: Run the Materializer (Enable Reasoning)
 
-6. Scroll down to the last group of menu options on the left under **Repository Control**
+7. Scroll down to the last group of menu options on the left under **Repository Control**
 - There is a long list of links under that. Toward the bottom click on the link that says  Materialize Entailed Triples
 - Select that link. Use shift-<Left Click> to select every option. Click on the little checkbox as well. Then click OK. 
 - You should see a message like: "2392 materialized triples added". 
 - To the right on the top of the page you should see a heading: **Tools* Under that it should say: "Explore People using Gruff"
 - Click on the AllegroGraph icon below Tools. That should take you into Gruff.
 
-7. In Gruff, you can:
+8. In Gruff, you can:
 - Explore classes and individuals visually
 - Write and run **advanced SPARQL queries** (e.g., `CONSTRUCT`, `INSERT`, transitive paths)
 - Query both explicit and inferred triples
