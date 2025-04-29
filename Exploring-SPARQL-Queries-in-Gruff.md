@@ -56,7 +56,7 @@ WHERE {:Albert_Einstein ?p ?o}
 To avoid clutter from subclass/type links and focus on other relationships, try this:
 
 1. Return to the **Query View**  
-   (**`View > Query View`**)
+   **`View > Query View`**
 
 2. Replace the query with:
 
@@ -80,7 +80,7 @@ Even in a small ontology like the People Ontology, the class hierarchy (e.g., `P
 Now let's examine Einstein's social relations. Remember that :has_Social_Relationship is a super property so it is a great way to see all social relations such as spouse, friend, colleague, etc. 
 
 1. Return to the **Query View**  
-   (**`View > Query View`**)
+   **`View > Query View`**
 
 2. Replace the query with:
 
@@ -92,7 +92,7 @@ WHERE {:Albert_Einstein :has_Social_Relationship ?person}
 
 Still not a very interesting graph. Now let's get all of Einstein's social relations and all of their social relations:
 1. Return to the **Query View**  
-   (**`View > Query View`**)
+   **`View > Query View`**
 
 2. Replace the query with:
 
@@ -123,7 +123,9 @@ WHERE {:Albert_Einstein :has_Social_Relationship ?person.
                 ?p ?o.}
 ```
 ✅ Run the query again.
+
 🖼️ Click **Create Visual Graph**
+
 What you get is probably a big mess because there are lots of blank (anon) nodes and also literals (simple data types like strings). To get a somewhat less messy (but still pretty busy) graph: 
 3. Go back to:  
 **`View > Query View`**
@@ -136,12 +138,17 @@ WHERE {:Albert_Einstein :has_Social_Relationship ?person.
        FILTER (isIRI(?o))}
 ```
 ✅ Run the query again.
+
 🖼️ Click **Create Visual Graph**
+
 That's still a mess but there is a lot less uninteresting info. To get a more readable view, select the following from the top level Gruff menu:
 **`Display> Display a recently selected node`**
 That should bring up a big menu with Einstein somewhere near the top. 
-🖼️ Click on **Albert Einstein** from the menu. That makes Einstein the currently selected node, again from the top level menu do:
+
+🖼️ Click on **Albert Einstein** from the menu. 
+
+That makes Einstein the currently selected node, again from the top level menu do:
 **`Layout> Do tree layout from selected node`**
-You should now see a big (but shallow) tree showing all the connections from Einstein in a way that is now readable. 
+You should now see a big (but shallow) tree showing all the connections from Einstein that looks something like: 
 
-
+![EinsteinTreeGruff](https://github.com/user-attachments/assets/acb99a4a-7d92-43ad-9815-c3817ab539a5)
