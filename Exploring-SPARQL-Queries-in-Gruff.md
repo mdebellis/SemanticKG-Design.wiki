@@ -1,0 +1,108 @@
+# 🧠 Exploring SPARQL Queries in Gruff
+
+When you launch **Gruff**, it opens with a **Welcome Screen**. Your first step is to switch to the **Query View**, where you can enter SPARQL queries and interact with your ontology.
+
+### ➤ Step 1: Open the Query View  
+Go to:  
+**`View > Query View`**
+
+This opens the area where SPARQL queries can be written and executed.
+
+---
+
+### ➤ Step 2: Query Connections Between Einstein and Gödel  
+Delete the default query shown and paste the following:
+
+```
+PREFIX owl:  <http://www.w3.org/2002/07/owl#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX :     <http://michaeldebellis.com/people/>
+
+SELECT *
+WHERE {
+  :Albert_Einstein ?p :Kurt_Godel
+}
+```
+
+✅ Click **Run Query** (the large button above the query box).
+
+📄 This lists all predicates that connect **Einstein** to **Gödel**.  
+📉 The graph may not be visually interesting at this point, so let’s go further.
+
+---
+
+### ➤ Step 3: View All Connections from Einstein
+
+Replace the previous `SELECT` query with:
+
+```
+SELECT *
+WHERE {
+  :Albert_Einstein ?p ?o
+}
+```
+
+(Keep the `PREFIX` statements from above.)
+
+✅ Run the query again.
+
+📈 This gives you every node connected to Einstein—much more interesting!
+
+🖼️ To visualize it, click **Create Visual Graph** (first button above the query results).
+
+💡 **Tip:** Many `anon` nodes are **Anonymous Classes** created by OWL axioms.
+
+---
+
+### ➤ Step 4: Filter Out `rdf:type` Relationships
+
+To avoid clutter from subclass/type links and focus on other relationships, try this:
+
+1. Return to the **Query View**  
+   (**`View > Query View`**)
+
+2. Replace the query with:
+
+```
+SELECT *
+WHERE {:Albert_Einstein !rdf:type ?o}
+```
+
+(Again, leave the `PREFIX` statements as-is.)
+
+📌 This will show all connections **except** `rdf:type`, giving a cleaner result for visualization.
+
+---
+
+🧩 **Why this matters:**  
+Even in a small ontology like the People Ontology, the class hierarchy (e.g., `Person → Adult → Man → Employee`) generates many type relationships. Excluding these gives you a clearer view of meaningful links. However, because of the way path operators work, while you can see the results in the results window below the query, you don't have anything that Gruff can create a graph for. 
+
+---
+### ➤ Step 5: List all Social Relations that Einstein has
+
+Now let's examine Einstein's social relations. Remember that :has_Social_Relationship is a super property so it is a great way to see all social relations such as spouse, friend, colleague, etc. 
+
+1. Return to the **Query View**  
+   (**`View > Query View`**)
+
+2. Replace the query with:
+
+```
+SELECT *
+WHERE {:Albert_Einstein :has_Social_Relationship ?person}
+```
+🖼️ Again, to visualize it, click **Create Visual Graph**
+
+Still not a very interesting graph. Now let's get all of Einstein's social relations and all of their social relations:
+1. Return to the **Query View**  
+   (**`View > Query View`**)
+
+2. Replace the query with:
+
+```
+SELECT *
+WHERE {:Albert_Einstein :has_Social_Relationship ?person.
+       ?person :has_Social_Relationship ?person1.}
+```
+🖼️ Click **Create Visual Graph**
