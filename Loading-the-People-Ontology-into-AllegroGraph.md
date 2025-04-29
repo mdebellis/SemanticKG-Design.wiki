@@ -78,7 +78,7 @@ You should see a confirmation once the ontology has been imported successfully.
 2. In the Materializer screen:
 - Select **all available reasoning options** (OWL, RDFS++, etc.)
 - Enable **“Full inference”** (not just delta)
-- Optionally check **inverse properties** and **transitive closure** for richer reasoning
+- Check **inverse properties** and **transitive closure** for richer reasoning
 
 3. Click **Run Materializer**
 
