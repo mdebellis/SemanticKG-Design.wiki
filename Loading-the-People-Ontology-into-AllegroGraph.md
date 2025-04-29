@@ -63,7 +63,7 @@ Alternatively, you can clone the full GitHub repo using Git if you're comfortabl
 2. In the main panel under **Choose Action**, select:
 **“Import RDF from Uploaded File”**
 
-3. Use the **Browse** button to locate the `People_Ontology.ttl` file you downloaded.
+3. Click in the large dashed box that says: "Drag-N-Drop an RDF file or click here to select files." That will take you to the file finder for your OS. Navigate to the `People_Ontology.ttl` file you downloaded.
 
 4. Click **Upload**
 
