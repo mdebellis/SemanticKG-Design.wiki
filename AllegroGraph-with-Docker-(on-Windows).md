@@ -62,3 +62,6 @@ To restart it later:
 docker start agraph
 
 That’s it! 🎉
+
+Next, go to exercise 4: 
+[Loading the People Ontology](https://github.com/mdebellis/SemanticKG-Design/wiki/Loading-the-People-Ontology-in-AllegroGraph-(Traditional-Web-View))
