@@ -44,14 +44,14 @@ Alternatively, you can clone the full GitHub repo using Git if you're comfortabl
 
 4. There are a list of menu options on the left side of the screen, click **`Traditional Web View`** This should be the last option on the bottom.
 
-5. In the form that appears:
+5. In the form that appears fill in the following field:
 - **Create New Repository**: `People`
-- Click on the grey **Create** button.
+- Then click on the grey **Create** button.
 
 6. That should take you to a screen with the heading **Repository People — 0 statements**
 
 - Under that heading there should be a sub-heading: **Load and Delete Data**
-- Under that there is another sub-heading: ** * Import RDF**
+- Under that there is another sub-heading: **Import RDF**
 - There are three links under that. Choose the first one: **From an uploaded file**
 - That should take you to a new page for loading files. Click on the grey box that says **Choose Files**
 - Navigate to where you saved the People Ontology file and select it. Use the pulldown menu to change "AutoSelect" to "Turtle" Your screen should look like:
@@ -67,10 +67,11 @@ Alternatively, you can clone the full GitHub repo using Git if you're comfortabl
 
 7. Scroll down to the last group of menu options on the left under **Repository Control**
 - There is a long list of links under that. Toward the bottom click on the link that says  Materialize Entailed Triples
-- Select that link. Use shift-<Left Click> to select every option. Click on the little checkbox as well. Then click OK
+- Select that link. Use **shift-Left Click** to select every option. Click on the little checkbox as well. 
 . Your screen should look like:
 ![RunMaterializer](https://github.com/user-attachments/assets/4fa15e26-4654-4a32-8c57-261edfdfae05)
 
+- Then click **OK**
 - You should see a message like: "2392 materialized triples added". 
 
 ## 🧠 Step 4: Launch Gruff (Run and Visualize SPARQL Queries)
