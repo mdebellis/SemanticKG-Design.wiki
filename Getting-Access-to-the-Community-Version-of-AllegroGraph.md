@@ -14,7 +14,7 @@ That will take you to the login page for the AllegroGraph Cloud. Since you don't
 Then, go to exercise 2: 
 [Loading the People Ontology](https://github.com/mdebellis/SemanticKG-Design/wiki/Loading-the-People-Ontology-in-AllegroGraph-(Traditional-Web-View))
  
-If you want to use the Docker version instead, it takes a bit more effort.  Go to the following link and follow the directions: [AllegroGraph for Docker](https://franz.com/agraph/support/documentation/docker.html) 
+If you want to use the Docker version instead, it takes a bit more effort. The advantage is you won't get emails if your account is inactive. To use Docker, go to the following link and follow the directions: [AllegroGraph for Docker](https://franz.com/agraph/support/documentation/docker.html) 
 
 Then, go to exercise 2: 
 [Loading the People Ontology](https://github.com/mdebellis/SemanticKG-Design/wiki/Loading-the-People-Ontology-in-AllegroGraph-(Traditional-Web-View))
