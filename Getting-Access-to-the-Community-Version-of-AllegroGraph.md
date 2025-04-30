@@ -7,8 +7,8 @@ In order to have a full implementation of SPARQL and SHACL, you need another too
 The first option is the easiest. You can be up and running in a couple of minutes. The only drawback is if you don't login to your community cloud account in approximately 24 hours you will start to get emails saying your cloud account is inactive and will be deleted after a few days if you don't login. Using the Docker container option is a nice compromise. No annoying emails and almost as easy to use as the AllegroGraph cloud. The other two options require a bit more work so I won't discuss them. If you are technical enough to use one of those options then you don't need help in finding and using them anyway. 
 
 To log into the AllegroGraph cloud do the following: 
-> **Go to this link: [AllegroGraph Downloads](https://allegrograph.com/downloads/).**
->
+> **Go to this link: <a href="AllegroGraph Downloads" target="_blank" rel="noopener noreferrer">AllegroGraph Downloads</a>**
+
 > **Select the second option: AllegroGraph Cloud Login**
 
 That will take you to the login page for the AllegroGraph Cloud. Since you don't have an account select the `Don't have an account? Sign up.` option. Then create an account, login, and you are all set. 
