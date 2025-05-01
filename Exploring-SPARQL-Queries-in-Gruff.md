@@ -152,3 +152,5 @@ That makes Einstein the currently selected node, again from the top level menu d
 You should now see a big (but shallow) tree showing all the connections from Einstein that looks something like: 
 
 ![EinsteinTreeGruff](https://github.com/user-attachments/assets/acb99a4a-7d92-43ad-9815-c3817ab539a5)
+--- 
+If you wish continue with more SPARQL queries: Exercise 4. [SPARQL Queries that Show Interesting Gruff Graphs](https://github.com/mdebellis/SemanticKG-Design/wiki/Some-More-Interesting-Gruff-SPARQL-Queries)
