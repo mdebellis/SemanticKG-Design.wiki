@@ -38,7 +38,7 @@ Replace the previous `SELECT` query (as always, be sure to keep the PREFIX state
 
 ```
 SELECT *
-WHERE {?place1 :contains_transitive ?place2.}
+WHERE {?place1 :contains ?place2.}
 ```
 
 ✅ Run the query again.
@@ -60,7 +60,7 @@ WHERE {?place1 :contains_transitive ?place2.}
 
 ```
 SELECT *
-WHERE {?place1 :contains ?place2.}
+WHERE {?place1 :contains_Direct ?place2.}
 ```
 
 ✅ Run the query again.
