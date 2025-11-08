@@ -1,4 +1,5 @@
 # Additional Exercises 
+The AllegroGraph tool provides a free and powerful environment where you can have access to a complete SPARQL and SHACL implementation, as well as the Gruff visualization tool to help you visualize graphs associated with ontologies and SHACL constraints. 
 
 Exercise 1. [Getting Access to the Community Version of AllegroGraph](https://github.com/mdebellis/SemanticKG-Design/wiki/Getting-Access-to-the-Community-Version-of-AllegroGraph)
 
