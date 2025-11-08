@@ -1,4 +1,4 @@
-# Welcome to the SemanticKG-Design wiki!
+# Welcome to the Semantic Knowledge Graph Design wiki!
 
 This Wiki has additional detailed exercises to support the book:
 
