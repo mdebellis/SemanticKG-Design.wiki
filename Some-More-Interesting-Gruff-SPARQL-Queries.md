@@ -32,7 +32,7 @@ OPTIONAL {?person2 :has_Employer ?employer2}}
 
 ---
 
-### ➤ Step 3: View All Social Relations
+### ➤ Step 3: View Containment Relations
 
 Replace the previous `SELECT` query (as always, be sure to keep the PREFIX statements) with:
 
