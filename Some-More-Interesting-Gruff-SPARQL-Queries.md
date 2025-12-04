@@ -43,15 +43,15 @@ WHERE {?place1 :contains ?place2.}
 
 ✅ Run the query again.
 
-📈 This gives you what in math is called the "transitive closure" of the contains relation. E.g., the United Kingdom contains London, and Europe (the continent) contains England so Europe contains London.
+📈 This gives you what in math is called the "transitive closure" of the contains relation. E.g., the United Kingdom contains London, and Europe (the continent) contains England so because contains is a transitive property the reasoner infers that Europe contains London.
 
 🖼️ To visualize it, click **Create Visual Graph** (first button above the query results).
 
-💡 **Tip:** Don't try to make this graph look pretty. Just note that the reasoner has inferred all the containment relations, because containment can be a transitive relation. However, it makes for a messy graph and sometimes we don't want to see all the transitive inferences. Hence, a common ontology pattern is to have a non-transitive relation (in this case called contains) for the direct relations, and a transitive super property (in this case called contains_transitive) to get the transitive inferences. 
+💡 **Tip:** Don't try to make this graph look pretty. Just note that the reasoner has inferred all the containment relations, because containment is a transitive relation. However, it makes for a messy graph and sometimes we don't want to see all the transitive inferences, just the direct relations. We can use the + operator for that. 
 
 ---
 
-### ➤ Step 4: Let's use the non-transitive contains relation to get a more useful graph
+### ➤ Step 4: Let's use the + operator and a Filter to get a more useful graph
 
 1. Return to the **Query View**  
    **`View > Query View`**
@@ -59,13 +59,22 @@ WHERE {?place1 :contains ?place2.}
 2. Replace the query with:
 
 ```
-SELECT *
-WHERE {?place1 :contains_Direct ?place2.}
+CONSTRUCT {?x :contains ?y .}
+WHERE {
+  ?x :contains ?y .
+  # throw away non-minimal (indirect) edges
+  FILTER NOT EXISTS {
+    ?x :contains ?m .
+    ?m :contains+ ?y .}}
 ```
 
 ✅ Run the query again.
 
-📌 Now instead of all the inferred relations, you just see the direct containment relations.
+📌 Now instead of all the inferred relations, you just see the direct containment relations. The contains property is transitive, so when you display it directly in Gruff you see both the explicit links you asserted and all the inferred links the reasoner adds (e.g., if USA contains California, and California contains San_Francisco, Gruff will also show that USA contains San_Francisco). This query extracts only the direct containment edges by removing any ?x contains ?y pair that can be reached through a longer path.
+
+This works using the SPARQL property-path operator +. A path like :contains+ means “one or more steps along contains,” so it matches any multi-step chain such as x → m → y or x → m1 → m2 → y. The query keeps each asserted or inferred pair ?x contains ?y, but filters it out if there exists some ?m such that ?x contains ?m and ?m contains+ ?y. If such an intermediate node exists, the edge is indirect and removed.
+
+The result is a clean set of immediate containment relations, producing a Gruff visualization that matches the intuitive hierarchy—like the one in your screenshot—without turning off reasoning.
 
 ✅ Left click on the node for Earth to select it. 
 
