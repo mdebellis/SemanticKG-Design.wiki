@@ -6,6 +6,9 @@ The Stream Forge stories are short narrative scenarios used to motivate requirem
 
 These stories are not user stories or functional specifications. They are **design narratives** that explain *why* particular modeling choices, constraints, and metadata patterns are introduced.
 
+For an overview of the Stream Forge example and its role in the book, see:
+→ [[Stream-Forge]]
+
 ---
 
 ## How the Stories Are Used
@@ -36,7 +39,7 @@ This story focuses on the ingestion of content metadata from multiple source sys
 
 This story motivates the foundational domain concepts and identity strategies used throughout the example.
 
-→ *Link:* Publishing and Identity
+→ [[Stream-Forge-Publishing-and-Identity]]
 
 ---
 
@@ -52,7 +55,7 @@ This story explores how derived metrics (such as engagement or popularity) are p
 
 This story drives the explicit modeling of provenance and governance metadata.
 
-→ *Link:* Metric Provenance and Trust
+→ [[Stream-Forge-Metric-Provenance-and-Trust]]
 
 ---
 
@@ -68,7 +71,7 @@ This story examines how an AI assistant answers analytical questions using a sem
 
 This story motivates the integration of semantic knowledge graphs with retrieval-augmented generation (RAG).
 
-→ *Link:* Semantic Grounding for AI Responses
+→ [[Stream-Forge-Semantic-Grounding-for-AI-Responses]]
 
 ---
 
