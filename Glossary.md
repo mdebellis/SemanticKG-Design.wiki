@@ -69,7 +69,7 @@ a more detailed and technically oriented representation derived from a conceptua
 
 ## Domain-Driven Design (DDD)
 
-a software design approach that emphasizes modeling software systems around the core business domain and the concepts used by domain experts. DDD promotes the development of a shared, precise vocabulary (known as the ubiquitous language) that is consistently reflected in models, code, and documentation. By structuring systems around bounded contexts and aligning *technical design* with domain semantics, DDD aims to manage complexity, improve communication between technical and non-technical stakeholders, and support the long-term evolution of large, complex systems.
+Domain-Driven Design (DDD) is a software design approach that emphasizes modeling software systems around the core business domain and the concepts used by domain experts. DDD promotes the development of a shared, precise vocabulary (known as the ubiquitous language) that is consistently reflected in models, code, and documentation. By structuring systems around bounded contexts and aligning *technical design* with domain semantics, DDD aims to manage complexity, improve communication between technical and non-technical stakeholders, and support the long-term evolution of large, complex systems.
 
 ## Enrichment
 
