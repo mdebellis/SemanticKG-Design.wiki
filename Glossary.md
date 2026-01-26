@@ -43,6 +43,11 @@ A logical expression that defines a class. We call these axioms because in logic
 
 A rule-based system is 1) a collection of facts (a [*knowledge base*](#knowledge-base)) about the domain 2) a collection of rules and 3) an inference engine. The inference engine is the reasoning engine that executes the rules. There are two types of reasoning: [*forward chaining*](#forward-chaining) and backward chaining. Backward chaining starts from a goal or query and works backward, looking for rules whose consequents match the goal and then attempting to prove their antecedents. This approach is goal-driven and is commonly used when answering specific questions. Prolog is a widely used language that primarily uses backward chaining.
 
+## BFO (Basic Formal Ontology) 
+
+BFO is a top-level ontology that provides a small, domain-independent set of categories intended to support the consistent integration of more specialized ontologies. It distinguishes fundamental types of entities—such as continuants and occurrents—and provides high-level principles for modeling objects, processes, qualities, and relations in a logically rigorous way. BFO is widely used in scientific and biomedical ontology development and is a core ontology within the OBO Foundry ecosystem. In the context of Semantic Knowledge Graphs, BFO is sometimes adopted as an upper ontology to promote interoperability and modeling discipline, though its abstract nature can make it less suitable for direct use in application-oriented or enterprise-focused semantic systems without additional adaptation.
+
+
 ## Bounded Context
 
 a concept from [*Domain-Driven Design (DDD)*](#domain-driven-design-ddd) that defines a clear boundary within which a particular domain model, vocabulary, and set of assumptions are valid and consistently used. Within a bounded context, terms have precise meanings and models are internally coherent, while the same terms may have different meanings in other contexts. By explicitly defining these boundaries, bounded contexts reduce ambiguity, limit coupling between systems, and enable teams to evolve models independently while integrating with other contexts through well-defined interfaces or translation mechanisms.
