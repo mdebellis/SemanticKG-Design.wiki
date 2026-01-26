@@ -10,3 +10,5 @@ We have sample documents from the fictitious company Stream Forge:
 We also have a page for knowledge graphs that are so large they would be problematic if saves as normal GitHub files:
 
 [Large Example Knowledge Graphs](https://github.com/mdebellis/SemanticKG-Design/wiki/Large-Files)
+
+[Hypertext Glossary](https://github.com/mdebellis/SemanticKG-Design/wiki/Glossary)
