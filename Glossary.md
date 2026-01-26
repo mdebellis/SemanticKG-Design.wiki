@@ -41,7 +41,7 @@ A logical expression that defines a class. We call these axioms because in logic
 
 ## Backward Chaining
 
-A rule-based system is 1) a collection of facts (a [*knowledge base*](#knowledge-base)) about the domain 2) a collection of rules and 3) an inference engine. The inference engine is the reasoning engine that executes the rules. There are two types of reasoning: [*forward chaining*](#forward-chaining) and backward chaining. Backward chaining starts from a goal or query and works backward, looking for rules whose consequents match the goal and then attempting to prove their antecedents. This approach is goal-driven and is commonly used when answering specific questions. [*Prolog](Prolog) is a widely used language that primarily uses backward chaining.
+A rule-based system is 1) a collection of facts (a [*knowledge base*](#knowledge-base)) about the domain 2) a collection of rules and 3) an inference engine. The inference engine is the reasoning engine that executes the rules. There are two types of reasoning: [*forward chaining*](#forward-chaining) and backward chaining. Backward chaining starts from a goal or query and works backward, looking for rules whose consequents match the goal and then attempting to prove their antecedents. This approach is goal-driven and is commonly used when answering specific questions. [*Prolog*](Prolog) is a widely used language that primarily uses backward chaining.
 
 ## BFO (Basic Formal Ontology) 
 
@@ -168,9 +168,9 @@ A significant process, such as “Design Core Ontology Structure” that will of
 
 A short (2-5 letter) indicator preceding a name with a colon (e.g., owl:Thing). A way of defining a namespace so that IRIs can have the same name but be different objects. Also, allows us to refer to IRIs with short names rather than having to enter the entire IRI.
 
-##Prolog (Programming in Logic) 
+## Prolog 
 
-Prolog is a declarative programming language based on formal logic, in which programs are expressed as facts and rules and computation is performed through logical inference. Rather than specifying control flow explicitly, Prolog answers queries by applying unification and backtracking to determine whether goals can be satisfied by the defined rules. Prolog has historically been used in artificial intelligence and expert systems. In the context of Semantic Knowledge Graphs, Prolog illustrates a rule-based reasoning approach that contrasts with ontology-based reasoning in OWL, which restricts expressiveness to ensure decidability and predictable reasoning behavior.
+Prolog (Programming in Logic) is a declarative programming language based on formal logic, in which programs are expressed as facts and rules and computation is performed through logical inference. Rather than specifying control flow explicitly, Prolog answers queries by applying unification and backtracking to determine whether goals can be satisfied by the defined rules. Prolog has historically been used in artificial intelligence and expert systems. In the context of Semantic Knowledge Graphs, Prolog illustrates a rule-based reasoning approach that contrasts with ontology-based reasoning in OWL, which restricts expressiveness to ensure decidability and predictable reasoning behavior.
 
 ## Property
 
