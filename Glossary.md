@@ -6,9 +6,34 @@ The following collects definitions for the most common terms used in this book i
 
 The individuals in a [*Semantic Knowledge Graph*](#semantic-knowledge-graph). Instances of *classes* with [*property*](#property) values that point to other individuals as well as simple datatypes. Analogous to rows in a relational database and instances in Object-Oriented Programming. The A is for assertions and stands for the various specific property values for each instance.
 
-## Annotation Property
+## ACID. 
+
+ACID is an acronym that describes four key properties of reliable database transactions: Atomicity, Consistency, Isolation, and Durability. Atomicity ensures that a transaction is treated as a single unit that either fully succeeds or fully fails; Consistency guarantees that transactions move the system from one valid state to another according to defined rules; Isolation ensures that concurrent transactions do not interfere with one another; and Durability ensures that once a transaction is committed, its effects persist even in the event of system failure. ACID properties are foundational to relational database systems and transactional workloads. In the context of Semantic Knowledge Graphs and distributed data architectures, strict ACID guarantees are sometimes relaxed or complemented with other consistency models to support scalability, federation, and streaming data integration.
+
+## Agile Methods. 
+
+Agile Methods are a family of iterative and incremental approaches to software and data-system development that emphasize collaboration, adaptability, and continuous delivery of value. Rather than relying on fixed, upfront specifications, agile methods prioritize short development cycles, frequent feedback, and the ability to respond to changing requirements. Common principles include close stakeholder involvement, working solutions over exhaustive documentation, and continuous improvement. In the context of Semantic Knowledge Graphs, agile methods support the gradual evolution of models and data—allowing ontologies, metadata, and integrations to mature incrementally as understanding of the domain improves.
+
+## AllegroGraph. 
+
+AllegroGraph is a commercial graph database and triplestore optimized for storing, querying, and reasoning over large-scale Semantic Knowledge Graphs. Developed by Franz Inc., it provides native support for RDF, RDFS, OWL, and SPARQL, along with scalable reasoning, geospatial and temporal features, full-text search, and integration with programming languages such as Python and Java. AllegroGraph is designed to support enterprise-grade semantic applications, including data integration, governance, analytics, and knowledge-driven AI. In practice, it is often used as the core persistence and reasoning engine for production semantic systems.
+Amazon Neptune. Amazon Neptune is a fully managed cloud graph database service provided by Amazon Web Services that supports both RDF-based Semantic Knowledge Graphs and labeled property graphs. It offers native support for RDF and SPARQL, as well as property-graph models queried with Gremlin, and is designed for scalability, high availability, and integration with other AWS services. Amazon Neptune is commonly used to deploy graph applications without managing underlying infrastructure. In the context of Semantic Knowledge Graphs, Neptune can function as a hosted triplestore, though its reasoning and semantic capabilities are more limited than those of specialized semantic graph platforms.
+
+## Annotation Property. 
 
 An annotation [*property*](#property) is a property used to attach human-readable or descriptive metadata to ontology elements rather than to define domain semantics. Annotation properties are commonly used for labels, definitions, comments, and documentation, and they do not participate directly in logical reasoning or inference. Unlike *datatype* or *object properties*, annotation properties can be defined for entities other than Individuals which is why they are primarily used for [*metadata*](#metadata) about an *ontology*.
+
+## Apache Hadoop. 
+
+Hadoop is an open-source framework for distributed storage and processing of large-scale datasets across clusters of commodity hardware. It is best known for the Hadoop Distributed File System (HDFS), which provides fault-tolerant storage, and for batch-processing models such as MapReduce. Developed under the Apache Software Foundation, Hadoop was a foundational technology for early big-data architectures. In the context of Semantic Knowledge Graphs, Hadoop is often part of legacy or hybrid data platforms, where semantic models and metadata layers are introduced to impose structure, meaning, and governance over data stored and processed in large-scale distributed systems.
+
+## Apache Jena. 
+
+Apache Jena is an open-source framework for building Semantic Web and Semantic Knowledge Graph applications in Java. It provides APIs and tools for working with RDF graphs, ontologies expressed in OWL, and SPARQL queries and updates. Apache Jena includes components for in-memory and persistent storage, reasoning, inference, and dataset management, as well as the Fuseki SPARQL server for deploying RDF data as web-accessible services. Developed under the Apache Software Foundation, Apache Jena is widely used for prototyping and implementing semantic systems, particularly where tight integration with Java applications is required.
+
+## Apache Kafka. 
+
+Kafka is a distributed event-streaming platform used to publish, store, and process streams of records in a scalable and fault-tolerant manner. Originally developed for high-throughput messaging, Kafka is widely used to support real-time data pipelines, event-driven architectures, and streaming analytics. Data is organized into topics, partitioned for scalability, and consumed by independent applications at their own pace. Developed under the Apache Software Foundation, Kafka plays a central role in modern data architectures. In the context of Semantic Knowledge Graphs, Kafka is often used to ingest events and operational data into semantic pipelines, where streaming data can be enriched with metadata, validated, and integrated with knowledge graphs in near real time.
 
 ## Axiom
 
