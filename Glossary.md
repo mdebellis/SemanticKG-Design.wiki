@@ -351,9 +351,21 @@ The Semantic Web is a vision and set of standards for extending the Web from a c
 
 Semantics refers to the meaning of symbols, terms, and structures in a model, independent of how they are stored or processed computationally. In information systems, semantics defines what data represents and how different elements should be interpreted and related to one another. In the context of Semantic Knowledge Graphs, semantics is made explicit through formal models—such as ontologies defined in OWL—that assign precise, shared meaning to classes, properties, and relationships. This explicit semantics enables consistent interpretation across systems, supports automated reasoning, and distinguishes semantic models from approaches in which meaning is implicit or application-specific.
 
+## Set Theory
+
+Set Theory is a foundational branch of mathematics concerned with the study of collections of objects, called sets, and the relationships among them, such as membership, subset, union, and intersection. It provides a formal framework for defining classes of things and reasoning about how those classes relate to one another. In the context of Semantic Knowledge Graphs, set-theoretic ideas underpin core modeling concepts such as class membership, subclass relationships, and intersections or unions of classes. Together with logic, set theory contributes to the formal semantics of ontology languages like OWL, helping to precisely define the meaning of classes and their relationships.
+
 ## SHACL
 
 Shapes Constraint Language. A W3C standard to define data integrity constraints and to analyze knowledge graphs and report where they violate integrity constraints.
+
+## Sharding
+
+Sharding is a data-partitioning technique in which a large dataset is divided into smaller, independent subsets—called shards—that are distributed across multiple machines or storage units. Each shard contains a portion of the overall data, allowing systems to scale horizontally by spreading storage and query load. Sharding improves performance and scalability but introduces additional complexity in query processing, consistency, and transaction management. In the context of Semantic Knowledge Graphs, sharding is used to support large-scale graphs, though it can complicate reasoning and global queries that rely on relationships spanning multiple shards.
+
+## SNOMED CT
+
+SNOMED CT (Systematized Nomenclature of Medicine—Clinical Terms) is a comprehensive, standardized clinical terminology used to represent medical concepts such as diseases, procedures, findings, and medications in a consistent, machine-readable form. Maintained by SNOMED International, SNOMED CT provides unique identifiers, preferred terms, synonyms, and formally defined relationships among concepts. It is widely used in electronic health records and clinical decision-support systems to enable interoperability, precise data capture, and analytics. In the context of Semantic Knowledge Graphs, SNOMED CT is often integrated as a controlled vocabulary or terminology layer and may be aligned with ontologies to support reasoning, mapping, and cross-system semantic integration.
 
 ## SPARQL
 
@@ -362,6 +374,14 @@ SPARQL Protocol and RDF Query Language. A W3C standard graph query language to q
 ## Sprint
 
 Agile term for a short, time-boxed period (2–3 weeks).
+
+## SQL (Structured Query Language)
+
+SQL (Structured Query Language) is a standardized language used to define, query, and manipulate data stored in relational database systems. It is based on a tabular data model with predefined schemas consisting of tables, rows, and columns, and supports operations such as selection, projection, joins, aggregation, and updates. SQL excels at expressing set-based queries over structured data and is widely used for transactional and analytical workloads. In contrast to Semantic Knowledge Graph approaches, SQL schemas encode meaning implicitly in table design and constraints, whereas semantic systems make meaning explicit through formal models and ontologies that support interoperability and reasoning beyond a single database schema.
+
+## Stardog
+
+Stardog is a commercial graph database and knowledge-graph platform designed for building, querying, and reasoning over Semantic Knowledge Graphs at enterprise scale. Developed by Stardog, it supports RDF, OWL, and SPARQL, and provides integrated reasoning, data validation, full-text search, and data virtualization across heterogeneous sources. Stardog is commonly used to integrate enterprise data, enforce governance policies, and support advanced analytics and AI-driven applications. In the context of Semantic Knowledge Graphs, it serves as a combined storage, reasoning, and access layer for deploying ontology-based systems in production environments.
 
 ## Story
 
@@ -375,13 +395,30 @@ A model to map OWL entities to a text description that can be saved in a file. T
 
 Semantic Web Rule Language. A very powerful forward chaining rule language that is an extension of OWL. Some concepts that can’t be modeled in OWL can be modeled in SWRL. The classic example is modeling the concept of an uncle or aunt.
 
+## Taxonomy
+
+A Taxonomy is a structured classification system that organizes concepts into a hierarchy based on broader–narrower (parent–child) relationships. It provides a controlled vocabulary that supports consistent labeling, categorization, and navigation of information. Taxonomies are typically simpler than ontologies, focusing on hierarchical structure rather than rich semantics or formal logic. In the context of Semantic Knowledge Graphs, taxonomies are often implemented using standards such as SKOS and may serve as an entry point to more expressive models, evolving over time into ontologies as additional relationships, constraints, and axioms are introduced.
+
 ## TBox
 
 The conceptual level of a Semantic Knowledge Graph. The classes, properties, axioms, and rules. The T stands for Terminology because this level defines the terminology of a domain rather than the specific data in the domain.
 
+## TopQuadrant
+
+TopQuadrant is a commercial provider of enterprise semantic-technology tools focused on ontology modeling, data governance, and Semantic Knowledge Graph management. The company develops platforms that support OWL- and SHACL-based modeling, metadata management, data integration, and policy-driven governance for large organizations. TopQuadrant’s tools are commonly used in regulated and data-intensive domains to establish shared semantic models and enforce standards across distributed systems. In the context of Semantic Knowledge Graphs, TopQuadrant is known for emphasizing model-driven governance and standards-based approaches to managing meaning, quality, and compliance at scale.
+
 ## Transformation
 
 A SPARQL query or other tool that matches a pattern in the knowledge graph and transforms it into another pattern. E.g., find all English labels and generate Spanish labels with the equivalent meaning.
+
+## Triplestore
+
+A Triplestore is a specialized database designed to store, manage, and query RDF data represented as subject–predicate–object triples. It provides native support for Semantic Web standards such as RDF, RDFS, OWL, and SPARQL, enabling both data storage and semantic reasoning over graph-structured data. Triplestores are optimized for handling large, interconnected datasets and for answering complex graph queries that may involve inference based on ontological rules. In the context of Semantic Knowledge Graphs, a triplestore serves as the core persistence and query engine, supporting both explicit facts and implicit knowledge derived through reasoning.
+
+## Unit Test
+
+A Unit Test is an automated test that verifies the correct behavior of a small, isolated piece of software—typically a single function, method, or class—under controlled conditions. Unit tests check that given inputs produce expected outputs and that edge cases and error conditions are handled correctly. They are designed to be fast, repeatable, and independent of external systems such as databases or networks, enabling frequent execution during development and continuous integration. In the context of Semantic Knowledge Graph systems, unit testing often complements semantic validation: application code is tested with unit tests, while ontologies and graph data are tested using reasoners, SHACL constraints, and SPARQL-based regression tests to ensure model and data quality as they evolve.
+
 
 ## URI (Uniform Resource Identifier)
 
@@ -391,6 +428,10 @@ a standardized identifier used to uniquely identify resources on the Web. A URI 
 
 a specific type of *IRI* that identifies a resource by describing both its location and the protocol used to access it. A URL typically includes a scheme such as http, https, or ftp, followed by a network address and optional path, query, or fragment components, allowing software to retrieve the identified resource. While all URLs are IRIs, not all IRIs are URLs, since some IRIs serve only as names without implying a retrievable location.
 
+## Vertical Scaling
+
+Vertical Scaling (also called scale up) is an approach to increasing system capacity by adding more resources—such as CPU, memory, or storage—to a single machine rather than distributing the workload across multiple machines. This method is simple to implement and can improve performance for workloads that benefit from shared memory or tight coupling. However, vertical scaling has practical limits based on hardware constraints and can introduce single points of failure. In the context of data platforms and Semantic Knowledge Graphs, vertical scaling is often used in early stages or for reasoning-intensive workloads, but it is typically complemented or replaced by horizontal scaling as systems grow in size and complexity.
+
 ## Vocabulary
 
 An ontology designed to be reusable, ideally curated by some professional organization. E.g., *Simple Knowledge Organization System (SKOS), Dublin Core, Gist, FINBO*. There are three kinds of ontology vocabularies: 1) *Upper Models* are ontologies designed to serve as a common starting point for all ontologies in an organization or community. Example upper models are the Basic Formal Ontology (BFO)  and the Simple Upper Level Ontology (SULO)  2) Technical or horizontal vocabularies define models for technical domains that span domains such as PROV for data provenance. 3) Domain or vertical ontologies define reusable models for a domain or industry. Examples are SNOMED for Healthcare and FIBO for financial services.
@@ -398,3 +439,7 @@ An ontology designed to be reusable, ideally curated by some professional organi
 ## W3C (World Wide Web Consortium)
 
 the international standards organization responsible for developing and maintaining the core technical standards of the Web. Founded by Tim Berners-Lee, the W3C brings together industry, academic, and public-sector members to create open, consensus-based specifications such as *HTML, RDF, OWL*, and [*SPARQL*](#sparql). Its mission is to ensure the long-term growth and interoperability of the Web by defining standards that promote openness, accessibility, and compatibility across platforms, tools, and organizations.
+
+## Waterfall Model
+
+The Waterfall Model is a linear, sequential approach to system development in which work progresses through fixed phases—such as requirements, design, implementation, testing, and deployment—each of which must be completed before the next begins. This model emphasizes upfront specification and comprehensive documentation, with limited opportunity to revisit earlier decisions once a phase is complete. While the waterfall model can be effective in stable, well-understood domains, it is often ill-suited to complex or evolving data and semantic systems. In the context of Semantic Knowledge Graphs, the waterfall approach contrasts with iterative methods, as semantic models typically benefit from incremental refinement as domain understanding and data sources evolve.
