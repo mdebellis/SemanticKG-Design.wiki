@@ -19,6 +19,10 @@ Agile Methods are a family of iterative and incremental approaches to software a
 AllegroGraph is a commercial graph database and triplestore optimized for storing, querying, and reasoning over large-scale Semantic Knowledge Graphs. Developed by Franz Inc., it provides native support for RDF, RDFS, OWL, and SPARQL, along with scalable reasoning, geospatial and temporal features, full-text search, and integration with programming languages such as Python and Java. AllegroGraph is designed to support enterprise-grade semantic applications, including data integration, governance, analytics, and knowledge-driven AI. In practice, it is often used as the core persistence and reasoning engine for production semantic systems.
 Amazon Neptune. Amazon Neptune is a fully managed cloud graph database service provided by Amazon Web Services that supports both RDF-based Semantic Knowledge Graphs and labeled property graphs. It offers native support for RDF and SPARQL, as well as property-graph models queried with Gremlin, and is designed for scalability, high availability, and integration with other AWS services. Amazon Neptune is commonly used to deploy graph applications without managing underlying infrastructure. In the context of Semantic Knowledge Graphs, Neptune can function as a hosted triplestore, though its reasoning and semantic capabilities are more limited than those of specialized semantic graph platforms.
 
+## Amazon Neptune. 
+
+Amazon Neptune is a fully managed cloud graph database service provided by Amazon Web Services that supports both RDF-based Semantic Knowledge Graphs and labeled property graphs. It offers native support for RDF and SPARQL, as well as property-graph models queried with Gremlin, and is designed for scalability, high availability, and integration with other AWS services. Amazon Neptune is commonly used to deploy graph applications without managing underlying infrastructure. In the context of Semantic Knowledge Graphs, Neptune can function as a hosted triplestore, though its reasoning and semantic capabilities are more limited than those of specialized semantic graph platforms.
+
 ## Annotation Property. 
 
 An annotation [*property*](#property) is a property used to attach human-readable or descriptive metadata to ontology elements rather than to define domain semantics. Annotation properties are commonly used for labels, definitions, comments, and documentation, and they do not participate directly in logical reasoning or inference. Unlike *datatype* or *object properties*, annotation properties can be defined for entities other than Individuals which is why they are primarily used for [*metadata*](#metadata) about an *ontology*.
@@ -52,25 +56,78 @@ BFO is a top-level ontology that provides a small, domain-independent set of cat
 
 a concept from [*Domain-Driven Design (DDD)*](#domain-driven-design-ddd) that defines a clear boundary within which a particular domain model, vocabulary, and set of assumptions are valid and consistently used. Within a bounded context, terms have precise meanings and models are internally coherent, while the same terms may have different meanings in other contexts. By explicitly defining these boundaries, bounded contexts reduce ambiguity, limit coupling between systems, and enable teams to evolve models independently while integrating with other contexts through well-defined interfaces or translation mechanisms.
 
+## CAP Theorem. 
+
+The CAP Theorem states that a distributed data system cannot simultaneously guarantee Consistency, Availability, and Partition Tolerance; at most, it can fully satisfy two of the three at any given time. Consistency means all clients see the same data at the same time, Availability means every request receives a response, and Partition Tolerance means the system continues to operate despite network failures between nodes. Because network partitions are unavoidable in distributed systems, real-world architectures must tradeoff between consistency and availability. In the context of modern data platforms and Semantic Knowledge Graphs, CAP informs design decisions about replication, sharding, and consistency models, particularly when deploying graph systems across distributed or cloud environments.
+
 ## Class
 
 A class in the Web Ontology Language (OWL) represents a set of individuals that share common characteristics. It's analogous to a category or a type, like Person or City, and is used to group entities with similar properties. OWL classes form the backbone of an ontology's logical structure and support reasoning about class membership and relationships. The semantics for an OWL class are the same as the semantics for a set in logic and set theory.
 
 ## Conceptual Model
 
-an abstract representation of a domain that captures the key concepts, relationships, and constraints independent of any technical implementation. A conceptual model focuses on what exists in the domain and how those elements relate, rather than how they are stored, processed, or implemented in software. In semantic systems, conceptual models are often expressed using ontology constructs such as classes and relationships, and they serve as a stable foundation for downstream design, implementation, and integration activities.
+A Conceptual Model is an abstract representation of a domain that captures the key concepts, relationships, and constraints independent of any technical implementation. A conceptual model focuses on what exists in the domain and how those elements relate, rather than how they are stored, processed, or implemented in software. In semantic systems, conceptual models are often expressed using ontology constructs such as classes and relationships, and they serve as a stable foundation for downstream design, implementation, and integration activities.
+
+## CQRS
+
+CQRS (Command Query Responsibility Segregation) is an architectural pattern from Domain-Driven Design that separates operations that change system state (commands) from operations that read system state (queries). Commands perform actions and typically return no data other than success or failure, while queries retrieve data without causing side effects. This separation allows each side to be optimized independently—for example, enforcing strict validation and consistency on the command side while enabling flexible, read-optimized models on the query side. In data- and event-centric architectures, CQRS is often paired with event streaming and data products. In the context of Semantic Knowledge Graphs, CQRS aligns naturally with architectures where write models (ingestion, validation, governance) are distinct from read models (querying, analytics, and semantic access).
+
+## CRUD 
+
+CRUD is an acronym for Create, Read, Update, and Delete, representing the four fundamental operations performed on persistent data in most information systems. It originates from database and application design and provides a basic model for interacting with stored entities. CRUD operations are typically implemented uniformly across data structures, emphasizing simplicity and consistency. In the context of modern architectures—such as Domain-Driven Design, data products, and Semantic Knowledge Graphs—CRUD is often contrasted with more expressive patterns (such as CQRS), as CRUD-centric designs can obscure domain semantics and business intent by treating all data changes as generic operations rather than meaningful domain actions.
+
+## CRM 
+
+CRM (Customer Relationship Management) refers to software systems and processes used to manage an organization’s interactions with customers and prospects across sales, marketing, and customer service. CRM systems store and organize data such as customer profiles, interactions, transactions, and communication history, typically within an application-specific data model. While CRMs provide a unified operational view of customer relationships, their semantics are often implicit and tailored to the vendor’s schema. In the context of Semantic Knowledge Graphs, CRM data is commonly integrated with other enterprise sources and enriched with explicit semantic models to support cross-domain analytics, interoperability, and a more consistent understanding of customer-related concepts.
+
+## Data Fabric
+
+A Data Fabric is a data-architecture approach that emphasizes centralized integration, governance, and consistency across distributed data systems through shared services, metadata, and automation. Rather than distributing ownership of data products to domain teams, a data fabric focuses on providing common infrastructure for data discovery, integration, quality, security, and lifecycle management. It relies heavily on metadata—often active metadata—to enable orchestration, policy enforcement, and intelligent data access across heterogeneous platforms. In the context of Semantic Knowledge Graphs, a data fabric commonly uses shared semantic models and knowledge graphs to provide a unified view of enterprise data, supporting cross-domain queries, governance, and compliance while allowing underlying systems to remain operationally independent.
+
+## Data Lake
+
+A Data Lake is a centralized repository designed to store large volumes of raw or minimally processed data in its native formats, including structured, semi-structured, and unstructured data. Data lakes prioritize scalability and flexibility, allowing data to be ingested before its exact usage is known. While this approach supports exploratory analytics and machine learning, it often leads to challenges such as inconsistent semantics, poor data quality, and limited governance if not carefully managed. In the context of Semantic Knowledge Graphs, data lakes are frequently augmented with semantic models and metadata to provide structure, meaning, and governance—sometimes evolving into more semantically enriched architectures that mitigate the risks commonly associated with unmanaged “data swamps.”
+
+## Data Mesh
+
+A Data Mesh is a decentralized data-architecture and organizational approach in which data is treated as a product and ownership is distributed to domain-aligned teams rather than centralized in a single data platform team. Each domain is responsible for producing, maintaining, and governing its own data products, including their schemas, semantics, quality, and documentation. Data Mesh emphasizes domain-driven design, federated governance, and self-serve infrastructure, allowing teams to evolve their data independently while adhering to shared standards. In the context of Semantic Knowledge Graphs, Data Mesh benefits from explicit semantic models and shared vocabularies, which enable interoperability and consistent meaning across independently developed data products without requiring central control over their implementation.
+
+
+## Data Port 
+
+A Data Port is a formally defined interface through which a data product exposes or consumes data, metadata, or services. It specifies how a data product can be accessed or integrated—such as through files, APIs, queries, or event streams—without exposing internal implementation details. Data ports provide a clear contract that includes access method, structure, semantics, and applicable governance constraints. In a data-product architecture, ports enable interoperability between products and bounded contexts while supporting independent evolution. When combined with Semantic Knowledge Graphs, data ports are often described using explicit semantic models, allowing their inputs, outputs, and constraints to be understood and validated consistently across the enterprise.
 
 ## Data Product
 
 A data product is an organizationally owned data artifact, produced and maintained by a domain, that is intentionally designed for consumption, governed by explicit policies, and exposed through one or more standardized interfaces.
 
+## Data Warehouse
+
+A Data Warehouse is a centralized, structured data repository optimized for reporting, analytics, and decision support. Data is typically extracted from multiple operational systems, transformed to conform to a predefined schema, and loaded into the warehouse using batch-oriented processes. Data warehouses emphasize consistency, historical tracking, and performance for analytical queries, but are relatively inflexible when requirements or data sources change. In the context of Semantic Knowledge Graphs, data warehouses represent a contrasting approach in which meaning is largely implicit in schema design, whereas semantic models make meaning explicit and extensible, enabling greater interoperability and adaptability across evolving data ecosystems.
+
 ## Datatype Property
 
 A datatype property is a [*property*](#property) whose values are [*literals*](#literal), such as strings, numbers, dates, or other concrete data values defined by XML Schema datatypes. Datatype properties are typically used to represent attributes or descriptive fields of a resource, such as names, identifiers, or timestamps.
 
+## DCAT
+
+DCAT (Data Catalog Vocabulary) is a W3C standard ontology for describing datasets, data services, and data catalogs in a consistent, machine-readable way. It defines core concepts such as datasets, distributions, data services, and catalogs, along with properties for metadata including access methods, formats, publishers, and licensing. DCAT is widely used to support data discovery and interoperability across organizations and platforms. In the context of Semantic Knowledge Graphs, DCAT is commonly combined with domain ontologies and metadata standards such as DCMI Metadata Terms to provide a structured, semantically precise foundation for data catalogs and data-product descriptions.
+
+## DCMI Metadata Terms
+
+DCMI Metadata Terms (often referred to as Dublin Core Terms or DCTERMS) are a standardized set of metadata properties and classes maintained by the Dublin Core Metadata Initiative (DCMI) for describing resources such as documents, datasets, services, and digital artifacts. They extend the original Dublin Core Metadata Element Set with more precise semantics, including refinements, encoding schemes, and additional properties for provenance, rights, dates, and relationships. DCMI Metadata Terms are widely used across data catalogs, repositories, and Semantic Knowledge Graphs to provide consistent, interoperable descriptive metadata. In semantic systems, they are commonly combined with domain ontologies to supply cross-cutting metadata for identification, attribution, lifecycle management, and governance.
+
+## Description Logic
+
+Description Logic (DL) is a family of formal knowledge-representation languages used to define and reason about the concepts, relationships, and constraints of a domain in a logically precise way. It is based on fragments of first-order logic that balance expressive power with decidable and efficient reasoning. Description logics provide constructors for defining classes (concepts), properties (roles), and individuals, along with axioms that specify subclass relationships, equivalence, disjointness, and property restrictions. In the context of Semantic Knowledge Graphs, description logic forms the formal foundation of the Web Ontology Language (OWL), enabling automated reasoning to infer implicit knowledge, check consistency, and validate models against their intended meaning.
+
 ## Design Model
 
 a more detailed and technically oriented representation derived from a conceptual model, specifying how domain concepts and relationships will be realized in a concrete system. A design model incorporates implementation-relevant details such as constraints, validation rules, data shapes, and integration considerations, while still remaining independent of specific runtime code. In semantic knowledge graph development, the design model often refines OWL-based conceptual models using technologies such as SHACL and SPARQL to support data validation, quality checks, and system interoperability.
+
+## Docker
+
+Docker is a containerization platform that packages applications and their dependencies into lightweight, portable containers that can run consistently across different environments. Containers isolate software components while sharing the host operating system, enabling faster deployment, scalability, and reproducibility compared to traditional virtual machines. Developed by Docker, Docker is widely used in modern software and data architectures. In the context of Semantic Knowledge Graphs, Docker is commonly used to deploy triplestores, reasoning engines, ingestion pipelines, and supporting services as modular components that can be versioned, orchestrated, and managed consistently across development and production environments.
 
 ## Domain-Driven Design (DDD)
 
@@ -84,9 +141,45 @@ the process of augmenting existing data with additional meaning, structure, or i
 
 Anything in the ontology. A Class, Property, or Individual. Note: not the same as in Entity/Relation modeling.
 
+## ERP
+
+ERP (Enterprise Resource Planning) refers to integrated software systems designed to manage and automate core business processes across an organization, such as finance, human resources, supply chain, manufacturing, and procurement. ERP systems typically rely on centralized data models and transactional databases to ensure consistency and operational efficiency across departments. While ERPs provide strong process integration, their schemas and semantics are often tightly coupled to specific applications and vendors. In the context of Semantic Knowledge Graphs, ERP systems are commonly treated as authoritative data sources whose data is semantically integrated, enriched, and contextualized to enable interoperability, analytics, and governance beyond the boundaries of the ERP itself.
+
+## FIBO
+FIBO (the Financial Industry Business Ontology) is a comprehensive, open standard ontology for the financial services industry that provides formally defined concepts, relationships, and constraints covering areas such as securities, organizations, contracts, indices, and market data. It is developed and maintained by the EDM Council and is grounded in formal semantics based on OWL. FIBO is used to promote semantic interoperability, regulatory transparency, and consistent meaning across financial systems. In the context of Semantic Knowledge Graphs, FIBO serves as a domain ontology that can be integrated with enterprise data to support governance, analytics, and compliance through shared, machine-interpretable definitions.
+
+## First-Order Logic
+
+First-Order Logic (FOL). First-Order Logic is a formal logical system used to represent facts, relationships, and rules about a domain using predicates, variables, quantifiers, and logical connectives. It allows statements about individual objects (such as “for all” or “there exists”) but not about predicates or sets themselves. First-order logic provides a precise mathematical foundation for reasoning, enabling conclusions to be derived deductively from stated premises. In the context of Semantic Knowledge Graphs, FOL underpins the formal semantics of ontology languages such as OWL, although OWL deliberately restricts full first-order expressiveness to ensure decidable and computationally tractable reasoning.
+
+## Folksonomy
+
+A Folksonomy is an informal system of classification that emerges from user-generated tags rather than from a centrally defined vocabulary or hierarchy. Tags are typically applied freely by individuals to describe or organize content according to personal or local understanding, without enforced structure or semantics. Folksonomies are flexible and easy to adopt but often suffer from ambiguity, inconsistency, and synonymy. In the context of Semantic Knowledge Graphs, folksonomies are often treated as a preliminary or complementary artifact that can inform the development of more structured knowledge organization systems—such as glossaries, taxonomies, or ontologies—through analysis, normalization, and semantic refinement.
+
 ## Forward chaining
 
 Forward chaining starts from known facts in the [*knowledge base*](#knowledge-base) and repeatedly applies [*rules*](#rule) whose antecedents are satisfied, adding their consequents as new facts. This approach is data-driven and is often used when all possible inferences are to be derived from a knowledge base. The Semantic Web Rule system (SWRL) utilizes forward chaining and is part of the [*OWL*](#owl) specification.
+
+## Gist
+
+Gist is a lightweight, reusable upper ontology designed to provide a small set of well-defined, domain-independent concepts for building enterprise Semantic Knowledge Graphs. Developed by Semantic Arts, Gist focuses on practical modeling needs rather than exhaustive philosophical coverage, offering core classes and properties for time, identity, agents, events, and relationships. It is intended to serve as a semantic foundation that domain ontologies can extend while remaining comprehensible and implementable in real-world systems. In the context of Semantic Knowledge Graphs, Gist is often used as a pragmatic alternative to more abstract upper ontologies, supporting interoperability and modeling consistency without imposing excessive conceptual overhead.
+
+## Glossary
+
+A Glossary is a curated collection of terms and their definitions that establishes a shared vocabulary within a specific domain or context. Its primary purpose is to reduce ambiguity by making explicit how key terms are used, particularly when words have multiple meanings across disciplines or communities. Glossaries are typically informal or semi-formal, focusing on human-readable definitions rather than formal semantics. In the context of Semantic Knowledge Graphs, a glossary often serves as an initial artifact in requirements or conceptual modeling and can be represented using standards such as SKOS, providing a foundation from which taxonomies and ontologies may later be developed.
+
+## Governance
+
+Governance is the set of policies, roles, processes, and technical controls that ensure data and knowledge assets are managed responsibly, consistently, and in compliance with organizational and regulatory requirements. It defines how decisions about data ownership, quality, access, security, and lifecycle are made and enforced. In the context of Semantic Knowledge Graphs, governance is not a separate, final step but a continuous, model-driven capability embedded throughout the data lifecycle. Semantic models, constraints, and provenance metadata enable governance by design, allowing rules for access control, validation, lineage, and accountability to be expressed explicitly and applied automatically across distributed systems.
+
+## Graphwise
+
+Graphwise is a commercial knowledge-graph and semantic-AI platform that provides tools for building, managing, and operationalizing Semantic Knowledge Graphs and graph-based analytics. Developed by Graphwise, the platform emphasizes enterprise use cases such as data integration, metadata management, and graph-enhanced AI, including retrieval-augmented generation (RAG). Graphwise supports ontology-driven modeling, semantic enrichment, and scalable graph querying, positioning Semantic Knowledge Graphs as a foundation for interoperable data products and intelligent applications.
+
+## Horizontal Scaling
+
+Horizontal Scaling (also called scale out) is an approach to increasing system capacity by adding more machines or nodes and distributing data and workload across them. This method supports greater scalability, fault tolerance, and availability than scaling a single machine, making it well suited to large, distributed systems. Horizontal scaling typically relies on techniques such as sharding, replication, and load balancing. In the context of Semantic Knowledge Graphs, horizontal scaling enables large graphs and high query throughput, but it also introduces challenges for global queries and reasoning that require coordination across distributed data.
+
 
 ## HTML (Hypertext Markup Language)
 
@@ -112,9 +205,22 @@ A file or database storage mechanism used to store information modeled in a Very
 
 Data stored in a graph data format including *RDF*, *RDF-star*, *property graphs* and [*semantic knowledge graphs*](#semantic-knowledge-graph).
 
+## Knowledge Representation 
+
+Knowledge Representation is the area of artificial intelligence concerned with how information about a domain can be formally structured so that it can be stored, queried, and reasoned over by a computer system. It focuses on choosing representations—such as symbols, graphs, rules, or logical statements—that capture meaning in a way that supports inference and explanation. Different approaches emphasize different trade-offs between expressiveness, computational tractability, and ease of use. In the context of Semantic Knowledge Graphs, knowledge representation is realized through formal semantic models—particularly ontologies defined in OWL—that make assumptions, relationships, and constraints explicit and machine-interpretable rather than implicit in application code or data schemas.
+
 ## Labelled Property Graphs
 
 A type of knowledge graph that explicitly models edges in a graph rather than having implicit edges as RDF triples do.
+
+## Landing Zone 
+
+A Landing Zone is a preconfigured, secure cloud environment that provides the foundational infrastructure, policies, and governance needed to deploy and operate systems at scale. It typically includes standardized configurations for networking, identity and access management, security controls, monitoring, and compliance. Landing zones are designed to enforce organizational standards while enabling teams to provision resources efficiently and consistently. In the context of Semantic Knowledge Graphs and data platforms, a landing zone establishes the controlled environment in which data pipelines, triplestores, and related services are deployed, supporting governance and security from the outset rather than as an afterthought.
+
+## Large Language Model
+
+Large Language Model (LLM). A Large Language Model is a machine-learning model trained on vast amounts of text data to predict and generate natural language based on statistical patterns. LLMs use deep neural network architectures—typically transformer-based—to model relationships between words, phrases, and concepts across long contexts. They are capable of tasks such as text generation, summarization, translation, and question answering, but they do not possess explicit, formal knowledge or guaranteed logical consistency. In the context of Semantic Knowledge Graphs, LLMs are often combined with structured semantic data—such as through retrieval-augmented generation—to compensate for their lack of explicit semantics, improve accuracy, and ground generated responses in authoritative knowledge.
+
 
 ## Lexical Vocabulary
 
@@ -124,13 +230,25 @@ A lexical vocabulary is a curated list of approved terms used to ensure consiste
 
 The most general kind of non-class datatype. What owl:Thing is to classes, rdfs:Literal is to datatypes such as xsd:string and xsd:integer.
 
+## Machine Learning 
+
+Machine Learning (ML) is a field of artificial intelligence concerned with building systems that learn patterns from data in order to make predictions or decisions without being explicitly programmed with task-specific rules. Machine-learning models infer statistical regularities from training data and generalize them to new inputs, supporting tasks such as classification, clustering, and regression. While machine learning excels at pattern recognition and approximation, it typically lacks explicit representations of meaning or intent. In the context of Semantic Knowledge Graphs, machine learning is often combined with semantic models to integrate statistical inference with explicit knowledge, enabling systems that are both adaptive and semantically grounded.
+
 ## Metadata
 
 data that describes, explains, or provides context about other data, making it easier to understand, manage, and use. Metadata can include information such as meaning, structure, origin, ownership, quality, access rights, and lifecycle status of data assets. In semantic systems, metadata is often modeled explicitly using standard vocabularies, enabling consistent interpretation, governance, discovery, and integration of data across tools, teams, and organizations.
 
+## Microservice
+
+A Microservice is an independently deployable software component that implements a well-defined business capability and communicates with other components through explicit, lightweight interfaces, typically over network APIs. Microservices are designed to be loosely coupled, enabling teams to develop, deploy, and scale services independently. Each microservice encapsulates its own logic and data, aligning closely with domain-driven design and bounded contexts. In data-centric architectures, microservices often act as producers or consumers of data products, and when combined with Semantic Knowledge Graphs, their interfaces and data exchanges can be described semantically to improve interoperability, governance, and integration across distributed systems.
+
 ## Mono-hierarchy
 
 A class model that does not use multiple inheritance, where each class has exactly one superclass.
+
+## Moore’s Law
+
+Moore’s Law is the empirical observation, originally articulated by Gordon Moore, that the number of transistors on an integrated circuit—and thus the potential computing power available at a given cost—tends to double approximately every 18 to 24 months. For several decades, this trend held remarkably well and drove exponential improvements in performance and cost efficiency across the computing industry. In recent years, however, Moore’s Law has slowed significantly as transistor miniaturization approaches fundamental physical limits related to heat dissipation, quantum effects, and manufacturing precision. Continued performance gains now come less from transistor scaling and more from architectural innovations such as parallelism, specialized accelerators, and distributed systems. In the context of modern data platforms and AI systems, this shift helps explain the growing importance of scalable architectures, software optimization, and semantic technologies rather than reliance on raw hardware improvements alone.
 
 ## Multiple inheritance
 
@@ -139,6 +257,10 @@ A model where a class can have more than one superclass. The opposite of a mono-
 ## Object Property
 
 An object [*property*](#property) is a property whose values are other resources identified by *IRIs*. Object properties are used to model relationships between *entities* in a domain, such as organizational membership, ownership, or part–whole relationships and form the structural backbone of [*Semantic Knowledge Graphs*](#semantic-knowledge-graph).
+
+## OBO Foundry
+
+The OBO Foundry is a collaborative initiative that promotes the development of interoperable, logically well-defined ontologies for the biological and biomedical sciences. It establishes a set of shared principles—such as openness, formal semantics, reuse, and orthogonality—to ensure that participating ontologies can be combined and reasoned over consistently. The OBO Foundry ecosystem emphasizes ontology development using OWL and description logic, with strong attention to quality control and community governance. In the context of Semantic Knowledge Graphs, the OBO Foundry is often cited as a mature example of large-scale, standards-based ontology coordination, particularly in scientific domains where semantic precision and interoperability are critical.
 
 ## OWL
 
@@ -176,21 +298,58 @@ Prolog (Programming in Logic) is a declarative programming language based on for
 
 A property is a named relationship or attribute used to describe how resources are connected to one another or to values. In *RDF*, [*SPARQL*](#sparql) and [*OWL*](#owl), properties are used as predicates in *triples* and define the meaning of the link between a subject and an object, allowing data to express structure, relationships, and characteristics in a machine-interpretable way. In OWL there are 3 types of properties: 1) *Datatype properties*, 2) *Object properties*, and 3) *Annotation properties*.
 
+## Property Graph
+
+A Property Graph is a graph data model in which nodes and edges can both have associated properties expressed as key–value pairs. Nodes typically represent entities, edges represent relationships, and both may carry arbitrary attributes used for querying or computation. Property graphs are widely used in graph databases because they are flexible, intuitive, and performant for traversal-based queries. Unlike Semantic Knowledge Graphs, property graphs do not have a formal logical semantics or standardized meaning for relationships; interpretation is largely application-specific. As a result, while property graphs are well suited for operational and analytical graph workloads, they do not natively support formal reasoning or semantic interoperability in the way ontology-based models do.
+
+## Protégé
+
+Protégé is an open-source ontology development environment used to create, edit, and manage ontologies expressed in OWL and related Semantic Web standards. It provides graphical and form-based interfaces for defining classes, properties, individuals, and axioms, as well as integrated support for reasoning, validation, and visualization through plugins. Protégé is widely used in both academic and industrial settings as a primary tool for ontology modeling and exploration. In the context of Semantic Knowledge Graphs, Protégé is commonly used during conceptual and design modeling to define ontologies that are later deployed to triplestores and integrated with applications.
+
+## PROV-O
+
+PROV-O (the Provenance Ontology) is a W3C standard ontology that provides a formal, machine-readable model for representing provenance—that is, information about the origin, history, and derivation of data. It defines core concepts such as entities (things), activities (processes that act on things), and agents (people, organizations, or software responsible for actions), along with relationships that describe how data was generated, used, modified, or attributed. PROV-O enables consistent tracking of lineage, accountability, and reproducibility across systems. In Semantic Knowledge Graphs, PROV-O is commonly used to support data governance, auditability, and trust by explicitly modeling how data products and knowledge artifacts are created and maintained over time.
+
+
 ## RDF (Resource Description Framework)
 
-a *W3C* standard data model for representing information about resources in a machine-readable, graph-based form. RDF expresses knowledge as simple statements called triples, each consisting of a subject, a predicate, and an object, which together form a directed graph rather than a table or tree. Resources and relationships are identified using *Internationalized Resource Identifiers (IRIs)*, which enables unambiguous identification and linking of data across systems and domains. By using this uniform graph model, RDF supports data integration, extensibility, and interoperability on the Web, allowing independently created datasets to be combined and queried consistently without requiring a shared physical schema.
+RDF (Resource Description Framework) is a *W3C* standard data model for representing information about resources in a machine-readable, graph-based form. RDF expresses knowledge as simple statements called triples, each consisting of a subject, a predicate, and an object, which together form a directed graph rather than a table or tree. Resources and relationships are identified using *Internationalized Resource Identifiers (IRIs)*, which enables unambiguous identification and linking of data across systems and domains. By using this uniform graph model, RDF supports data integration, extensibility, and interoperability on the Web, allowing independently created datasets to be combined and queried consistently without requiring a shared physical schema.
+
+## Regression Test
+
+A Regression Test is a test designed to verify that existing functionality continues to behave correctly after changes are made to a system, such as bug fixes, refactoring, data updates, or the introduction of new features. Regression tests are rerun repeatedly to ensure that previously working behavior has not been inadvertently broken by recent changes. They are a critical part of continuous integration and iterative development. In the context of Semantic Knowledge Graphs, regression testing often includes rerunning SPARQL queries, reasoning tasks, or SHACL validations to confirm that ontology changes or data updates do not alter intended inferences, constraints, or query results.
 
 ## Regular expression
 
 A pattern matching language in most programming languages, SPARQL, and other tools that can both match patterns and transform matched data into different patterns.
 
+## Retrieval-Augmented Generation (RAG)
+
+Retrieval-Augmented Generation (RAG) is an AI application pattern in which a language model generates responses using both its pretrained knowledge and information retrieved dynamically from external data sources at query time. Rather than relying solely on the model’s internal parameters, RAG systems retrieve relevant documents, data fragments, or graph elements—often using search, embeddings, or graph queries—and condition the generated output on that retrieved context. This approach improves accuracy, transparency, and currency while reducing hallucinations. In the context of Semantic Knowledge Graphs, RAG commonly leverages structured, semantically modeled data and metadata to provide more precise retrieval, explainability, and governance than text-only retrieval approaches.
+
 ## Rule
 
 A rule is a formal statement that specifies how new information can be derived from existing information. It is typically written in the form “if antecedent, then consequent.” The antecedent (also called the left-hand side or condition) is a set of one or more expressions that must be satisfied for the rule to apply. The consequent (also called the right-hand side or conclusion) is the expression or assertion that is inferred when the antecedent holds. A rule captures a piece of domain logic: whenever these conditions are true, this conclusion must also be true. Rules are evaluated by an automated reasoner called the *inference engine*. An inference engine can support [*forward chaining*](#forward-chaining), [*backward chaining*](#backward-chaining), or both.
 
+## SAP
+
+SAP is a multinational enterprise software company best known for its ERP (Enterprise Resource Planning) systems that support core business processes such as finance, supply chain, manufacturing, human resources, and sales. Developed by SAP, SAP platforms provide tightly integrated transactional systems with strong consistency and process control, and they are widely used in large organizations. While SAP systems offer rich operational functionality, their data models and semantics are typically application- and vendor-specific. In the context of Semantic Knowledge Graphs, SAP is commonly treated as a primary system of record whose data is extracted, semantically integrated, and enriched to enable interoperability, analytics, governance, and cross-system reasoning beyond the boundaries of the SAP ecosystem.
+
+## Security
+
+Security refers to the technical and organizational measures used to protect data and knowledge assets from unauthorized access, misuse, disclosure, or modification while ensuring appropriate availability for authorized users. It encompasses authentication, authorization, access control, encryption, and auditing, as well as policies governing how data may be used and shared. In Semantic Knowledge Graphs, security is often expressed declaratively through metadata, ontologies, and constraints that model roles, permissions, classifications, and usage restrictions. This approach enables fine-grained, context-aware access control and supports consistent enforcement of security policies across heterogeneous systems and distributed data products.
+
 ## Semantic Knowledge Graph
 
 A knowledge graph is a structure that represents knowledge as a graph, also known as a Semantic Network. Knowledge graphs can include *RDF* graphs, *property graphs*, and Semantic Knowledge Graphs. A Semantic Knowledge Graph is an RDF graph that utilizes *OWL ontologies* to define the schemas of the graph.
+
+## Semantic Web
+
+The Semantic Web is a vision and set of standards for extending the Web from a collection of human-readable documents to a web of machine-interpretable data. Proposed and standardized through the World Wide Web Consortium (W3C), it is based on technologies such as IRIs, RDF, SPARQL, and OWL, which enable data to be shared, linked, and understood across systems. The Semantic Web emphasizes explicit meaning, global identifiers, and formal semantics to support interoperability and automated reasoning at web scale. In the context of Semantic Knowledge Graphs, the Semantic Web provides the foundational technologies and principles on which ontology-based graph systems are built.
+
+## Semantics
+
+Semantics refers to the meaning of symbols, terms, and structures in a model, independent of how they are stored or processed computationally. In information systems, semantics defines what data represents and how different elements should be interpreted and related to one another. In the context of Semantic Knowledge Graphs, semantics is made explicit through formal models—such as ontologies defined in OWL—that assign precise, shared meaning to classes, properties, and relationships. This explicit semantics enables consistent interpretation across systems, supports automated reasoning, and distinguishes semantic models from approaches in which meaning is implicit or application-specific.
 
 ## SHACL
 
