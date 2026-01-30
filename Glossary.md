@@ -234,6 +234,10 @@ The most general kind of non-class datatype. What owl:Thing is to classes, rdfs:
 
 Machine Learning (ML) is a field of artificial intelligence concerned with building systems that learn patterns from data in order to make predictions or decisions without being explicitly programmed with task-specific rules. Machine-learning models infer statistical regularities from training data and generalize them to new inputs, supporting tasks such as classification, clustering, and regression. While machine learning excels at pattern recognition and approximation, it typically lacks explicit representations of meaning or intent. In the context of Semantic Knowledge Graphs, machine learning is often combined with semantic models to integrate statistical inference with explicit knowledge, enabling systems that are both adaptive and semantically grounded.
 
+##Mereology
+
+Mereology is the formal study of part–whole relationships and the principles that govern how entities are composed of, relate to, or overlap with other entities. It addresses concepts such as part of, has part, proper part, and overlap, providing a systematic way to reason about composition and structure. In the context of Semantic Knowledge Graphs and ontologies, mereology is used to model hierarchical and compositional relationships—such as systems and subsystems or events and sub-events—often with carefully defined properties and constraints to avoid ambiguity and unintended inferences.
+
 ## Metadata
 
 data that describes, explains, or provides context about other data, making it easier to understand, manage, and use. Metadata can include information such as meaning, structure, origin, ownership, quality, access rights, and lifecycle status of data assets. In semantic systems, metadata is often modeled explicitly using standard vocabularies, enabling consistent interpretation, governance, discovery, and integration of data across tools, teams, and organizations.
