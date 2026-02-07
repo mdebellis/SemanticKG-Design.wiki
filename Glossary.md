@@ -39,6 +39,10 @@ Apache Jena is an open-source framework for building Semantic Web and Semantic K
 
 Kafka is a distributed event-streaming platform used to publish, store, and process streams of records in a scalable and fault-tolerant manner. Originally developed for high-throughput messaging, Kafka is widely used to support real-time data pipelines, event-driven architectures, and streaming analytics. Data is organized into topics, partitioned for scalability, and consumed by independent applications at their own pace. Developed under the Apache Software Foundation, Kafka plays a central role in modern data architectures. In the context of Semantic Knowledge Graphs, Kafka is often used to ingest events and operational data into semantic pipelines, where streaming data can be enriched with metadata, validated, and integrated with knowledge graphs in near real time.
 
+## Asset
+
+An asset is a managed artifact of value within a data platform, such as a data product, dataset, interface, port, implementation, or contract. Assets are identifiable, governable, and traceable entities that can participate in provenance, ownership, and lifecycle management.
+
 ## Axiom
 
 A logical expression that defines a class. We call these axioms because in logic an axiom is a logical expression asserted to be true without proof. Similarly, in OWL axioms are defined by the user and the reasoner then uses them to validate the model and to infer additional information based on the axioms.
@@ -64,6 +68,14 @@ The CAP Theorem states that a distributed data system cannot simultaneously guar
 
 A class in the Web Ontology Language (OWL) represents a set of individuals that share common characteristics. It's analogous to a category or a type, like Person or City, and is used to group entities with similar properties. OWL classes form the backbone of an ontology's logical structure and support reasoning about class membership and relationships. The semantics for an OWL class are the same as the semantics for a set in logic and set theory.
 
+## Context Map Relationship
+
+A context map relationship represents an explicit, reified relationship between two bounded contexts, capturing how they interact, depend on each other, or exchange data. Unlike a simple link, a context map relationship can carry additional semantics such as relationship type, contracts, and interfaces.
+
+## Context Map Relationship Type
+
+A context map relationship type characterizes the nature of interaction between bounded contexts, such as upstream–downstream, published language, or anti-corruption layer. These types provide a controlled vocabulary for expressing architectural and organizational coupling patterns in Domain-Driven Design.
+
 ## Conceptual Model
 
 A Conceptual Model is an abstract representation of a domain that captures the key concepts, relationships, and constraints independent of any technical implementation. A conceptual model focuses on what exists in the domain and how those elements relate, rather than how they are stored, processed, or implemented in software. In semantic systems, conceptual models are often expressed using ontology constructs such as classes and relationships, and they serve as a stable foundation for downstream design, implementation, and integration activities.
@@ -79,6 +91,14 @@ CRUD is an acronym for Create, Read, Update, and Delete, representing the four f
 ## CRM 
 
 CRM (Customer Relationship Management) refers to software systems and processes used to manage an organization’s interactions with customers and prospects across sales, marketing, and customer service. CRM systems store and organize data such as customer profiles, interactions, transactions, and communication history, typically within an application-specific data model. While CRMs provide a unified operational view of customer relationships, their semantics are often implicit and tailored to the vendor’s schema. In the context of Semantic Knowledge Graphs, CRM data is commonly integrated with other enterprise sources and enriched with explicit semantic models to support cross-domain analytics, interoperability, and a more consistent understanding of customer-related concepts.
+
+## Data Catalog
+
+A data catalog is a curated collection of metadata describing data products, datasets, and services, intended to support discovery, understanding, and governance. In a data mesh architecture, the catalog acts as the primary entry point for consumers to find and evaluate data products across bounded contexts.
+
+## Data Contract
+
+A data contract is a formal specification governing the exchange of data between producers and consumers, defining expectations such as structure, semantics, access mechanisms, and compatibility guarantees. In a data mesh architecture, data contracts are attached to context map relationships and protect bounded contexts from unintended coupling.
 
 ## Data Fabric
 
@@ -128,6 +148,10 @@ a more detailed and technically oriented representation derived from a conceptua
 ## Docker
 
 Docker is a containerization platform that packages applications and their dependencies into lightweight, portable containers that can run consistently across different environments. Containers isolate software components while sharing the host operating system, enabling faster deployment, scalability, and reproducibility compared to traditional virtual machines. Developed by Docker, Docker is widely used in modern software and data architectures. In the context of Semantic Knowledge Graphs, Docker is commonly used to deploy triplestores, reasoning engines, ingestion pipelines, and supporting services as modular components that can be versioned, orchestrated, and managed consistently across development and production environments.
+
+## Domain
+
+A domain is a coherent problem space within an organization that reflects a specific area of business capability, knowledge, and language. Domains provide the conceptual foundation for defining bounded contexts and data products, and align technical systems with business concerns.
 
 ## Domain-Driven Design (DDD)
 
@@ -319,6 +343,10 @@ PROV-O (the Provenance Ontology) is a W3C standard ontology that provides a form
 
 RDF (Resource Description Framework) is a *W3C* standard data model for representing information about resources in a machine-readable, graph-based form. RDF expresses knowledge as simple statements called triples, each consisting of a subject, a predicate, and an object, which together form a directed graph rather than a table or tree. Resources and relationships are identified using *Internationalized Resource Identifiers (IRIs)*, which enables unambiguous identification and linking of data across systems and domains. By using this uniform graph model, RDF supports data integration, extensibility, and interoperability on the Web, allowing independently created datasets to be combined and queried consistently without requiring a shared physical schema.
 
+## Reference Value
+
+A reference value is a controlled, enumerated value used to classify or qualify other entities in the knowledge graph, such as access types, platforms, quality metrics, or product types. Reference values provide semantic consistency without introducing additional domain entities.
+
 ## Regression Test
 
 A Regression Test is a test designed to verify that existing functionality continues to behave correctly after changes are made to a system, such as bug fixes, refactoring, data updates, or the introduction of new features. Regression tests are rerun repeatedly to ensure that previously working behavior has not been inadvertently broken by recent changes. They are a critical part of continuous integration and iterative development. In the context of Semantic Knowledge Graphs, regression testing often includes rerunning SPARQL queries, reasoning tasks, or SHACL validations to confirm that ontology changes or data updates do not alter intended inferences, constraints, or query results.
@@ -326,6 +354,10 @@ A Regression Test is a test designed to verify that existing functionality conti
 ## Regular expression
 
 A pattern matching language in most programming languages, SPARQL, and other tools that can both match patterns and transform matched data into different patterns.
+
+## Resource
+
+A resource is an abstract item described in a data catalog, representing something that can be discovered, documented, and referenced, such as a dataset, data service, or data product. In this model, DCAT resources provide catalog-level visibility without prescribing internal implementation details.
 
 ## Retrieval-Augmented Generation (RAG)
 
