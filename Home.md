@@ -4,6 +4,8 @@ This Wiki has additional detailed exercises to support the book:
 
 [Additional Exercises](https://github.com/mdebellis/SemanticKG-Design/wiki/Exercises)
 
+The Semantic Web 
+
 We have sample documents from the fictitious company Stream Forge:
 [Stream Forge Home](https://github.com/mdebellis/SemanticKG-Design/wiki/Stream-Forge)
 
