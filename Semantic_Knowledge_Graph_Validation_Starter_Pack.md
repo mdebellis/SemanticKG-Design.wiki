@@ -128,7 +128,7 @@ dp:Dataset_Label_Shape
     sh:minCount 1 ;
     sh:severity sh:Violation ;
   ] .
-D. Dataset Should Have Distribution
+# D. Dataset Should Have Distribution
 dp:Dataset_Distribution_Shape
   a sh:NodeShape ;
   sh:targetClass dcat:Dataset ;
@@ -208,7 +208,8 @@ WHERE {
   FILTER NOT EXISTS { ?p a owl:AnnotationProperty }
 }
 ORDER BY ?p
-B. Undeclared Classes
+
+# B. Undeclared Classes
 SELECT DISTINCT ?class
 WHERE {
   ?x a ?class .
@@ -289,66 +290,49 @@ WHERE {
   ?x ?p ?o .
   FILTER(isIRI(?x))
   FILTER NOT EXISTS { ?x a ?t }}
-
+```
 # 4. Recommended Workflow
-During Development
+## During Development Run SPARQL:
+* undeclared properties
+* naming issues
+* duplicates
 
-Run SPARQL:
+## Before Merges / Snapshots Run SHACL:
 
-undeclared properties
+* required metadata
+* datatype checks
+* cardinality
 
-naming issues
+## Before Release / Sharing Run BOTH:
 
-duplicates
+* SHACL (conformance)
+* SPARQL (hygiene)
 
-Before Merges / Snapshots
+# 5. Profiles (Optional but Recommended)
+## Development Profile
 
-Run SHACL:
+* permissive
+* warnings instead of violations
+* inverses required
 
-required metadata
+## Integration Profile
 
-datatype checks
+* tolerant of external data
+* relaxed string/language constraints
 
-cardinality
+# Release Profile
 
-Before Release / Sharing
+* strict validation
+* all metadata required
+* no undeclared terms
 
-Run BOTH:
+# 6. Guiding Principle
 
-SHACL (conformance)
+* OWL for truth
+* SHACL for quality gates
+* SPARQL for investigation
 
-SPARQL (hygiene)
-
-5. Profiles (Optional but Recommended)
-Development Profile
-
-permissive
-
-warnings instead of violations
-
-inverses required
-
-Integration Profile
-
-tolerant of external data
-
-relaxed string/language constraints
-
-Release Profile
-
-strict validation
-
-all metadata required
-
-no undeclared terms
-
-6. Guiding Principle
-
-OWL for truth
-SHACL for quality gates
-SPARQL for investigation
-
-7. Notes on Strings and Interoperability
+# 7. Notes on Strings and Interoperability
 
 Prefer flexibility over strict langString enforcement
 
@@ -358,14 +342,3 @@ Allow variation for integration scenarios
 
 Enforce stricter rules only where needed
 
-8. Next Steps
-
-Create a Protege-ready ontology starter
-
-Pair ontology with:
-
-SHACL shapes graph
-
-SPARQL audit queries
-
-Optionally automate validation via Python pipeline
