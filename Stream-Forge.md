@@ -1,4 +1,4 @@
-# Stream Forge (Book Example)
+# StreamForge (Book Example)
 
 ## Overview
 
