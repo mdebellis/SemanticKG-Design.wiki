@@ -6,7 +6,7 @@ This Wiki has additional detailed exercises to support the book:
 
 The [Semantic Knowledge Graph Validation Starter Pack](https://github.com/mdebellis/SemanticKG-Design/wiki/Semantic_Knowledge_Graph_Validation_Starter_Pack) provides SHACL shapes and SPARQL queries for some basic best practice validations.  
 
-We have sample documents from the fictitious company Stream Forge:
+We have sample documents from the fictitious company StreamForge:
 [Stream Forge Home](https://github.com/mdebellis/SemanticKG-Design/wiki/Stream-Forge)
 
 The [Hypertext Glossary](https://github.com/mdebellis/SemanticKG-Design/wiki/Glossary) has definitions for important terms that define standards, technologies, architectures, etc. 
