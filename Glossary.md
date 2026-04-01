@@ -119,7 +119,12 @@ A Data Port is a formally defined interface through which a data product exposes
 
 ## Data Product
 
-A data product is an organizationally owned data artifact, produced and maintained by a domain, that is intentionally designed for consumption, governed by explicit policies, and exposed through one or more standardized interfaces.
+Data Product. A Data Product is an organizationally owned, self-contained unit of data and related functionality that is intentionally designed for consumption by internal or external consumers, including other systems, teams, partners, or customers. It is typically developed and maintained by a domain-aligned team and treated as a product, with clear ownership, lifecycle management, documentation, and quality standards.
+
+A data product encapsulates not only data (such as datasets or streams) but also the logic, metadata, and governance policies required to make that data usable and trustworthy. Rather than exposing internal storage or processing details, a data product presents its capabilities through one or more data ports, which define how data and services can be accessed, queried, or subscribed to. These ports serve as stable, well-defined interfaces that allow the data product to evolve internally without breaking its consumers.
+
+In this sense, a data product is analogous to a microservice, but focused on data: it provides a bounded, independently deployable unit with explicit contracts for interaction. Within a Semantic Knowledge Graph architecture, these contracts are often described using shared semantic models, enabling consistent interpretation of structure, meaning, and constraints across different products. This combination of encapsulation, standardized interfaces, and semantic clarity allows data products to support scalable, federated data architectures while maintaining governance and interoperability.
+
 
 ## Data Warehouse
 
