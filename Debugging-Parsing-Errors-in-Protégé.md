@@ -26,7 +26,7 @@ When you click on that you see a very useful message: that points you to line 20
 
 <img width="798" height="270" alt="image" src="https://github.com/user-attachments/assets/61c9db46-0e9e-48a2-bd16-dbc32ac7929c" />
 
-**Figure 3: The Turtle message takes you right where the problem is **
+**Figure 3: The Turtle message takes you right where the problem is**
 
 ### ➤ Isn't This Obvious?
 
