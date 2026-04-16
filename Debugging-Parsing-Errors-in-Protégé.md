@@ -7,25 +7,21 @@ Unlike many other tools, Protégé doesn’t ask you what format to use when it 
 
 <img width="775" height="250" alt="image" src="https://github.com/user-attachments/assets/5d505ce8-3fd3-4821-83f3-d0bc82f6b084" />
 
-
 ---
 
 ### ➤ Protégé Always Defaults to RDF/XML When it Can't Parse a File 
 
-This error message tells you nothing because right from the beginning Protégé can tell this is not a valid RDF/XML file so you get that error message about the prolog. It’s complaining that the beginning of the ontology file isn’t valid RDF/XML which of course it isn’t, since it's Turtle. The fix is simple. Click on the tab that corresponds to the actual format you are using. In this case, click on (14) Turtle Syntax.
+This error message tells you nothing because right from the beginning Protégé can tell this is not a valid RDF/XML file so you get that error message about the prolog. It’s complaining that the beginning of the ontology file isn’t valid RDF/XML which of course it isn’t, since it's Turtle. The fix is simple. Click on the tab that corresponds to the actual format you are using. In this case, click on (14) Turtle Syntax. Then you should see:
 
+<img width="775" height="250" alt="image" src="https://github.com/user-attachments/assets/c4e37e59-4f7d-4c05-b620-1eb313c88e35" />
 
+### ➤ A Meaningful Message
 
+When you click on that you see a very useful message: that points you to line 2072 and the definition of the new individual Lisa Meitner. Protégé expected there to be a period before this new definition, which is exactly the problem. Figure 3 shows the file in Notepad++. You can see that Gödel needs a period after his definition and if you add the period your problem is solved. Now you can add the period back and the file will parse.
 
-✅ Left click on the node for Earth to select it. 
+<img width="798" height="270" alt="image" src="https://github.com/user-attachments/assets/61c9db46-0e9e-48a2-bd16-dbc32ac7929c" />
+ 
 
-📈 With the Earth node selected, do: **`Layout>Do Tree Layout from Selected Graph`**
+### ➤ Well Duh!
 
-📈 Your graph should look like:
-
-![ContainsTreeLayout](https://github.com/user-attachments/assets/ad9c0897-f3ee-4ff2-8fa6-82430d0dffa4)
-
----
-There are a couple more queries in that file that are left for the reader. They illustrate how ontology definitions (in this case properties and their domains) are also part of the graph. 
-
-[Exercise 2](https://github.com/mdebellis/SemanticKG-Design/wiki/Loading-the-People-Ontology-in-AllegroGraph-(Traditional-Web-View)). All the SPARQL queries can be found in: [SPARQL Graph Queries](https://github.com/mdebellis/SemanticKG-Design/blob/main/Chapter_3/SPARQL_Graph_Queries.txt) Although, you should also be able to copy and paste the queries from this page. 
+I can imagine some people are thinking this is obvious but for a lot of people (including me when this first happened) it isn't. Part of the problem I think is when you get syntax errors it can be kind of disconcerting to begin with. Then when you see a message that makes no sense the natural reaction is to panic rather than calmly look at the message. If you search the the Protégé user support mail archive you will see many messages asking what "No content allowed in prolog" means. 
