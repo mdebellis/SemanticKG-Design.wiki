@@ -7,6 +7,7 @@ Unlike many other tools, Protégé doesn’t ask you what format to use when it 
 When I try to load this file into Protégé there is a syntax error due to the missing period and I get the following error message:
 
 <img width="775" height="250" alt="image" src="https://github.com/user-attachments/assets/5d505ce8-3fd3-4821-83f3-d0bc82f6b084" />
+
 **Figure 1: Protégé always defaults to RDF/XML when it can't parse a file**
 
 ---
