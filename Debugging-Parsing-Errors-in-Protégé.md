@@ -7,7 +7,7 @@ Unlike many other tools, Protégé doesn’t ask you what format to use when it 
 When I try to load this file into Protégé there is a syntax error due to the missing period and I get the following error message:
 
 <img width="775" height="250" alt="image" src="https://github.com/user-attachments/assets/5d505ce8-3fd3-4821-83f3-d0bc82f6b084" />
-*Figure 1: Protégé always defaults to RDF/XML when it can't parse a file*
+**Figure 1: Protégé always defaults to RDF/XML when it can't parse a file**
 
 ---
 
@@ -16,7 +16,7 @@ When I try to load this file into Protégé there is a syntax error due to the m
 This error message tells you nothing because right from the beginning Protégé can tell this is not a valid RDF/XML file so you get that error message about the prolog. It’s complaining that the beginning of the ontology file isn’t valid RDF/XML which of course it isn’t, since it's Turtle. The fix is simple. Click on the tab that corresponds to the actual format you are using. In this case, click on (14) Turtle Syntax. Then you should see:
 
 <img width="775" height="250" alt="image" src="https://github.com/user-attachments/assets/c4e37e59-4f7d-4c05-b620-1eb313c88e35" />
-*Figure 2: Select the tab for the format you used (in this case Turtle) and you get a meaningful message*
+Figure 2: Select the tab for the format you used (in this case Turtle) and you get a meaningful message
 
 ### ➤ A Meaningful Message
 
