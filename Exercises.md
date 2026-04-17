@@ -10,3 +10,5 @@ Exercise 3. [Executing and Visualizing Queries in Gruff](https://github.com/mdeb
 Exercise 4. [SPARQL Queries that Show Interesting Gruff Graphs](https://github.com/mdebellis/SemanticKG-Design/wiki/Some-More-Interesting-Gruff-SPARQL-Queries)
 
 Exercise 5. [Debugging Protege Parsing Errors](https://github.com/mdebellis/SemanticKG-Design/wiki/Debugging-Parsing-Errors-in-Prot%C3%A9g%C3%A9)
+
+Exercise 6. [Three Protege Tools That You Should Know](https://github.com/mdebellis/SemanticKG-Design/wiki/Three-Useful-Protege-Tools)
