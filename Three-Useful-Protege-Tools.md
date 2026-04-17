@@ -18,19 +18,20 @@ Note that the User class is highlighted. Suppose I wanted to get all the instanc
 
 To check this is easy. First select the User class. Then do Refactor>Rename Entity. You'll see a box with the last part of the IRI which is just User so that's not much help. But if you check the Show Full IRI box in the lower right corner you can see the whole IRI and it is in the Data Product namespace. See Figure 2. Make sure to cancel so you don't change the value. 
 
-<img width="968" height="992" alt="User_IRI" src="https://github.com/user-attachments/assets/d4ab6d5f-e3f3-4cbb-ba34-94a7a0373713" />
+
 
 
 ### ➤ Searching the Ontology
 As ontologies get larger it gets difficult to remember all the entities. The search tool in Protégé is very useful for this. A subclass of `User `is `Creator`. Suppose I want to find all the entities that have "Creator" either as a label or any other property. Select the magnifying glass icon in the upper right corner. That will bring up a window where you can type a string and as you type, you will continually see results. The more you type the fewer results because you are narrowing down the search space. Figure 3 shows searching the StreamForge knowledge graph for any entity with "Creator" as a value for any property. 
 
-<img width="1508" height="1039" alt="Creator_Search" src="https://github.com/user-attachments/assets/fcba4373-5c8e-4732-b996-4106e14224eb" />
+
 
 Note all the check boxes at the top of this window. They enable you to broaden or constrain your search. 
 
 ### ➤ Finding Where an Entity Is Used
 Suppose I want to find if I've defined values for the object property `has_from_context`. First navigate to that property and select it. Then look to the right. There are usually two tabs visible when you click on an entity: **Annotations **and **Usage**. Annotations is on top by default so it is possible to ignore usage. Just click on the Usage tab and that will bring it to the top and you can see wherever the entity is used. Not only as property values but also in axioms or anything else. See Figure 5. 
 
-<img width="1569" height="984" alt="Usage_Of_From_Context" src="https://github.com/user-attachments/assets/eb0c4f26-b4ae-4a6a-a0f3-d7682df05ab5" />
+<img width="1291" height="753" alt="Usage_Example" src="https://github.com/user-attachments/assets/9307fb56-e5d6-454b-80a2-a32d77cd8343" />
+
 
 
