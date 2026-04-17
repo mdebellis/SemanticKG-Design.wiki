@@ -11,6 +11,7 @@ I decided to use the StreamForge ontology for this example because it is a more 
 With all these different ontologies, once in a while I'll do a query and realize I have the wrong IRI and need to check it. This tool is perfect for that. Figure 1 shows some of the StreamForge Data Catalog classes:
 
 <img width="503" height="922" alt="Stream_Forge_Classes" src="https://github.com/user-attachments/assets/26837047-5e7c-4b7c-be9a-5b02440f0192" />
+
 **Figure 1: StreamForge Classes**
 
 Note that the User class is highlighted. Suppose I wanted to get all the instances of this class. Is it in the StreamForge namespace or the Data Product name space? An argument could be made either way. On the one hand, things specific to a company should be in the file for that company. So since User can be considered a StreamForge concept it might be in that namespace. On the other hand, while many organizations don't have users, the concept of a User is so pervasive one could also make a case for it being in the Data Product ontology. 
