@@ -1,4 +1,5 @@
-# 🧠 Three Protégé Tools You Should Know but May Not
+# 🧠 Three Protégé Tools You Should Know but May Not (Under Construction!)
+_THIS EXERCISE IS CURRENTLY MISSING MOST OF THE FIGURES. I'M HAVING ISSUES WITH IMAGES AND GITHUB. WILL COMPLETE SOON. Michael_
 
 This presents three tools that are very useful in Protégé but aren't all that obvious and that I didn't discuss in the [Revised Pizza Tutorial](https://www.michaeldebellis.com/post/new-protege-pizza-tutorial) but wish I had. If you are an experienced Protégé user you probably already know these but if you are new to it you may not. I'm going to use the StreamForge Data Catalog ontology for examples. 
 
@@ -31,7 +32,7 @@ Note all the check boxes at the top of this window. They enable you to broaden o
 ### ➤ Finding Where an Entity Is Used
 Suppose I want to find if I've defined values for the object property `has_from_context`. First navigate to that property and select it. Then look to the right. There are usually two tabs visible when you click on an entity: **Annotations **and **Usage**. Annotations is on top by default so it is possible to ignore usage. Just click on the Usage tab and that will bring it to the top and you can see wherever the entity is used. Not only as property values but also in axioms or anything else. See Figure 5. 
 
-<img width="800" height="753" alt="Usage_Example" src="https://github.com/user-attachments/assets/9307fb56-e5d6-454b-80a2-a32d77cd8343" />
+
 
 
 
