@@ -18,7 +18,8 @@ Note that the User class is highlighted. Suppose I wanted to get all the instanc
 
 To check this is easy. First select the User class. Then do Refactor>Rename Entity. You'll see a box with the last part of the IRI which is just User so that's not much help. But if you check the Show Full IRI box in the lower right corner you can see the whole IRI and it is in the Data Product namespace. See Figure 2. Make sure to cancel so you don't change the value. 
 
-<img width="968" height="992" alt="User_IRI" src="https://github.com/user-attachments/assets/c497f84e-cbad-446e-9f74-f8078756d181" />
+<img width="968" height="992" alt="User_IRI" src="https://github.com/user-attachments/assets/d4ab6d5f-e3f3-4cbb-ba34-94a7a0373713" />
+
 
 ### ➤ Searching the Ontology
 As ontologies get larger it gets difficult to remember all the entities. The search tool in Protégé is very useful for this. A subclass of `User `is `Creator`. Suppose I want to find all the entities that have "Creator" either as a label or any other property. Select the magnifying glass icon in the upper right corner. That will bring up a window where you can type a string and as you type, you will continually see results. The more you type the fewer results because you are narrowing down the search space. Figure 3 shows searching the StreamForge knowledge graph for any entity with "Creator" as a value for any property. 
