@@ -20,6 +20,7 @@ Note that the User class is highlighted. Suppose I wanted to get all the instanc
 To check this is easy. First select the User class. Then do Refactor>Rename Entity. You'll see a box with the last part of the IRI which is just User so that's not much help. But if you check the Show Full IRI box in the lower right corner you can see the whole IRI and it is in the Data Product namespace. See Figure 2. Make sure to cancel so you don't change the value. 
 
 
+<img width="875" height="810" alt="Rename_To_Find_IRI" src="https://github.com/user-attachments/assets/dd8053eb-51f1-4776-9204-45f3d2e9b64d" />
 
 
 ### ➤ Searching the Ontology
