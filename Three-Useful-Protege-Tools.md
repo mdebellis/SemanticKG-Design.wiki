@@ -19,19 +19,17 @@ Note that the User class is highlighted. Suppose I wanted to get all the instanc
 
 To check this is easy. First select the User class. Then do Refactor>Rename Entity. You'll see a box with the last part of the IRI which is just User so that's not much help. But if you check the Show Full IRI box in the lower right corner you can see the whole IRI and it is in the Data Product namespace. See Figure 2. Make sure to cancel so you don't change the value. 
 
+<img width="875" height="810" alt="Rename_To_Find_IRI" src="https://github.com/user-attachments/assets/6f0ef687-35fe-4ac3-949f-97980c6c6843" />
 
-<img width="875" height="810" alt="Rename_To_Find_IRI" src="https://github.com/user-attachments/assets/dd8053eb-51f1-4776-9204-45f3d2e9b64d" />
+**Figure 2: Using Refactor>Rename to See Full IRI**
 
 
 ### ➤ Searching the Ontology
 As ontologies get larger it gets difficult to remember all the entities. The search tool in Protégé is very useful for this. A subclass of `User `is `Creator`. Suppose I want to find all the entities that have "Creator" either as a label or any other property. Select the magnifying glass icon in the upper right corner. That will bring up a window where you can type a string and as you type, you will continually see results. The more you type the fewer results because you are narrowing down the search space. Figure 3 shows searching the StreamForge knowledge graph for any entity with "Creator" as a value for any property. 
 
+<img width="1241" height="774" alt="Using_Search" src="https://github.com/user-attachments/assets/119da472-6f95-4a9d-bac0-2b8a39a4ed3b" />
 
-
-
-
-
-<img width="1655" height="1032" alt="Using_Search" src="https://github.com/user-attachments/assets/adae9952-7c48-422b-8459-f3f7d7b9950a" />
+**Figure 3: Using the Search Tool**
 
 
 Note all the check boxes at the top of this window. They enable you to broaden or constrain your search. 
@@ -39,6 +37,10 @@ Note all the check boxes at the top of this window. They enable you to broaden o
 ### ➤ Finding Where an Entity Is Used
 Suppose I want to find if I've defined values for the object property `has_from_context`. First navigate to that property and select it. Then look to the right. There are usually two tabs visible when you click on an entity: **Annotations **and **Usage**. Annotations is on top by default so it is possible to ignore usage. Just click on the Usage tab and that will bring it to the top and you can see wherever the entity is used. Not only as property values but also in axioms or anything else. See Figure 5. 
 
+
+<img width="1368" height="997" alt="Usage_Tab" src="https://github.com/user-attachments/assets/38f4df5a-e741-4783-a5dd-d28ce828b646" />
+
+**Figure 4: The Usage Tab**
 
 
 
