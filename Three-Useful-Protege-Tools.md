@@ -29,8 +29,9 @@ As ontologies get larger it gets difficult to remember all the entities. The sea
 
 
 
-<img width="1655" height="1105" alt="Using_Search" src="https://github.com/user-attachments/assets/b2c41a90-1e65-4af8-aa12-c8d4778ff30d" />
 
+
+<img width="1655" height="1105" alt="Using_Search" src="https://github.com/user-attachments/assets/adae9952-7c48-422b-8459-f3f7d7b9950a" />
 
 
 Note all the check boxes at the top of this window. They enable you to broaden or constrain your search. 
