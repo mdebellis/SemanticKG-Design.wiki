@@ -1,5 +1,6 @@
-# 🧠 Three Protégé Tools You Should Know but May Not (Under Construction!)
-_THIS EXERCISE IS CURRENTLY MISSING MOST OF THE FIGURES. I'M HAVING ISSUES WITH IMAGES AND GITHUB. WILL COMPLETE SOON. Michael_
+# 🧠 Three Protégé Tools You Should Know but May Not 
+
+First,  for some reason GitHub is giving me grief with some of my images. Apologies that the last two are a bit distorted but I think the ideas are still clear. 
 
 This presents three tools that are very useful in Protégé but aren't all that obvious and that I didn't discuss in the [Revised Pizza Tutorial](https://www.michaeldebellis.com/post/new-protege-pizza-tutorial) but wish I had. If you are an experienced Protégé user you probably already know these but if you are new to it you may not. I'm going to use the StreamForge Data Catalog ontology for examples. 
 
