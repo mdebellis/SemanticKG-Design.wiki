@@ -30,4 +30,4 @@ When you click on that you see a very useful message: that points you to line 20
 
 ### ➤ Isn't This Obvious?
 
-I can imagine some people are thinking this is obvious but for a lot of people (including me when this first happened) it isn't. Part of the problem I think is when you get a syntax error it can be kind of disconcerting. Then when you see a message that makes no sense the natural reaction is to panic rather than calmly analyze the message. If you search the the Protégé user support mail archive you will see many messages asking what "No content allowed in prolog" means. 
+I can imagine some people are thinking this is obvious but for a lot of people (including me when this first happened) it isn't. Part of the problem I think is when you get a syntax error it can be kind of disconcerting. Then when you see a message that makes no sense the natural reaction is to panic rather than calmly analyze the message. If you search the the Protégé user support mail archive (which you can do [here](https://mailman.stanford.edu/pipermail/protege-user/) you will see many messages asking what "No content allowed in prolog" means. 
