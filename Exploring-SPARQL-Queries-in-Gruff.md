@@ -141,7 +141,7 @@ WHERE {:Albert_Einstein :has_Social_Relationship ?person.
 
 🖼️ Click **Create Visual Graph**
 
-That's still a mess but there is a lot less uninteresting info. To get a more readable view, select the following from the top level Gruff menu:
+That's still a mess but there is a lot less uninteresting info. The reason is that the `isIRI` Boolean will remove blanks nodes. Remember `FILTER `means that only nodes that satisfy the `FILTER `condition will be shown. Blank nodes are often created when you have axioms for a class and other nested RDF structures. Weeding them out gives a more readable view. SPARQL provides several built-in functions such as `isIRI`, `isLiteral`, and `isNumeric` to test what kind of datatype a SPARQL entity is. These built-in functions are abstract and can usually match many actual datatypes. E.g., `isNumeric` is true if the datatype is `xsd:decimal`, `xsd:integer`, and many others. If you want to test for a specific datatype such as `xsd:decimal` you use: `FILTER(DATATYPE(?value) = xsd:decimal)` Now that you are filtering out things that don't add meaning to the graph, select the following from the top level Gruff menu:
 **`Display> Display a recently selected node`**
 That should bring up a big menu with Einstein somewhere near the top. 
 
