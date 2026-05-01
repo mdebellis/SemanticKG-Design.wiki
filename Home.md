@@ -2,7 +2,7 @@
 
 This Wiki has additional detailed exercises to support the book:
 
-[Additional Exercises](https://github.com/mdebellis/SemanticKG-Design/wiki/Exercises)
+[Additional Exercises & Tips](https://github.com/mdebellis/SemanticKG-Design/wiki/Exercises)
 
 The [Semantic Knowledge Graph Validation Starter Pack](https://github.com/mdebellis/SemanticKG-Design/wiki/Semantic_Knowledge_Graph_Validation_Starter_Pack) provides SHACL shapes and SPARQL queries for some basic best practice validations.  
 
