@@ -1,6 +1,7 @@
-# Additional Exercises 
+# Additional Exercises & Tips
 The AllegroGraph tool provides a free and powerful environment where you can have access to a complete SPARQL and SHACL implementation, as well as the Gruff visualization tool to help you visualize graphs associated with ontologies and SHACL constraints. 
 
+# Exercises
 Exercise 1. [Getting Access to the Community Version of AllegroGraph](https://github.com/mdebellis/SemanticKG-Design/wiki/Getting-Access-to-the-Community-Version-of-AllegroGraph)
 
 Exercise 2. [Load the People Ontology (Traditional WebView)](https://github.com/mdebellis/SemanticKG-Design/wiki/Loading-the-People-Ontology-in-AllegroGraph-(Traditional-Web-View))
@@ -11,4 +12,8 @@ Exercise 4. [SPARQL Queries that Show Interesting Gruff Graphs](https://github.c
 
 Exercise 5. [Debugging Protege Parsing Errors](https://github.com/mdebellis/SemanticKG-Design/wiki/Debugging-Parsing-Errors-in-Prot%C3%A9g%C3%A9)
 
-Exercise 6. [Three Protege Tools That You Should Know](https://github.com/mdebellis/SemanticKG-Design/wiki/Three-Useful-Protege-Tools)
+# Tips
+
+Tip 1. [Three Protege Tools That You Should Know](https://github.com/mdebellis/SemanticKG-Design/wiki/Three-Useful-Protege-Tools)
+
+Tip 2. [How to Best Use ChatGPT to Extend an Ontology](https://github.com/mdebellis/SemanticKG-Design/wiki/How-to-Best-Use-ChatGPT-to-Extend-an-Ontology)
