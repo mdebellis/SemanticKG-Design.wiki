@@ -1,6 +1,6 @@
 # Welcome to the Semantic Knowledge Graph Design wiki!
 
-This Wiki has additional detailed exercises to support the book:
+This Wiki has additional detailed exercises and other materials to support the book:
 
 [Additional Exercises & Tips](https://github.com/mdebellis/SemanticKG-Design/wiki/Exercises)
 
