@@ -209,6 +209,10 @@ Governance is the set of policies, roles, processes, and technical controls that
 
 Graphwise is a commercial knowledge-graph and semantic-AI platform that provides tools for building, managing, and operationalizing Semantic Knowledge Graphs and graph-based analytics. Developed by Graphwise, the platform emphasizes enterprise use cases such as data integration, metadata management, and graph-enhanced AI, including retrieval-augmented generation (RAG). Graphwise supports ontology-driven modeling, semantic enrichment, and scalable graph querying, positioning Semantic Knowledge Graphs as a foundation for interoperable data products and intelligent applications.
 
+## HIPAA
+
+HIPAA (Health Insurance Portability and Accountability Act) is a United States federal law that establishes standards for protecting sensitive health information and regulating how medical data is stored, accessed, and shared. HIPAA includes privacy, security, and breach-notification requirements for healthcare providers, insurers, and related organizations that handle protected health information (PHI). Compliance typically involves access controls, auditing, encryption, and governance policies. In the context of Semantic Knowledge Graphs, HIPAA requirements often influence ontology design, metadata governance, provenance tracking, and fine-grained access control to ensure that healthcare and patient-related data is managed securely and in accordance with regulatory obligations.
+
 ## Horizontal Scaling
 
 Horizontal Scaling (also called scale out) is an approach to increasing system capacity by adding more machines or nodes and distributing data and workload across them. This method supports greater scalability, fault tolerance, and availability than scaling a single machine, making it well suited to large, distributed systems. Horizontal scaling typically relies on techniques such as sharding, replication, and load balancing. In the context of Semantic Knowledge Graphs, horizontal scaling enables large graphs and high query throughput, but it also introduces challenges for global queries and reasoning that require coordination across distributed data.
