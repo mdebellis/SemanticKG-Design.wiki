@@ -218,6 +218,10 @@ Horizontal Scaling (also called scale out) is an approach to increasing system c
 
 the standard markup language used to structure and present content on the World Wide Web. HTML represents documents as a hierarchy of elements, such as headings, paragraphs, links, images, and forms, which browsers interpret to render web pages for human users. By combining a simple, declarative syntax with hyperlinks that connect documents across the Web, HTML provides the foundational structure on which web applications and interactive behaviors implemented with scripting languages are built.
 
+## Idempotent
+
+An operation is idempotent if performing it multiple times produces the same result as performing it once. In other words, after the first successful execution, repeating the operation does not further change the system’s state. Idempotence is an important property in distributed systems, APIs, and data-processing pipelines because it allows operations to be safely retried without creating unintended side effects such as duplicate data or inconsistent state. In the context of Semantic Knowledge Graphs, SPARQL updates, ingestion workflows, and validation processes are often designed to be idempotent so they can be rerun safely during iterative development, automated deployments, or recovery from failures.
+
 ## Implementation
 
 the concrete realization of a design model in a working system, where models are instantiated using specific technologies, tools, and configurations. In the context of semantic knowledge graphs, implementation includes activities such as loading data into a triplestore, configuring reasoning and validation engines, integrating with programming languages or APIs, and building data pipelines that populate and maintain the graph. Implementation translates abstract and design-level decisions into executable artifacts that operate within a particular technical environment.
