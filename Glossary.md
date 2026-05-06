@@ -193,6 +193,10 @@ A Folksonomy is an informal system of classification that emerges from user-gene
 
 Forward chaining starts from known facts in the [*knowledge base*](#knowledge-base) and repeatedly applies [*rules*](#rule) whose antecedents are satisfied, adding their consequents as new facts. This approach is data-driven and is often used when all possible inferences are to be derived from a knowledge base. The Semantic Web Rule system (SWRL) utilizes forward chaining and is part of the [*OWL*](#owl) specification.
 
+## GDPR
+
+GDPR (General Data Protection Regulation) is a European Union regulation governing the collection, processing, storage, and sharing of personal data. It establishes strict requirements for transparency, consent, data minimization, security, and the rights of individuals—including the rights to access, correct, and delete their personal data. GDPR applies not only to organizations within the European Union but also to organizations that process the data of EU residents. In the context of Semantic Knowledge Graphs, GDPR compliance often requires explicit modeling of provenance, consent, data lineage, retention policies, and access controls so that personal data can be governed, audited, and managed consistently across distributed systems and data products.
+
 ## Gist
 
 Gist is a lightweight, reusable upper ontology designed to provide a small set of well-defined, domain-independent concepts for building enterprise Semantic Knowledge Graphs. Developed by Semantic Arts, Gist focuses on practical modeling needs rather than exhaustive philosophical coverage, offering core classes and properties for time, identity, agents, events, and relationships. It is intended to serve as a semantic foundation that domain ontologies can extend while remaining comprehensible and implementable in real-world systems. In the context of Semantic Knowledge Graphs, Gist is often used as a pragmatic alternative to more abstract upper ontologies, supporting interoperability and modeling consistency without imposing excessive conceptual overhead.
