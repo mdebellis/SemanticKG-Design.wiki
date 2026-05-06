@@ -415,6 +415,10 @@ SNOMED CT (Systematized Nomenclature of Medicine—Clinical Terms) is a comprehe
 
 SPARQL Protocol and RDF Query Language. A W3C standard graph query language to query knowledge graphs.
 
+## SPARQL Endpoint. 
+
+A SPARQL Endpoint is a web-accessible service that accepts and executes SPARQL queries against an RDF dataset or Semantic Knowledge Graph. It provides a standardized interface—typically over HTTP—through which applications, tools, and users can retrieve or update graph data using the SPARQL query language. SPARQL endpoints enable interoperability by allowing clients to query semantic data without requiring knowledge of the underlying storage implementation. In the context of Semantic Knowledge Graphs, SPARQL endpoints commonly serve as the primary access layer for analytics, integration, linked-data publishing, and graph-based applications.
+
 ## Sprint
 
 Agile term for a short, time-boxed period (2–3 weeks).
