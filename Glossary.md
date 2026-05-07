@@ -342,6 +342,10 @@ The [*property*](#property) that all object properties are sub-properties of.
 
 A significant process, such as “Design Core Ontology Structure” that will often consist of multiple sprints. Also called an Epic in Agile.
 
+## Polyseme 
+
+In [*Data Mesh*](#Data-Mesh), a polyseme is a business concept that crosses domain boundaries but has domain-specific meanings, attributes, or representations in each bounded context. Examples include terms such as Customer, Account, Artist, or Product: the same word is used across the enterprise, but each domain may define it according to its own responsibilities, lifecycle, identifiers, and business rules. A polyseme should therefore not be forced into a single enterprise-wide definition; instead, its domain-specific meanings should be modeled explicitly and linked through governed mappings where interoperability is needed.
+
 ## Prefix
 
 A short (2-5 letter) indicator preceding a name with a colon (e.g., owl:Thing). A way of defining a namespace so that IRIs can have the same name but be different objects. Also, allows us to refer to IRIs with short names rather than having to enter the entire IRI.
