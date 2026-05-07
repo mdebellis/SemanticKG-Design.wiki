@@ -209,9 +209,17 @@ A Glossary is a curated collection of terms and their definitions that establish
 
 Governance is the set of policies, roles, processes, and technical controls that ensure data and knowledge assets are managed responsibly, consistently, and in compliance with organizational and regulatory requirements. It defines how decisions about data ownership, quality, access, security, and lifecycle are made and enforced. In the context of Semantic Knowledge Graphs, governance is not a separate, final step but a continuous, model-driven capability embedded throughout the data lifecycle. Semantic models, constraints, and provenance metadata enable governance by design, allowing rules for access control, validation, lineage, and accountability to be expressed explicitly and applied automatically across distributed systems.
 
+## GraphQL 
+
+GraphQL is a query language and API specification for requesting and manipulating data through a flexible, strongly typed interface. Originally developed by Meta Platforms, GraphQL allows clients to specify exactly what data they need rather than relying on fixed server-defined responses, reducing over-fetching and under-fetching common in REST-based APIs. GraphQL APIs expose data through a schema that defines available object types, fields, and relationships. Despite its name, GraphQL is not inherently a graph database or semantic technology; it is an API query language that can be implemented over relational databases, property graphs, Semantic Knowledge Graphs, or other data sources. In the context of Semantic Knowledge Graphs, GraphQL is often used as an application-facing access layer that complements SPARQL by providing a developer-friendly interface for consuming semantically integrated data.
+
 ## Graphwise
 
 Graphwise is a commercial knowledge-graph and semantic-AI platform that provides tools for building, managing, and operationalizing Semantic Knowledge Graphs and graph-based analytics. Developed by Graphwise, the platform emphasizes enterprise use cases such as data integration, metadata management, and graph-enhanced AI, including retrieval-augmented generation (RAG). Graphwise supports ontology-driven modeling, semantic enrichment, and scalable graph querying, positioning Semantic Knowledge Graphs as a foundation for interoperable data products and intelligent applications.
+
+## gRPC
+
+gRPC is a high-performance framework for remote procedure calls (RPC) that enables applications to communicate efficiently across distributed systems. Originally developed by Google, gRPC uses HTTP/2 for transport and Protocol Buffers (protobuf) for compact, strongly typed message serialization. Unlike REST, which is resource-oriented, gRPC is procedure-oriented: clients invoke methods on remote services as if they were local function calls. gRPC supports features such as streaming, bidirectional communication, and efficient binary encoding, making it well suited for microservices and real-time systems. In the context of Semantic Knowledge Graphs, gRPC is often used for high-throughput internal services and data pipelines, complementing more semantically oriented interfaces such as SPARQL and GraphQL.
 
 ## HIPAA
 
@@ -382,6 +390,11 @@ A pattern matching language in most programming languages, SPARQL, and other too
 ## Resource
 
 A resource is an abstract item described in a data catalog, representing something that can be discovered, documented, and referenced, such as a dataset, data service, or data product. In this model, DCAT resources provide catalog-level visibility without prescribing internal implementation details.
+
+##REST
+
+REST (Representational State Transfer) is an architectural style for designing networked applications and web APIs using standard HTTP operations such as GET, POST, PUT, and DELETE. REST-based systems organize functionality around resources identified by URLs, with clients interacting with those resources through stateless requests. REST emphasizes simplicity, scalability, and loose coupling between clients and servers, making it one of the most widely used approaches for web services and microservice architectures. In the context of Semantic Knowledge Graphs, REST APIs are commonly used to expose semantic services, data products, and graph operations to applications, often complementing standards such as SPARQL or GraphQL with simpler, task-oriented interfaces.
+
 
 ## Retrieval-Augmented Generation (RAG)
 
