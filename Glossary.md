@@ -179,6 +179,7 @@ Anything in the ontology. A Class, Property, or Individual. Note: not the same a
 ERP (Enterprise Resource Planning) refers to integrated software systems designed to manage and automate core business processes across an organization, such as finance, human resources, supply chain, manufacturing, and procurement. ERP systems typically rely on centralized data models and transactional databases to ensure consistency and operational efficiency across departments. While ERPs provide strong process integration, their schemas and semantics are often tightly coupled to specific applications and vendors. In the context of Semantic Knowledge Graphs, ERP systems are commonly treated as authoritative data sources whose data is semantically integrated, enriched, and contextualized to enable interoperability, analytics, and governance beyond the boundaries of the ERP itself.
 
 ## FIBO
+
 FIBO (the Financial Industry Business Ontology) is a comprehensive, open standard ontology for the financial services industry that provides formally defined concepts, relationships, and constraints covering areas such as securities, organizations, contracts, indices, and market data. It is developed and maintained by the EDM Council and is grounded in formal semantics based on OWL. FIBO is used to promote semantic interoperability, regulatory transparency, and consistent meaning across financial systems. In the context of Semantic Knowledge Graphs, FIBO serves as a domain ontology that can be integrated with enterprise data to support governance, analytics, and compliance through shared, machine-interpretable definitions.
 
 ## First-Order Logic
@@ -228,7 +229,6 @@ HIPAA (Health Insurance Portability and Accountability Act) is a United States f
 ## Horizontal Scaling
 
 Horizontal Scaling (also called scale out) is an approach to increasing system capacity by adding more machines or nodes and distributing data and workload across them. This method supports greater scalability, fault tolerance, and availability than scaling a single machine, making it well suited to large, distributed systems. Horizontal scaling typically relies on techniques such as sharding, replication, and load balancing. In the context of Semantic Knowledge Graphs, horizontal scaling enables large graphs and high query throughput, but it also introduces challenges for global queries and reasoning that require coordination across distributed data.
-
 
 ## HTML (Hypertext Markup Language)
 
@@ -391,7 +391,7 @@ A pattern matching language in most programming languages, SPARQL, and other too
 
 A resource is an abstract item described in a data catalog, representing something that can be discovered, documented, and referenced, such as a dataset, data service, or data product. In this model, DCAT resources provide catalog-level visibility without prescribing internal implementation details.
 
-##REST
+## REST
 
 REST (Representational State Transfer) is an architectural style for designing networked applications and web APIs using standard HTTP operations such as GET, POST, PUT, and DELETE. REST-based systems organize functionality around resources identified by URLs, with clients interacting with those resources through stateless requests. REST emphasizes simplicity, scalability, and loose coupling between clients and servers, making it one of the most widely used approaches for web services and microservice architectures. In the context of Semantic Knowledge Graphs, REST APIs are commonly used to expose semantic services, data products, and graph operations to applications, often complementing standards such as SPARQL or GraphQL with simpler, task-oriented interfaces.
 
