@@ -479,6 +479,10 @@ A model to map OWL entities to a text description that can be saved in a file. T
 
 Semantic Web Rule Language. A very powerful forward chaining rule language that is an extension of OWL. Some concepts that can’t be modeled in OWL can be modeled in SWRL. The classic example is modeling the concept of an uncle or aunt.
 
+## System of Record
+
+A System of Record is the authoritative source responsible for creating, maintaining, and governing a particular set of data within an organization. It is the system whose data is considered official and trusted for operational, legal, or business purposes. Other systems may replicate, cache, transform, or analyze this data, but changes are typically mastered and controlled by the system of record itself. Examples include ERP systems for financial transactions or CRM systems for customer interactions. In the context of Semantic Knowledge Graphs, systems of record are commonly integrated as upstream data sources whose information is semantically enriched, linked, and contextualized without replacing the authoritative operational systems themselves.
+
 ## Taxonomy
 
 A Taxonomy is a structured classification system that organizes concepts into a hierarchy based on broader–narrower (parent–child) relationships. It provides a controlled vocabulary that supports consistent labeling, categorization, and navigation of information. Taxonomies are typically simpler than ontologies, focusing on hierarchical structure rather than rich semantics or formal logic. In the context of Semantic Knowledge Graphs, taxonomies are often implemented using standards such as SKOS and may serve as an entry point to more expressive models, evolving over time into ontologies as additional relationships, constraints, and axioms are introduced.
