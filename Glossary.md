@@ -73,7 +73,7 @@ A class in the Web Ontology Language (OWL) represents a set of individuals that 
 
 ## Context Map Relationship
 
-A context map relationship represents an explicit, reified relationship between two bounded contexts, capturing how they interact, depend on each other, or exchange data. Unlike a simple link, a context map relationship can carry additional semantics such as relationship type, contracts, and interfaces.
+A context map relationship is a concept from [*Domain Driven Design*](#Domain Driven Design (DDD)). It represents an explicit, reified relationship between two bounded contexts, capturing how they interact, depend on each other, or exchange data. Unlike a simple link, a context map relationship can carry additional semantics such as relationship type, contracts, and interfaces.
 
 ## Context Map Relationship Type
 
