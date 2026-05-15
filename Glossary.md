@@ -77,7 +77,7 @@ A context map relationship is a concept from [*Domain Driven Design*](#Domain-Dr
 
 ## Context Map Relationship Type
 
-A context map relationship type characterizes the nature of interaction between bounded contexts, such as upstream–downstream, published language, or anti-corruption layer. These types provide a controlled vocabulary for expressing architectural and organizational coupling patterns in Domain-Driven Design.
+A context map relationship type characterizes the nature of interaction between bounded contexts, such as upstream–downstream, published language, or anti-corruption layer. These types provide a controlled vocabulary for expressing architectural and organizational coupling patterns in [*Domain Driven Design*](#Domain-Driven-Design).
 
 ## Conceptual Model
 
