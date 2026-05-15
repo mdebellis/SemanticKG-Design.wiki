@@ -73,7 +73,7 @@ A class in the Web Ontology Language (OWL) represents a set of individuals that 
 
 ## Context Map Relationship
 
-A context map relationship is a concept from [*Domain Driven Design*](#Domain Driven Design (DDD)). It represents an explicit, reified relationship between two bounded contexts, capturing how they interact, depend on each other, or exchange data. Unlike a simple link, a context map relationship can carry additional semantics such as relationship type, contracts, and interfaces.
+A context map relationship is a concept from [*Domain Driven Design*](#Domain Driven Design). It represents an explicit, reified relationship between two bounded contexts, capturing how they interact, depend on each other, or exchange data. Unlike a simple link, a context map relationship can carry additional semantics such as relationship type, contracts, and interfaces.
 
 ## Context Map Relationship Type
 
@@ -161,7 +161,7 @@ Docker is a containerization platform that packages applications and their depen
 
 A domain is a coherent problem space within an organization that reflects a specific area of business capability, knowledge, and language. Domains provide the conceptual foundation for defining bounded contexts and data products, and align technical systems with business concerns.
 
-## Domain-Driven Design (DDD)
+## Domain-Driven Design
 
 Domain-Driven Design (DDD) is a software design approach that emphasizes modeling software systems around the core business domain and the concepts used by domain experts. DDD promotes the development of a shared, precise vocabulary (known as the ubiquitous language) that is consistently reflected in models, code, and documentation. By structuring systems around bounded contexts and aligning *technical design* with domain semantics, DDD aims to manage complexity, improve communication between technical and non-technical stakeholders, and support the long-term evolution of large, complex systems.
 
