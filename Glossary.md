@@ -491,6 +491,10 @@ A Taxonomy is a structured classification system that organizes concepts into a 
 
 The conceptual level of a Semantic Knowledge Graph. The classes, properties, axioms, and rules. The T stands for Terminology because this level defines the terminology of a domain rather than the specific data in the domain.
 
+## Technical Debt
+
+Technical Debt is the accumulated cost and complexity that result from design or implementation decisions made to achieve short-term goals at the expense of long-term maintainability, scalability, or quality. Examples include rushed implementations, duplicated logic, inadequate testing, inconsistent models, or postponing refactoring and documentation. Like financial debt, technical debt can accelerate initial progress but incurs ongoing “interest” in the form of increased maintenance effort, reduced agility, and greater risk of defects over time. In the context of Semantic Knowledge Graphs, technical debt may arise from poorly defined semantics, inconsistent vocabularies, ad hoc mappings, or insufficient governance, making later integration, reasoning, and evolution of the graph more difficult and costly.
+
 ## TopQuadrant
 
 TopQuadrant is a commercial provider of enterprise semantic-technology tools focused on ontology modeling, data governance, and Semantic Knowledge Graph management. The company develops platforms that support OWL- and SHACL-based modeling, metadata management, data integration, and policy-driven governance for large organizations. TopQuadrant’s tools are commonly used in regulated and data-intensive domains to establish shared semantic models and enforce standards across distributed systems. In the context of Semantic Knowledge Graphs, TopQuadrant is known for emphasizing model-driven governance and standards-based approaches to managing meaning, quality, and compliance at scale.
