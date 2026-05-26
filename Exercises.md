@@ -13,7 +13,7 @@ Exercise 4. [SPARQL Queries that Show Interesting Gruff Graphs](https://github.c
 Exercise 5. [Debugging Protege Parsing Errors](https://github.com/mdebellis/SemanticKG-Design/wiki/Debugging-Parsing-Errors-in-Prot%C3%A9g%C3%A9)
 
 # Tips
-Tip 1. [Using Catalog Files](https://github.com/mdebellis/SemanticKG-Design/wiki/Using%E2%80%90Catalog%E2%80%90Files)
+Tip 1. [Using Catalog Files](https://github.com/mdebellis/SemanticKG-Design/wiki/UsingCatalogFiles)
 
 Tip 2. [The Widoco Local File "Gotcha"](https://github.com/mdebellis/SemanticKG-Design/wiki/WidocoLocalFileTip)
 
