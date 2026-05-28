@@ -32,6 +32,8 @@ Log in using the credentials you created when you set up AllegroGraph. If you us
 - Username: `test`
 - Password: `xyzzy`
 
+If you need help getting access to the Community (Free) version of AllegroGraph go here: [Getting Access to the Community Version of AllegroGraph](https://github.com/mdebellis/SemanticKG-Design/wiki/Getting-Access-to-the-Community-Version-of-AllegroGraph)
+
 ---
 
 ## Step 2: Create a New Repository
