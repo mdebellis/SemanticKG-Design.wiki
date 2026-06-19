@@ -24,3 +24,5 @@ Tip 3. [The Widoco Local File "Gotcha"](https://github.com/mdebellis/SemanticKG-
 Tip 4. [Three Protege Tools That You Should Know](https://github.com/mdebellis/SemanticKG-Design/wiki/Three-Useful-Protege-Tools)
 
 Tip 5. [How to Best Use ChatGPT to Extend an Ontology](https://github.com/mdebellis/SemanticKG-Design/wiki/How-to-Best-Use-ChatGPT-to-Extend-an-Ontology)
+
+Tip 6. [Directional Object Properties](https://github.com/mdebellis/SemanticKG-Design/wiki/DirectionalObjectProperties)
