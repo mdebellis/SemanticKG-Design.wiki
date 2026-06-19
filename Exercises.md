@@ -12,6 +12,8 @@ Exercise 4. [SPARQL Queries that Show Interesting Gruff Graphs](https://github.c
 
 Exercise 5. [Debugging Protege Parsing Errors](https://github.com/mdebellis/SemanticKG-Design/wiki/Debugging-Parsing-Errors-in-Prot%C3%A9g%C3%A9)
 
+Exercise 6. [Defining Tag Values](https://github.com/mdebellis/SemanticKG-Design/wiki/DefiningTagValues)
+
 # Tips
 Tip 1. [Loading Ontology Files from GitHub](https://github.com/mdebellis/SemanticKG-Design/wiki/LoadingOntologyFilesFromGitHub)
 
