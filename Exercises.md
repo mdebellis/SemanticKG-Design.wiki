@@ -14,6 +14,8 @@ Exercise 5. [Debugging Protege Parsing Errors](https://github.com/mdebellis/Sema
 
 Exercise 6. [Defining Tag Values](https://github.com/mdebellis/SemanticKG-Design/wiki/DefiningTagValues)
 
+Exercise 7. [Adding SWRL Rule and Data for the Measurement Pattern](https://github.com/mdebellis/SemanticKG-Design/wiki/SWRLRuleAndDataForTheMeasurementPattern)
+
 # Tips
 Tip 1. [Loading Ontology Files from GitHub](https://github.com/mdebellis/SemanticKG-Design/wiki/LoadingOntologyFilesFromGitHub)
 
