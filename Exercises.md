@@ -30,3 +30,5 @@ Tip 5. [How to Best Use ChatGPT to Extend an Ontology](https://github.com/mdebel
 Tip 6. [Directional Object Properties](https://github.com/mdebellis/SemanticKG-Design/wiki/DirectionalObjectProperties)
 
 Tip 7. [Dublin Core Namespaces](https://github.com/mdebellis/SemanticKG-Design/wiki/DublinCoreNamespaces)
+
+Tip 8. [Basic SPARQL Graph Rewrite Patterns Cheat Sheet](https://github.com/mdebellis/SemanticKG-Design/wiki/BasicSPARQLGraphRewritePatternsCheatSheet)
