@@ -13,10 +13,12 @@ Exercise 4. [SPARQL Queries that Show Interesting Gruff Graphs](https://github.c
 Exercise 5. [Debugging Protege Parsing Errors](https://github.com/mdebellis/SemanticKG-Design/wiki/Debugging-Parsing-Errors-in-Prot%C3%A9g%C3%A9)
 
 # Tips
-Tip 1. [Using Catalog Files](https://github.com/mdebellis/SemanticKG-Design/wiki/UsingCatalogFiles)
+Tip 1. [Loading Ontology Files from GitHub](https://github.com/mdebellis/SemanticKG-Design/wiki/LoadingOntologyFilesFromGitHub)
 
-Tip 2. [The Widoco Local File "Gotcha"](https://github.com/mdebellis/SemanticKG-Design/wiki/WidocoLocalFileTip)
+Tip 2. [Using Catalog Files](https://github.com/mdebellis/SemanticKG-Design/wiki/UsingCatalogFiles)
 
-Tip 3. [Three Protege Tools That You Should Know](https://github.com/mdebellis/SemanticKG-Design/wiki/Three-Useful-Protege-Tools)
+Tip 3. [The Widoco Local File "Gotcha"](https://github.com/mdebellis/SemanticKG-Design/wiki/WidocoLocalFileTip)
 
-Tip 4. [How to Best Use ChatGPT to Extend an Ontology](https://github.com/mdebellis/SemanticKG-Design/wiki/How-to-Best-Use-ChatGPT-to-Extend-an-Ontology)
+Tip 4. [Three Protege Tools That You Should Know](https://github.com/mdebellis/SemanticKG-Design/wiki/Three-Useful-Protege-Tools)
+
+Tip 5. [How to Best Use ChatGPT to Extend an Ontology](https://github.com/mdebellis/SemanticKG-Design/wiki/How-to-Best-Use-ChatGPT-to-Extend-an-Ontology)
