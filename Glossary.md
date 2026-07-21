@@ -354,6 +354,10 @@ In [*Data Mesh*](#Data-Mesh), a polyseme is a business concept that crosses doma
 
 A short (2-5 letter) indicator preceding a name with a colon (e.g., owl:Thing). A way of defining a namespace so that IRIs can have the same name but be different objects. Also, allows us to refer to IRIs with short names rather than having to enter the entire IRI.
 
+## Prefixed Name
+
+The last part of an IRI used with a prefix bound to the ontology IRI. For example the Person class in the People Ontology has the full IRI: https://michaeldebellis.com/people/Person. Assuming a prefix declaration such as: `PREFIX ppl: <https://michaeldebellis.com/people/>` then the prefixed name would be: `ppl:Person`. This is sometimes also referred to as the [*QName*](#QName). QName comes from XML and has the the exact same format: a prefix definition and the part of the IRI that comes after the prefix. However, there are some subtle differences between what you can do with an XML QName and an RDF prefixed name. While almost everyone will know what you mean when you say "QName" the more accurate term is prefixed name. 
+
 ## Prolog 
 
 Prolog (Programming in Logic) is a declarative programming language based on formal logic, in which programs are expressed as facts and rules and computation is performed through logical inference. Rather than specifying control flow explicitly, Prolog answers queries by applying unification and backtracking to determine whether goals can be satisfied by the defined rules. Prolog has historically been used in artificial intelligence and expert systems. In the context of Semantic Knowledge Graphs, Prolog illustrates a rule-based reasoning approach that contrasts with ontology-based reasoning in OWL, which restricts expressiveness to ensure decidability and predictable reasoning behavior.
