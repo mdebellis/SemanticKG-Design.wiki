@@ -356,7 +356,7 @@ A short (2-5 letter) indicator preceding a name with a colon (e.g., owl:Thing). 
 
 ## Prefixed Name
 
-The last part of an IRI used with a prefix bound to the ontology IRI. For example the Person class in the People Ontology has the full IRI: https://michaeldebellis.com/people/Person. Assuming a prefix declaration such as: `PREFIX ppl: <https://michaeldebellis.com/people/>` then the prefixed name would be: `ppl:Person`. This is sometimes also referred to as the [*QName*](#QName). QName comes from XML and has the the exact same format: a prefix definition and the part of the IRI that comes after the prefix. However, there are some subtle differences between what you can do with an XML QName and an RDF prefixed name. While almost everyone will know what you mean when you say "QName" the more accurate term is prefixed name. 
+The last part of an IRI used with a prefix bound to the ontology IRI. For example the Person class in the People Ontology has the full IRI: https://michaeldebellis.com/people/Person. Assuming a prefix declaration such as: `PREFIX ppl: <https://michaeldebellis.com/people/>` then the prefixed name would be: `ppl:Person`. This is sometimes also referred to as the [*QName*](#qname-qualified-name). QName comes from XML and has the the exact same format: a prefix definition and the part of the IRI that comes after the prefix. However, there are some subtle differences between what you can do with an XML QName and an RDF prefixed name. While almost everyone will know what you mean when you say "QName" the more accurate term is prefixed name. 
 
 ## Prolog 
 
@@ -380,7 +380,7 @@ PROV-O (the Provenance Ontology) is a W3C standard ontology that provides a form
 
 ## QName (Qualified Name).  
 
-QName is a compact representation of a full Internationalized Resource Identifier (IRI) consisting of a prefix and a local name separated by a colon (e.g., dcat:Dataset or :Person). The prefix is defined using a namespace declaration and expands to a full IRI. For example, if the prefix : is bound to https://www.michaeldebellis.com/people/, then the QName :Person expands to the IRI https://www.michaeldebellis.com/people/Person. In RDF and SPARQL specifications, QNames are more formally referred to as prefixed names. In the book QNames are shown in `code font` and are used when referring to RDF. E.g., when referring to the Turtle serialization for an ontology or a SPARQL query.  When talking at the OWL level, we still use code font but we don’t use the QName because the QName is about the graph serialization of an ontology not the logical model. Also, when we refer to the entity in the real world that a logical entity or QName models, we use regular font not code font. E.g., “the following SPARQL query finds all the individuals with `rdf:type :Person`. I.e., all the individuals that are in the set defined by the `Person `class. Each individual represents a real or fictitious person. E.g., the individual `Albert_Einstein` is modeled by the RDF node `:Albert_Einstein` and has facts about the person Albert Einstein.”
+QName is an XML term that refers to a prefix that is bound to an IRI and the last part of the IRI. It looks exactly the same as a [Prefixed Name](#Prefixed-Name). However, the correct term in RDF and languages built on RDF such as SHACL and OWL is Prefixed Name. 
 
 ## RDF (Resource Description Framework)
 
