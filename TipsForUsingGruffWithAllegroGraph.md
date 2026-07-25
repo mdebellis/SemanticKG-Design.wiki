@@ -61,7 +61,7 @@ WHERE {:Albert_Einstein :has_social_relationship ?o}
 - Since all the graphed triples point from Einstein we could make the graph a bit more structured by doing a Tree layout from Einstein.
 - Left click on Einstein's node in the graph to select it.
 - Select: Layout>Do tree layout from selected node
-- Now the graph has Einstein at the top and all the properties pointing to his associates. Although he could also be to the left. It depends on the value of another variable. Here's what it looks like on my PC:
+- Now the graph has Einstein as the root of a tree graph. Here's what it looks like on my PC:
 
 
 <img width="524" height="475" alt="Gruff3EinsteinTree" src="https://github.com/user-attachments/assets/3d80d1e7-e34c-484a-a519-e0116e7422c7" />
@@ -71,9 +71,11 @@ WHERE {:Albert_Einstein :has_social_relationship ?o}
 ### ➤ Step 3: Use Different Gruff Options to Manipulate the Graph
 
 - It's possible that your graph has Einstein at the top rather than at the left as mine does. It depends on the Orient tree layout setting of graph layout options. Mine is currently set to display trees horizontally, from left to right. 
-- If I want to have it go the other way, I select: Visual Graph Options> Tree layout options> Orient tree layouts vertically
+- If I want to have it go the other way, I select: Visual Graph Options> Tree layout options> Orient tree layouts vertically:
 
+<img width="1236" height="609" alt="Gruff4TreeLayout" src="https://github.com/user-attachments/assets/ff8a054a-dbc0-463a-8798-7e7d82d17b2e" />
 
+- After changing that value, if I select Einstein again and use him as the root for a tree graph it now looks like this:
 
 <img width="725" height="385" alt="Gruff5VerticalTree" src="https://github.com/user-attachments/assets/b3cb872e-6d35-44b1-b132-7a6b601d0faa" />
 
@@ -88,106 +90,3 @@ WHERE {:Albert_Einstein :has_social_relationship ?o}
 
 ---
 
-### ➤ Step 4: Filter Out `rdf:type` Relationships
-
-To avoid clutter from subclass/type links and focus on other relationships, try this:
-
-1. Return to the **Query View**  
-   **`View > Query View`**
-
-2. Replace the query with:
-
-```
-SELECT *
-WHERE {:Albert_Einstein !rdf:type ?o}
-```
-
-(Again, leave the `PREFIX` statements as-is.)
-
-📌 This will show all connections **except** `rdf:type`, giving a cleaner result for visualization.
-
----
-
-🧩 **Why this matters:**  
-Even in a small ontology like the People Ontology, the class hierarchy (e.g., `Person → Adult → Man` and `Mammal → Human → Employee`) generates many type relationships. Excluding these gives you a clearer view of meaningful links. However, because of the way path operators work, while you can see the results in the results window below the query, you don't have anything that Gruff can create a graph for. 
-
----
-### ➤ Step 5: List all of Einstein's Social Relations
-
-Now let's examine Einstein's social relations. Remember that :has_Social_Relationship is a super property so it is a great way to see all social relations such as spouse, friend, colleague, etc. 
-
-1. Return to the **Query View**  
-   **`View > Query View`**
-
-2. Replace the query with:
-
-```
-SELECT *
-WHERE {:Albert_Einstein :has_Social_Relationship ?person}
-```
-🖼️ Again, to visualize it, click **Create Visual Graph**
-
-Still not a very interesting graph. Now let's get all of Einstein's social relations and all of their social relations:
-1. Return to the **Query View**  
-   **`View > Query View`**
-
-2. Replace the query with:
-
-```
-SELECT *
-WHERE {:Albert_Einstein :has_Social_Relationship ?person.
-       ?person :has_Social_Relationship ?person1.}
-```
-🖼️ Click **Create Visual Graph**
-That's a more interesting graph. You can also use Gruff in countless ways to expand this graph. Here is one way: 
-1. Click right on Alan Turing. 
-2. Select the first of the many pop-up menus: Display Linked Nodes from Menu
-3. Select As Subject (we want to see more triples that have Turing as their subject)
-5. Select **`has social relationship`**
-6. Select All
-That should add **Alonzo Church** and **Claude Shannon** to the graph.
---- 
-### ➤ Step 6: Nodes Connected to Einstein's Social Relations
-Now let's look at all the connections to all of Einstein's social relations:
-1. Go back to:  
-**`View > Query View`**
-2. Replace the query with:
-
-```
-SELECT *
-WHERE {:Albert_Einstein :has_Social_Relationship ?person.
-       ?person :has_Social_Relationship ?person1;
-                ?p ?o.}
-```
-✅ Run the query again.
-
-🖼️ Click **Create Visual Graph**
-
-What you get is probably a big mess because there are lots of blank (anon) nodes and also literals (simple data types like strings). To get a somewhat less messy (but still pretty busy) graph: 
-3. Go back to:  
-**`View > Query View`**
-4. Replace the query with:
-```
-SELECT *
-WHERE {:Albert_Einstein :has_Social_Relationship ?person.
-       ?person :has_Social_Relationship ?person1;
-                ?p ?o. 
-       FILTER (isIRI(?o))}
-```
-✅ Run the query again.
-
-🖼️ Click **Create Visual Graph**
-
-That's still a mess but there is a lot less uninteresting info. The reason is that the `isIRI` Boolean will remove blanks nodes. Remember `FILTER `means that only nodes that satisfy the `FILTER `condition will be shown. Blank nodes are often created when you have axioms for a class and other nested RDF structures. Weeding them out gives a more readable view. SPARQL provides several built-in functions such as `isIRI`, `isLiteral`, and `isNumeric` to test what kind of datatype a SPARQL entity is. These built-in functions are abstract and can usually match many actual datatypes. E.g., `isNumeric` is true if the datatype is `xsd:decimal`, `xsd:integer`, and many others. If you want to test for a specific datatype such as `xsd:decimal` you use: `FILTER(DATATYPE(?value) = xsd:decimal)` Now that you are filtering out things that don't add meaning to the graph, select the following from the top level Gruff menu:
-**`Display> Display a recently selected node`**
-That should bring up a big menu with Einstein somewhere near the top. 
-
-🖼️ Click on **Albert Einstein** from the menu. 
-
-That makes Einstein the currently selected node, again from the top level menu do:
-**`Layout> Do tree layout from selected node`**
-You should now see a big (but shallow) tree showing all the connections from Einstein that looks something like: 
-
-![EinsteinTreeGruff](https://github.com/user-attachments/assets/acb99a4a-7d92-43ad-9815-c3817ab539a5)
---- 
-If you wish continue with more SPARQL queries: Exercise 4. [SPARQL Queries that Show Interesting Gruff Graphs](https://github.com/mdebellis/SemanticKG-Design/wiki/Some-More-Interesting-Gruff-SPARQL-Queries)
