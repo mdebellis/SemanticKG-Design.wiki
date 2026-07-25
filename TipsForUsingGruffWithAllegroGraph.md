@@ -75,9 +75,22 @@ WHERE {:Albert_Einstein :has_social_relationship ?o}
 
 <img width="1236" height="609" alt="Gruff4TreeLayout" src="https://github.com/user-attachments/assets/ff8a054a-dbc0-463a-8798-7e7d82d17b2e" />
 
+
 - After changing that value, if I select Einstein again and use him as the root for a tree graph it now looks like this:
 
+
 <img width="725" height="385" alt="Gruff5VerticalTree" src="https://github.com/user-attachments/assets/b3cb872e-6d35-44b1-b132-7a6b601d0faa" />
+
+
+- Let's expand the graph a bit. Von Neuman knew a lot of people and was associated with many major scientific, mathematic, and engineering achievements in the early 20th century, from inventing Game Theory, to the computer, to the atomic bomb and many more. Of course, this is just a demo graph so most of his achievements aren't in the graph yet. We can see all the objects that currently point to him (i.e., triples where he's the object) as follows:
+- Right click on Von Neumann and select Display Linked Node from menu. 
+- The next menu that comes up gives us two options: 1) As subject 2) As object. It's asking if we want triples where Von Neuman is the subject or the object. Let's select as object. 
+
+
+<img width="744" height="439" alt="Gruff6VonNeumanAsObject" src="https://github.com/user-attachments/assets/0b0c28ee-f9e0-40a9-ad55-86cc2874657d" />
+
+
+<img width="725" height="368" alt="Gruff7VonNeumannEmployers" src="https://github.com/user-attachments/assets/539ac9e2-5bb9-43d3-8c6a-265bf74c3c79" />
 
 
 ✅ Run the query again.
