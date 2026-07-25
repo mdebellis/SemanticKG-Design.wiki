@@ -9,18 +9,21 @@ For help on how to get access to the various free versions of AllegroGraph see:
 For help loading the People Ontology into AllegroGraph see:  
 [Loading the People Ontology into AllegroGraph](https://github.com/mdebellis/SemanticKG-Design/wiki/LoadingThePeopleOntologyIntoAllegroGraph)
 
-Then run the reasoner. Surprisingly, you may not always want to run the reasoner before using Gruff. There can be certain use cases where it is easy to view certain paths without the additional triples created by the reasoner. But usually you do want to run it. Make sure you are focused on the People Ontology. You should be since you just loaded it but to be sure expand the Root folder at the top of the options on the left. You should see 3 options when you do that: root, fedshard, and system. Click on `root`. Note: this is the root in the Root folder, not the Root folder. You should see something similar to the figure below, a list of all your repositories. 
+Next, you want to run the reasoner. Surprisingly, you may not always want to run the reasoner before using Gruff. There can be certain use cases where it is easy to view certain paths without the additional triples created by the reasoner. But usually you do want to run it. 
+
+- Make sure you are focused on the People Ontology. You should be since you just loaded it but to be sure `expand the Root folder at the top of the options on the left`. You should see 3 options when you do that: root, fedshard, and system. `Click on root`. Note: this is the root in the Root folder, not the Root folder. You should see something similar to the figure below, a list of all your repositories. 
 
 <img width="466" height="506" alt="image" src="https://github.com/user-attachments/assets/109bf2c1-295c-4829-a2f9-e0474ed81450" />
-
-- Click on the people repository. 
-- Next click on Repository control in the left control panel
-- Your user name will probably appear in the _Search_ field. Remove that and type "Manage" you will see as you type that the possible menu options pop up and decrease with every letter you type. The only one visible after you type "Manage" will be Manage Repository. Your UI should look similar to this: 
+ 
+- Next `click on Repository control in the left control panel`
+- Your user name will probably appear in the _Search_ field. `Remove that and type "Manage"` you will see as you type that the possible menu options pop up and decrease with every letter you type. The only one visible after you type "Manage" will be Manage Repository. Your UI should look similar to this: 
 
 <img width="302" height="399" alt="image" src="https://github.com/user-attachments/assets/b179b924-ddd9-46f8-899d-d701ecf84bb8" />
 
-- Click on Manage Reasoning
-- That should take you to a page titled `Manage Reasoning`. There should be two large buttons around the middle of the page. A blue button that says `Apply `and a red one to its right labelled `Delete`. `Click the Apply button.`
+- `Click on **Manage Reasoning**`
+- That should take you to a page titled Manage Reasoning. 
+- There should be two large buttons around the middle of the page. A blue button that says **Apply **and a red one to its right labelled **Delete**
+- `Click the Apply button.`
 ---
 
 ### ➤ Step 2: Do a SPARQL Query and View the Results
