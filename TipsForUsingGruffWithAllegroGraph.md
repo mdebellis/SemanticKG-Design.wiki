@@ -11,7 +11,8 @@ For help loading the People Ontology into AllegroGraph see:
 
 Next, you want to run the reasoner. Surprisingly, you may not always want to run the reasoner before using Gruff. There can be certain use cases where it is easy to view certain paths without the additional triples created by the reasoner. But usually you do want to run it. 
 
-- Make sure you are focused on the People Ontology. You should be since you just loaded it but to be sure `expand the Root folder at the top of the options on the left`. You should see 3 options when you do that: root, fedshard, and system. `Click on root`. Note: this is the root in the Root folder, not the Root folder. You should see something similar to the figure below, a list of all your repositories. 
+- Make sure you are focused on the People Ontology. You should be since you just loaded it but to be sure `expand the Root folder at the top of the options on the left`. You should see 3 options when you do that: root, fedshard, and system. 
+- `Click on root`. Note: this is the root in the Root folder, not the Root folder. You should see something similar to the figure below, a list of all your repositories. 
 
 
 <img width="466" height="506" alt="image" src="https://github.com/user-attachments/assets/109bf2c1-295c-4829-a2f9-e0474ed81450" />
@@ -33,7 +34,12 @@ Next, you want to run the reasoner. Surprisingly, you may not always want to run
 ---
 
 ### ➤ Step 2: Do a SPARQL Query and View the Results
-The most common way to create a graph in Gruff is to execute a SPARQL query and visualize the results. Gruff starts with a very basic query. Remove that 
+That should take you to Gruff. There are several different Gruff views you can control from the View menu. If you click on the View menu, the options at the top are all the possible Views. The one with a check next to it is where you currently are. You should see something like this which shows you that you are currently in the Graph view. You want to be in the Query View. That's the View where you can execute a SPARQL query. 
+
+- Use the View menu to change to the Query View.
+- You should be in the Query View. The Query View concists of two main pains. The white area at the top that is where you edit or paste your query. The blue area below it is where any matching data is displayed. 
+- Gruff starts with a very basic query that will display 100 random triples. Remove that 
+- Copy the following prefixes and query into the pane that had the starting query. 
 
 ```
 PREFIX owl:  <http://www.w3.org/2002/07/owl#>
@@ -43,7 +49,7 @@ PREFIX :     <http://michaeldebellis.com/people/>
 
 SELECT *
 WHERE {:Albert_Einstein ?p :Kurt_Godel;
-                         ?p1 }
+                        ?p1 :John_von_Neumann.}
 ```
 
 ✅ Click **Run Query** (the large button above the query box).
