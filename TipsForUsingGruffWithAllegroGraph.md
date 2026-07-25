@@ -13,6 +13,7 @@ Next, you want to run the reasoner. Surprisingly, you may not always want to run
 
 - Make sure you are focused on the People Ontology. You should be since you just loaded it but to be sure `expand the Root folder at the top of the options on the left`. You should see 3 options when you do that: root, fedshard, and system. 
 - `Click on root`. Note: this is the root in the Root folder, not the Root folder. You should see something similar to the figure below, a list of all your repositories. 
+- `Click on the people repository to select it`
 
 
 <img width="466" height="506" alt="image" src="https://github.com/user-attachments/assets/109bf2c1-295c-4829-a2f9-e0474ed81450" />
@@ -53,21 +54,29 @@ WHERE {:Albert_Einstein :has_social_relationship ?o}
 
 ✅ Click **Run Query** (the large button above the query box).
 
-📄 This lists all of **Einstein's** social relation.
-📉 The graph may not be visually interesting at this point, so let’s go further.
+📄 This lists all of **Einstein's** social relations and should look similar to this:
+
+<img width="599" height="470" alt="Gruff2EinsteinSocial" src="https://github.com/user-attachments/assets/157d2e6d-de9f-4328-ab51-812b94f44764" />
+
+- Since all the graphed triples point from Einstein we could make the graph a bit more structured by doing a Tree layout from Einstein.
+- Left click on Einstein's node in the graph to select it.
+- Select: Layout>Do tree layout from selected node
+- Now the graph has Einstein at the top and all the properties pointing to his associates. Although he could also be to the left. It depends on the value of another variable. Here's what it looks like on my PC:
+
+
+<img width="524" height="475" alt="Gruff3EinsteinTree" src="https://github.com/user-attachments/assets/3d80d1e7-e34c-484a-a519-e0116e7422c7" />
 
 ---
 
-### ➤ Step 3: View All Connections from Einstein
+### ➤ Step 3: Use Different Gruff Options to Manipulate the Graph
 
-Replace the previous `SELECT` query with:
+- It's possible that your graph has Einstein at the top rather than at the left as mine does. It depends on the Orient tree layout setting of graph layout options. Mine is currently set to display trees horizontally, from left to right. 
+- If I want to have it go the other way, I select: Visual Graph Options> Tree layout options> Orient tree layouts vertically
 
-```
-SELECT *
-WHERE {:Albert_Einstein ?p ?o}
-```
 
-(Keep the `PREFIX` statements from above.)
+
+<img width="725" height="385" alt="Gruff5VerticalTree" src="https://github.com/user-attachments/assets/b3cb872e-6d35-44b1-b132-7a6b601d0faa" />
+
 
 ✅ Run the query again.
 
