@@ -45,16 +45,15 @@ That should take you to Gruff. There are several different Gruff views you can c
 PREFIX owl:  <http://www.w3.org/2002/07/owl#>
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
 PREFIX rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
-PREFIX :     <http://michaeldebellis.com/people/>
+PREFIX :     <https://michaeldebellis.com/people/>
 
-SELECT *
-WHERE {:Albert_Einstein ?p :Kurt_Godel;
-                        ?p1 :John_von_Neumann.}
+SELECT DISTINCT *
+WHERE {:Albert_Einstein :has_social_relationship ?o}
 ```
 
 ✅ Click **Run Query** (the large button above the query box).
 
-📄 This lists all predicates that connect **Einstein** to **Gödel**.  
+📄 This lists all of **Einstein's** social relation.
 📉 The graph may not be visually interesting at this point, so let’s go further.
 
 ---
