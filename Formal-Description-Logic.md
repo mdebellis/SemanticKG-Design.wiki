@@ -19,3 +19,5 @@ The following table shows the DL symbols, examples from the People ontology in D
 <img width="863" height="709" alt="image" src="https://github.com/user-attachments/assets/0a31ffc8-2810-4c25-8c07-2f6a01732fc0" />
 
 
+<img width="863" height="867" alt="image" src="https://github.com/user-attachments/assets/0d76f75e-f07b-4f17-8341-2cfa434e8139" />
+
