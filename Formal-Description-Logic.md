@@ -15,3 +15,7 @@ The specific DL symbols in this example have the following meanings:
 
 The Description Logic formalism comes from logic and knowledge representation research. It gives a precise foundation for what OWL can express. You can think of it like this: Manchester syntax is for people who want to build ontologies. DL syntax is for people who want to talk with mathematical precision about what OWL can express. In order to keep the table in a readable font, I use CamelCase rather than my normal Underscore_Case.
 The following table shows the DL symbols, examples from the People ontology in DL, what they mean in plain English, along with their Manchester Syntax equivalents. You don’t need to memorize these, but you may come across them, so it is good to have a “cheat sheet” to refer to if you need it.
+
+<img width="863" height="709" alt="image" src="https://github.com/user-attachments/assets/0a31ffc8-2810-4c25-8c07-2f6a01732fc0" />
+
+
