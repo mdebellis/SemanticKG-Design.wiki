@@ -6,3 +6,6 @@ These are some links that I think are especially good for further reading on con
 * [Martin Fowler on Bounded Contexts](https://martinfowler.com/bliki/BoundedContext.html)
 * [Context Map Relations](https://github.com/ddd-crew/context-mapping)
 * [Zhamak Dehghani article on Data Mesh](https://martinfowler.com/articles/data-mesh-principles.html)
+* [Synonyms, IRIs, and Labels in OWL and SKOS](https://www.michaeldebellis.com/post/owlsynonyms)
+* [Using SKOS to Define Mappings](https://www.michaeldebellis.com/post/skosintro)
+* [Implementing N-ary Relations in OWL](https://www.michaeldebellis.com/post/owl-best-practices-implementing-n-ary-relations)
