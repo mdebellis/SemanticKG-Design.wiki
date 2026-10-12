@@ -59,8 +59,8 @@ WHERE {:Albert_Einstein :has_social_relationship ?o}
 <img width="599" height="470" alt="Gruff2EinsteinSocial" src="https://github.com/user-attachments/assets/157d2e6d-de9f-4328-ab51-812b94f44764" />
 
 - Since all the graphed triples point from Einstein we could make the graph a bit more structured by doing a Tree layout from Einstein.
-- Left click on Einstein's node in the graph to select it.
-- Select: Layout>Do tree layout from selected node
+- `Left click on Einstein's node in the graph to select it`.
+- `Select: Layout>Do tree layout from selected node`.
 - Now the graph has Einstein as the root of a tree graph. Here's what it looks like on my PC:
 
 
@@ -71,7 +71,7 @@ WHERE {:Albert_Einstein :has_social_relationship ?o}
 ### ➤ Step 3: Use Menu Options to change the way Gruff Displays Graphs
 
 - It's possible that your graph has Einstein at the top rather than at the left as mine does. It depends on the Orient tree layout setting of graph layout options. Mine is currently set to display trees horizontally, from left to right. There are many ways to control how Gruff displays graphs. Sometimes (e.g., if you have many different edges in the graph) you want to see the label for each edge in the graph. Other times (you have just a few edges and your graph makes a nice tree, e.g. rdfs:subClassOf and rdf:type) the node labels get in the way and the information can best be visualized by color coding the edges. Also, for some types of documents the publisher may want graphics that aren't dependent on color. This exercise shows you some of the ways you can control these options in Gruff. 
-- To start, if you want Tree Layout to go the other way, select: 'Visual Graph Options> Tree layout options> Orient tree layouts vertically'
+- To start, if you want Tree Layout to go the other way, select: `Visual Graph Options> Tree layout options> Orient tree layouts vertically`
 
 <img width="1236" height="609" alt="Gruff4TreeLayout" src="https://github.com/user-attachments/assets/ff8a054a-dbc0-463a-8798-7e7d82d17b2e" />
 
@@ -83,8 +83,8 @@ WHERE {:Albert_Einstein :has_social_relationship ?o}
 
 
 - Let's expand the graph a bit. Von Neuman knew a lot of people and was associated with many major scientific, mathematic, and engineering achievements in the early 20th century, from inventing Game Theory, to the computer, to the atomic bomb and many more. Of course, this is just a demo graph so most of his achievements aren't in the graph yet. We can see all the objects that currently point to him (i.e., triples where he's the object) as follows:
-- 'Right click on Von Neumann and select Display Linked Nodes' from menu. 
-- The next menu that comes up gives us two options: 1) As subject 2) As object. It's asking if we want triples where Von Neuman is the subject or the object. Let's select 'as object'. 
+- `Right click on Von Neumann and select Display Linked Nodes from menu`. 
+- The next menu that comes up gives us two options: 1) As subject 2) As object. It's asking if we want triples where Von Neuman is the subject or the object. Let's `select as object`. 
 
 <img width="744" height="439" alt="Gruff6VonNeumanAsObject" src="https://github.com/user-attachments/assets/0b0c28ee-f9e0-40a9-ad55-86cc2874657d" />
 
@@ -93,11 +93,11 @@ WHERE {:Albert_Einstein :has_social_relationship ?o}
 <img width="725" height="368" alt="Gruff7VonNeumannEmployers" src="https://github.com/user-attachments/assets/539ac9e2-5bb9-43d3-8c6a-265bf74c3c79" />
 
 - In the current graph we are distinguishing between instances of Employee and instances of Person. Employee is a defined class. Any Person who has a value for has_employer is an Employee. In fact most of the people in the graph have employers, however since this is only an ontology meant for learning it is very incomplete. Suppose that we don't want to show the difference between instances of Employee and instances of Person. We can do that by: 
-- Selecting one of the instances (Einstein or Von Neumann) who are instances of Employee with a right click. 'Right click on Von Neumann'. You should see the following options, 'click on Select Preferred Class for Node Type'. 
+- Selecting one of the instances (Einstein or Von Neumann) who are instances of Employee with a right click. `Right click on Von Neumann`. You should see the options below, 'click on Select Preferred Class for Node Type'. 
 
 <img width="1064" height="711" alt="Gruff_Select_Preferred_Type" src="https://github.com/user-attachments/assets/0690eb83-3c67-49fd-9a0f-354adb144efd" />
 
-- That will give you a list of all the classes that Von Neumann is an instance of Select Person:
+- That will give you a list of all the classes that Von Neumann is an instance of `Select Person`:
 
 💡 **Tip:** Those `anon` nodes are **Anonymous Classes** created by OWL axioms.
 
@@ -107,7 +107,24 @@ WHERE {:Albert_Einstein :has_social_relationship ?o}
 
 <img width="770" height="454" alt="Gruff_Select_Preferred_Type2" src="https://github.com/user-attachments/assets/216ee854-b133-4d75-b592-acde79d85517" />
 
-- Suppose you want to increase the font size for the node labels. Select Visual Graph Options>Node Labels>Node Label Font. 
+- Suppose you want to increase the font size for the node labels. `Select Visual Graph Options>Node Labels>Node Label Font`. That allows you to increase or decrease the font side for your labels. 
+- Other useful visualization options include: `Visual Graph Options>Link Labels>Draw Link Labels`. That will add link labels to all the edges in the graph.
+- If you are constrained to just use black and white, you can use link labels and change the color of the edges to be black. 
+- In the pallete on the left, `Right click on has_social_relationship`.
 
+<img width="772" height="482" alt="Gruff_Select_Edge_Color1" src="https://github.com/user-attachments/assets/7092850c-0c66-40f9-8434-0b5939b07d3b" />
+
+- `Select Set Line Color`.
+
+- That will bring up a menu with the current color. Since it is Blue in my environment (it may be different in yours) the Red-Green-Blue values are 0-0-255. To make the edge black change it to 0-0-0.
+
+<img width="1155" height="543" alt="Gruff_Select_Edge_Color2" src="https://github.com/user-attachments/assets/c85c6cd3-fa21-4f2f-864a-c6fedd875866" />
+
+- Make the same change to `is_employer_of`. Right now this isn't very helpful since we can't distinguish the two types of edges. However, (this is for use cases where we are constrained to black and white) we can still differentiate the edges by using dots and dashes. 
+- `Right click on is_employer_of`.  Then `select Set line dashing`. Choose `dot`. Your graph should now look like this:
+
+<img width="789" height="503" alt="Employer_Dots_Gruff" src="https://github.com/user-attachments/assets/07af7008-6864-4f73-a177-df954ad895e4" />
+
+- These are just some of the possible options with Gruff. There are many more you can find to change the appearance and the contents of your graph. 
 ---
 
