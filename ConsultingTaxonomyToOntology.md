@@ -6,7 +6,7 @@ This exercise is for the end of chapter 12, after we've converted the initial co
 If you've been following along you should be able to load the ontology that you created by the end of the chapter. If you want to load the "school solution" start by loading this ontology into AllegroGraph (or some other tool that can draw tree graphs): [Consulting Ontology](https://github.com/mdebellis/SemanticKG-Design/blob/main/chapter_12/consulting_ontology.ttl). After you load the ontology into AllegroGraph then start Gruff on that ontology.
 
 ### ➤ Step 2: Run the Materializer
-You'll need to run the reasoner to get the appropriate semantic relations. After you log the ontology, go to **`Repository Control> Manage Reasoner`** **`Select Manage Reasoner`**. Accept the defaults and then hit the Apply button. You should see a message similar to the one below that says `921 Triples Generated`.
+You'll need to run the reasoner to get the appropriate semantic relations. After you log the ontology, go to **`Repository Control> Manage Reasoner`** **`Select Manage Reasoner`**. Accept the defaults and then hit the Apply button. You should see a message similar to the one below that says `971 Triples Generated`.
 
 <img width="816" height="508" alt="RunReasoner" src="https://github.com/user-attachments/assets/433ca0f0-9757-40f7-9772-e40a0f7cf513" />
 
