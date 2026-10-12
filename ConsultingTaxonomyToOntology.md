@@ -79,7 +79,7 @@ After you paste this query do **`Run Query`** in Gruff and then **`Create Visual
 
 <img width="1362" height="714" alt="Draw_Tree_Graph1" src="https://github.com/user-attachments/assets/475464a3-5bc4-4a6f-8eff-fb143a25c85c" />
 
-With the `Consulting_Firm` node selected do `Layout>Draw Tree Layout From Selected Node`. After you do this, your graph should look much more readable:
+With the `Consulting_Firm` node selected do **`Layout>Draw Tree Layout From Selected Node`**. After you do this, your graph should look much more readable:
 
 <img width="1206" height="961" alt="TreeWMultiplePreds" src="https://github.com/user-attachments/assets/13f8c018-9c9b-4852-a7b4-bef41c6385d2" />
 
