@@ -68,38 +68,46 @@ WHERE {:Albert_Einstein :has_social_relationship ?o}
 
 ---
 
-### ➤ Step 3: Use Different Gruff Options to Manipulate the Graph
+### ➤ Step 3: Use Menu Options to change the way Gruff Displays Graphs
 
-- It's possible that your graph has Einstein at the top rather than at the left as mine does. It depends on the Orient tree layout setting of graph layout options. Mine is currently set to display trees horizontally, from left to right. 
-- If I want to have it go the other way, I select: Visual Graph Options> Tree layout options> Orient tree layouts vertically:
+- It's possible that your graph has Einstein at the top rather than at the left as mine does. It depends on the Orient tree layout setting of graph layout options. Mine is currently set to display trees horizontally, from left to right. There are many ways to control how Gruff displays graphs. Sometimes (e.g., if you have many different edges in the graph) you want to see the label for each edge in the graph. Other times (you have just a few edges and your graph makes a nice tree, e.g. rdfs:subClassOf and rdf:type) the node labels get in the way and the information can best be visualized by color coding the edges. Also, for some types of documents the publisher may want graphics that aren't dependent on color. This exercise shows you some of the ways you can control these options in Gruff. 
+- To start, if you want Tree Layout to go the other way, select: 'Visual Graph Options> Tree layout options> Orient tree layouts vertically'
 
 <img width="1236" height="609" alt="Gruff4TreeLayout" src="https://github.com/user-attachments/assets/ff8a054a-dbc0-463a-8798-7e7d82d17b2e" />
 
 
-- After changing that value, if I select Einstein again and use him as the root for a tree graph it now looks like this:
+- After changing that value, if you select Einstein again and use him as the root for a tree graph it now looks like this:
 
 
 <img width="725" height="385" alt="Gruff5VerticalTree" src="https://github.com/user-attachments/assets/b3cb872e-6d35-44b1-b132-7a6b601d0faa" />
 
 
 - Let's expand the graph a bit. Von Neuman knew a lot of people and was associated with many major scientific, mathematic, and engineering achievements in the early 20th century, from inventing Game Theory, to the computer, to the atomic bomb and many more. Of course, this is just a demo graph so most of his achievements aren't in the graph yet. We can see all the objects that currently point to him (i.e., triples where he's the object) as follows:
-- Right click on Von Neumann and select Display Linked Node from menu. 
-- The next menu that comes up gives us two options: 1) As subject 2) As object. It's asking if we want triples where Von Neuman is the subject or the object. Let's select as object. 
-
+- 'Right click on Von Neumann and select Display Linked Nodes' from menu. 
+- The next menu that comes up gives us two options: 1) As subject 2) As object. It's asking if we want triples where Von Neuman is the subject or the object. Let's select 'as object'. 
 
 <img width="744" height="439" alt="Gruff6VonNeumanAsObject" src="https://github.com/user-attachments/assets/0b0c28ee-f9e0-40a9-ad55-86cc2874657d" />
 
+- That displays the two emplooyers for Von Neumann. 
 
 <img width="725" height="368" alt="Gruff7VonNeumannEmployers" src="https://github.com/user-attachments/assets/539ac9e2-5bb9-43d3-8c6a-265bf74c3c79" />
 
+- In the current graph we are distinguishing between instances of Employee and instances of Person. Employee is a defined class. Any Person who has a value for has_employer is an Employee. In fact most of the people in the graph have employers, however since this is only an ontology meant for learning it is very incomplete. Suppose that we don't want to show the difference between instances of Employee and instances of Person. We can do that by: 
+- Selecting one of the instances (Einstein or Von Neumann) who are instances of Employee with a right click. 'Right click on Von Neumann'. You should see the following options, 'click on Select Preferred Class for Node Type'. 
 
-✅ Run the query again.
+<img width="1064" height="711" alt="Gruff_Select_Preferred_Type" src="https://github.com/user-attachments/assets/0690eb83-3c67-49fd-9a0f-354adb144efd" />
 
-📈 This gives you every node connected to Einstein—much more interesting!
+- That will give you a list of all the classes that Von Neumann is an instance of Select Person:
 
-🖼️ To visualize it, click **Create Visual Graph** (first button above the query results).
+💡 **Tip:** Those `anon` nodes are **Anonymous Classes** created by OWL axioms.
 
-💡 **Tip:** Many `anon` nodes are **Anonymous Classes** created by OWL axioms.
+<img width="544" height="694" alt="Gruff_Select_Preferred_Type1" src="https://github.com/user-attachments/assets/9816bdf0-d796-49e8-9ebd-4a697ab7664d" />
+
+- Now your graph should like like this: 
+
+<img width="770" height="454" alt="Gruff_Select_Preferred_Type2" src="https://github.com/user-attachments/assets/216ee854-b133-4d75-b592-acde79d85517" />
+
+- Suppose you want to increase the font size for the node labels. Select Visual Graph Options>Node Labels>Node Label Font. 
 
 ---
 
