@@ -6,19 +6,16 @@ This exercise is for the end of chapter 12, after we've converted the initial co
 If you've been following along you should be able to load the ontology that you created by the end of the chapter. If you want to load the "school solution" start by loading this ontology into AllegroGraph (or some other tool that can draw tree graphs): [Consulting Ontology](https://github.com/mdebellis/SemanticKG-Design/blob/main/chapter_12/consulting_ontology.ttl). After you load the ontology into AllegroGraph then start Gruff on that ontology.
 
 ### ➤ Step 2: Run the Materializer
-You'll need to run the reasoner to get the appropriate semantic relations. After you log the ontology, go to 
-
-**`Repository Control> Manage Reasoner`** 
+You'll need to run the reasoner to get the appropriate semantic relations. After you log the ontology, go to **`Repository Control> Manage Reasoner`** `Select Manage Reasoner`. Accept the defaults and then hit the Apply button. You should see a message similar to the one below that says "921 Triples Generated".
 
 <img width="816" height="508" alt="RunReasoner" src="https://github.com/user-attachments/assets/433ca0f0-9757-40f7-9772-e40a0f7cf513" />
 
-`Select Manage Reasoner`. Accept the defaults and then hit the Apply button. You should see a message similar to the one below that says "921 Triples Generated".
-
 <img width="1554" height="594" alt="RunReasoner2" src="https://github.com/user-attachments/assets/c4791787-20bc-4044-b787-c484b6cffd71" />
+
 
 ### ➤ Step 3: Run a SPARQL Query in Gruff
 
-While still focused on the Consulting_Ontology, select the Gruff icon from the pallete on the left. This opens the area where SPARQL queries can be written and executed. Paste the following query into the Gruff Query view. This query is also at the bottom of the file: [Chapter 12 Taxonomy Transformations](https://github.com/mdebellis/SemanticKG-Design/blob/main/chapter_12/taxonomy_skos_transformations.sparql):
+While still focused on the `Consulting_Ontology`, select the Gruff icon from the pallete on the left. This opens the area where SPARQL queries can be written and executed. Paste the following query into the Gruff Query view. This query is also at the bottom of the file: [Chapter 12 Taxonomy Transformations](https://github.com/mdebellis/SemanticKG-Design/blob/main/chapter_12/taxonomy_skos_transformations.sparql). 
 
 ```PREFIX :     <https://michaeldebellis.com/consulting_taxonomy/>
 PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
@@ -95,11 +92,11 @@ ORDER BY ?predicate ?subject ?object
 ---
 
 ### ➤ Step 4: Use Tree Layout 
-The initial graph will be a bit of a mess. You should see the `Consulting_Firm` Concept in the center of the graph. Select that node as shown in the following figure:
+After you paste this query do `Run Query` in Gruff and then `Create Visual Graph`. The initial graph will be a bit of a mess. You should see the `Consulting_Firm` Concept in the center of the graph. Select that node as shown in the following figure:
 
 <img width="1362" height="714" alt="Draw_Tree_Graph1" src="https://github.com/user-attachments/assets/475464a3-5bc4-4a6f-8eff-fb143a25c85c" />
 
-With the Consulting_Firm node selected do `Layout>Draw Tree Layout From Selected Node`. After you do this, your graph should look much more readable:
+With the `Consulting_Firm` node selected do `Layout>Draw Tree Layout From Selected Node`. After you do this, your graph should look much more readable:
 
 <img width="1206" height="961" alt="TreeWMultiplePreds" src="https://github.com/user-attachments/assets/13f8c018-9c9b-4852-a7b4-bef41c6385d2" />
 
