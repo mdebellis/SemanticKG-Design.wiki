@@ -18,6 +18,8 @@ Exercise 7. [Defining Tag Values](https://github.com/mdebellis/SemanticKG-Design
 
 Exercise 8. [Adding SWRL Rule and Data for the Measurement Pattern](https://github.com/mdebellis/SemanticKG-Design/wiki/SWRLRuleAndDataForTheMeasurementPattern)
 
+Excercise 9. [Visualizing the Consulting Ontology Taxonomy with the Proper Semantic Relations](https://github.com/mdebellis/SemanticKG-Design/wiki/ConsultingTaxonomyToOntology)
+
 # Tips
 Tip 1. [Loading Ontology Files from GitHub](https://github.com/mdebellis/SemanticKG-Design/wiki/LoadingOntologyFilesFromGitHub)
 
