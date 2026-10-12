@@ -85,15 +85,16 @@ WHERE {:Albert_Einstein :has_social_relationship ?o}
 - Let's expand the graph a bit. Von Neuman knew a lot of people and was associated with many major scientific, mathematic, and engineering achievements in the early 20th century, from inventing Game Theory, to the computer, to the atomic bomb and many more. Of course, this is just a demo graph so most of his achievements aren't in the graph yet. We can see all the objects that currently point to him (i.e., triples where he's the object) as follows:
 - `Right click on Von Neumann and select Display Linked Nodes from menu`. 
 - The next menu that comes up gives us two options: 1) As subject 2) As object. It's asking if we want triples where Von Neuman is the subject or the object. Let's `select as object`. 
+- This menu shows us all the properties that have Von Neumann as an Object. `Select is_employee_of`.
 
 <img width="744" height="439" alt="Gruff6VonNeumanAsObject" src="https://github.com/user-attachments/assets/0b0c28ee-f9e0-40a9-ad55-86cc2874657d" />
 
-- That displays the two emplooyers for Von Neumann. 
+- That displays the two emplooyers for Von Neumann: IBM and the Institute for Advanced Study. 
 
 <img width="725" height="368" alt="Gruff7VonNeumannEmployers" src="https://github.com/user-attachments/assets/539ac9e2-5bb9-43d3-8c6a-265bf74c3c79" />
 
 - In the current graph we are distinguishing between instances of Employee and instances of Person. Employee is a defined class. Any Person who has a value for has_employer is an Employee. In fact most of the people in the graph have employers, however since this is only an ontology meant for learning it is very incomplete. Suppose that we don't want to show the difference between instances of Employee and instances of Person. We can do that by: 
-- Selecting one of the instances (Einstein or Von Neumann) who are instances of Employee with a right click. `Right click on Von Neumann`. You should see the options below, 'click on Select Preferred Class for Node Type'. 
+- Selecting one of the instances (Einstein or Von Neumann) who are instances of Employee with a right click. `Right click on Von Neumann`. You should see the options below, `click on Select Preferred Type for Node Colors`. 
 
 <img width="1064" height="711" alt="Gruff_Select_Preferred_Type" src="https://github.com/user-attachments/assets/0690eb83-3c67-49fd-9a0f-354adb144efd" />
 
@@ -108,7 +109,7 @@ WHERE {:Albert_Einstein :has_social_relationship ?o}
 <img width="770" height="454" alt="Gruff_Select_Preferred_Type2" src="https://github.com/user-attachments/assets/216ee854-b133-4d75-b592-acde79d85517" />
 
 - Suppose you want to increase the font size for the node labels. `Select Visual Graph Options>Node Labels>Node Label Font`. That allows you to increase or decrease the font side for your labels. 
-- Other useful visualization options include: `Visual Graph Options>Link Labels>Draw Link Labels`. That will add link labels to all the edges in the graph.
+- Other useful visualization options include: `Visual Graph Options > Link Labels > Draw Link Labels`. That will add link labels to all the edges in the graph.
 - If you are constrained to just use black and white, you can use link labels and change the color of the edges to be black. 
 - In the pallete on the left, `Right click on has_social_relationship`.
 
