@@ -27,49 +27,72 @@ SELECT DISTINCT ?subject ?predicate ?object
 WHERE {
   {
     # Consulting Firm -> top-level concepts
-    {BIND(:Consulting_Firm AS ?subject)
-     BIND(skos:narrower AS ?predicate)}
+    {
+      BIND(:Consulting_Firm AS ?subject)
+      BIND(skos:narrower AS ?predicate)
+    }
     UNION
     # Deliverable subclasses -> Deliverable
-    {BIND(:Deliverable AS ?object)
-     BIND(rdfs:subClassOf AS ?predicate)}
+    {
+      BIND(:Deliverable AS ?object)
+      BIND(rdfs:subClassOf AS ?predicate)
+    }
     UNION
     # Client instances -> Client
-    {BIND(:Client AS ?object)
-     BIND(rdf:type AS ?predicate)}
+    {
+      BIND(:Client AS ?object)
+      BIND(rdf:type AS ?predicate)
+    }
     UNION
     # Engagement instances -> Engagement
-    {BIND(:Engagement AS ?object)
-     BIND(rdf:type AS ?predicate)}
+    {
+      BIND(:Engagement AS ?object)
+      BIND(rdf:type AS ?predicate)
+    }
     UNION
     # Offering subclasses -> Offering
-    {BIND(:Offering AS ?object)
-     BIND(rdfs:subClassOf AS ?predicate)}
+    {
+      BIND(:Offering AS ?object)
+      BIND(rdfs:subClassOf AS ?predicate)
+    }
     UNION
     # Industry instances -> Industry
-    {BIND(:Industry AS ?object)
-     BIND(rdf:type AS ?predicate)}
+    {
+      BIND(:Industry AS ?object)
+      BIND(rdf:type AS ?predicate)
+    }
     UNION
     # Service Line subclasses -> Service Line
-    {BIND(:Service_Line AS ?object)
-     BIND(rdfs:subClassOf AS ?predicate)}
+    {
+      BIND(:Service_Line AS ?object)
+      BIND(rdfs:subClassOf AS ?predicate)
+    }
     UNION
     # Team subclasses -> Team
-    { BIND(:Team AS ?object)
-      BIND(rdfs:subClassOf AS ?predicate) }
+    {
+      BIND(:Team AS ?object)
+      BIND(rdfs:subClassOf AS ?predicate)
+    }
     UNION
     # Individual engagements -> their direct parts
-    {?subject rdf:type :Engagement .
+    {
+      ?subject rdf:type :Engagement .
       BIND(sulo:hasDirectPart AS ?predicate)
-    } }
+    }
+  }
+
   # Retrieve the triples selected by the bindings above
   ?subject ?predicate ?object .
+
   # Exclude owl:Nothing
   FILTER(?subject != owl:Nothing && ?object != owl:Nothing)
+
   # Keep both endpoints in the consulting taxonomy namespace
   FILTER(
     STRSTARTS(STR(?subject), STR(:)) &&
-    STRSTARTS(STR(?object), STR(:)))}
+    STRSTARTS(STR(?object), STR(:))
+  )
+}
 ORDER BY ?predicate ?subject ?object
 ```
 ---
