@@ -17,7 +17,8 @@ You'll need to run the reasoner to get the appropriate semantic relations. After
 
 While still focused on the `Consulting_Ontology`, select the Gruff icon from the pallete on the left. This opens the area where SPARQL queries can be written and executed. Paste the following query into the Gruff Query view. This query is also at the bottom of the file: [Chapter 12 Taxonomy Transformations](https://github.com/mdebellis/SemanticKG-Design/blob/main/chapter_12/taxonomy_skos_transformations.sparql). 
 
-```PREFIX :     <https://michaeldebellis.com/consulting_taxonomy/>
+```
+PREFIX :     <https://michaeldebellis.com/consulting_taxonomy/>
 PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
 PREFIX rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
@@ -80,7 +81,6 @@ WHERE {
       BIND(sulo:hasDirectPart AS ?predicate)
     }
   }
-
   # Retrieve the triples selected by the bindings above
   ?subject ?predicate ?object .
 
