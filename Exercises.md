@@ -8,7 +8,7 @@ Exercise 2. [Load the People Ontology into AllegroGraph](https://github.com/mdeb
 
 Exercise 3. [Executing and Visualizing Queries in Gruff](https://github.com/mdebellis/SemanticKG-Design/wiki/Exploring-SPARQL-Queries-in-Gruff)
 
-Exercise 4. [Tips for Using Gruff with AllegroGraph](https://github.com/mdebellis/SemanticKG-Design/wiki/TipsForUsingGruffWithAllegroGraph)
+Exercise 4. [Tips for Using Gruff with AllegroGraph](https://github.com/mdebellis/SemanticKG-Design/wiki/Tips-For-Using-Gruff-With-AllegroGraph)
 
 Exercise 5. [SPARQL Queries that Show Interesting Gruff Graphs](https://github.com/mdebellis/SemanticKG-Design/wiki/Some-More-Interesting-Gruff-SPARQL-Queries)
 
