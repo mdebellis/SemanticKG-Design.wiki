@@ -4,7 +4,7 @@ The AllegroGraph tool provides a free and powerful environment where you can hav
 # Exercises
 Exercise 1. [Getting Access to the Community Version of AllegroGraph](https://github.com/mdebellis/SemanticKG-Design/wiki/Getting-Access-to-the-Community-Version-of-AllegroGraph)
 
-Exercise 2. [Load the People Ontology into AllegroGraph](https://github.com/mdebellis/SemanticKG-Design/wiki/LoadingThePeopleOntologyIntoAllegroGraph)
+Exercise 2. [Load the People Ontology into AllegroGraph](https://github.com/mdebellis/SemanticKG-Design/wiki/Loading-The-People-Ontology-Into-AllegroGraph)
 
 Exercise 3. [Executing and Visualizing Queries in Gruff](https://github.com/mdebellis/SemanticKG-Design/wiki/Exploring-SPARQL-Queries-in-Gruff)
 
