@@ -1,4 +1,4 @@
-This page is for random tips for using AllegroGraph's Gruff graphic browser. Write now I just have one but have to start somewhere. 
+This page is for random tips for using AllegroGraph's Gruff graphic browser.  I just have one but have to start somewhere and this page is still being worked on.
 
 # Define A Property to Link to
 OWL instances often have properties with IRIs that can be useful to visit when browsing a graph in Gruff. For example, in the People Ontology the `rdfs:isDefinedBy` property points to articles on Wikipedia about the instance. To see this, lost the people ontology into AllegroGraph, run the reeasoner, start Gruff on the people repository and do the following:
