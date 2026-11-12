@@ -7,7 +7,7 @@ For help on how to get access to the various free versions of AllegroGraph see:
 [Getting Access to the Community Version of AllegroGraph](https://github.com/mdebellis/SemanticKG-Design/wiki/Getting-Access-to-the-Community-Version-of-AllegroGraph)
 
 For help loading the People Ontology into AllegroGraph see:  
-[Loading the People Ontology into AllegroGraph](https://github.com/mdebellis/SemanticKG-Design/wiki/LoadingThePeopleOntologyIntoAllegroGraph)
+[Loading the People Ontology into AllegroGraph](https://github.com/mdebellis/SemanticKG-Design/wiki/Loading-The-People-Ontology-Into-AllegroGraph)
 
 Next, you want to run the reasoner. Surprisingly, you may not always want to run the reasoner before using Gruff. There can be certain use cases where it is easy to view certain paths without the additional triples created by the reasoner. But usually you do want to run it. 
 
