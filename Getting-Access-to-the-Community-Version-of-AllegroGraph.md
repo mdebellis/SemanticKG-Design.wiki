@@ -11,10 +11,10 @@ To log into the AllegroGraph cloud do the following:
 
 That will take you to the login page for the AllegroGraph Cloud. Since you don't have an account select the `Don't have an account? Sign up.` option. Then create an account, login, and you are all set. 
 
-Then, go to exercise 2: 
-[Loading the People Ontology](https://github.com/mdebellis/SemanticKG-Design/wiki/LoadingThePeopleOntologyIntoAllegroGraph))
+Then, go to the exercise for loading the People Ontology into AllegroGraph: 
+[Loading the People Ontology](https://github.com/mdebellis/SemanticKG-Design/wiki/Loading-The-People-Ontology-Into-AllegroGraph)
  
 If you want to use the Docker version instead, it takes a bit more effort. The advantage is you won't get emails if your account is inactive. To use Docker, go to the following link and follow the directions: [AllegroGraph for Docker](https://franz.com/agraph/support/documentation/docker.html) 
 
-Then, go to exercise 2: 
-[Loading the People Ontology](https://github.com/mdebellis/SemanticKG-Design/wiki/LoadingThePeopleOntologyIntoAllegroGraph)
+Then, go to the exercise for loading the People Ontology into AllegroGraph: 
+[Loading the People Ontology](https://github.com/mdebellis/SemanticKG-Design/wiki/Loading-The-People-Ontology-Into-AllegroGraph)
