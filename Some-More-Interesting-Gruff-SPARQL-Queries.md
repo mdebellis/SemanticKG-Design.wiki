@@ -1,6 +1,6 @@
 # 🧠 SPARQL Queries that result in interesting Gruff graphs
 
-The following queries are designed to give some interesting graphic visualizations. To start, load the People Ontology, run the materializer, and open Gruff. If you need a refresher on how to do that revisit: [Exercise 2](https://github.com/mdebellis/SemanticKG-Design/wiki/Tips-For-Using-Gruff-With-AllegroGraph). All the SPARQL queries can be found in: [SPARQL Graph Queries](https://github.com/mdebellis/SemanticKG-Design/blob/main/chapter_3/SPARQL_People_Graph_Queries.ru) Although, you should also be able to copy and paste the queries from this page. 
+The following queries are designed to give some interesting graphic visualizations. To start, load the People Ontology, run the materializer, and open Gruff. If you need a refresher on how to do that revisit: [Tips for Using Gruff with AllegroGraph](https://github.com/mdebellis/SemanticKG-Design/wiki/Tips-For-Using-Gruff-With-AllegroGraph). All the SPARQL queries can be found in: [SPARQL Graph Queries](https://github.com/mdebellis/SemanticKG-Design/blob/main/chapter_3/SPARQL_People_Graph_Queries.ru) Although, you should also be able to copy and paste the queries from this page. 
 
 ### ➤ Step 1: Open the Query View  
 Go to:  
