@@ -15,7 +15,7 @@ You'll need to run the reasoner to get the appropriate semantic relations. After
 
 ### ➤ Step 3: Run the SPARQL Query to view the Tree with Semantic Relations in Gruff
 
-While still focused on the `Consulting_Ontology`, select the Gruff icon from the pallete on the left. This opens the area where SPARQL queries can be written and executed. Paste the following query into the Gruff Query view. This query is also at the bottom of the file: [Chapter 12 Taxonomy Transformations](https://github.com/mdebellis/SemanticKG-Design/blob/main/chapter_12/taxonomy_skos_transformations.sparql). 
+While still focused on the `Consulting_Ontology`, select the Gruff icon from the pallete on the left. This opens the area where SPARQL queries can be written and executed. Paste the following query into the Gruff Query view. This query is also at the bottom of the file: [Chapter 12 Taxonomy SKOS Transformations](https://github.com/mdebellis/SemanticKG-Design/blob/main/chapter_12/taxonomy_skos_transformations.sparql). 
 
 ```
 PREFIX :     <https://michaeldebellis.com/consulting_taxonomy/>
