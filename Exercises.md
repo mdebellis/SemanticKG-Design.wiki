@@ -20,6 +20,8 @@ Exercise 8. [Adding SWRL Rule and Data for the Measurement Pattern](https://gith
 
 Excercise 9. [Visualizing the Consulting Ontology Taxonomy with the Proper Semantic Relations](https://github.com/mdebellis/SemanticKG-Design/wiki/Visualizing-the-Consulting-Taxonomy-To-Ontology)
 
+Excercise 10. [Additional Gruff Tips](https://github.com/mdebellis/SemanticKG-Design/wiki/Additional-Gruff-Tips)
+
 # Tips
 Tip 1. [Loading Ontology Files from GitHub](https://github.com/mdebellis/SemanticKG-Design/wiki/LoadingOntologyFilesFromGitHub)
 
