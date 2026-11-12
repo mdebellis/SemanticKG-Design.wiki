@@ -109,7 +109,7 @@ With the `Consulting_Firm` node selected do **`Layout>Draw Tree Layout From Sele
 
 <img width="1206" height="961" alt="TreeWMultiplePreds" src="https://github.com/user-attachments/assets/13f8c018-9c9b-4852-a7b4-bef41c6385d2" />
 
-If your graph is still a bit hard to visualize, you might want to change some of the default values such as making the font for node labels smaller. You can find options to do that in this exercise: [Tips for Changing Visualization in Gruff](https://github.com/mdebellis/SemanticKG-Design/wiki/TipsForUsingGruffWithAllegroGraph)
+If your graph is still a bit hard to visualize, you might want to change some of the default values such as making the font for node labels smaller. You can find options to do that in this exercise: [Tips for Changing Visualization in Gruff](https://github.com/mdebellis/SemanticKG-Design/wiki/Tips-For-Using-Gruff-With-AllegroGraph)
 
 🧩 **Why this matters:**  
 We can now visualize how the initial taxonomy that was defined only with `skos:narrower` edges now has the same hierarchical structure, but the edges have more semantics than simply skos:narrower such as subclasses, types, and subparts. 
