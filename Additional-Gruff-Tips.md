@@ -19,11 +19,12 @@ SELECT DISTINCT *
 WHERE {?person :has_pet ?pet.}
 ```
 
-If you run this query and then do **Create Visual Graph**, you should see a graph something like the following. 
+If you run this query and then do **Create Visual Graph**, you should see a graph something like the following: 
 
 <img width="1012" height="607" alt="image" src="https://github.com/user-attachments/assets/d48f4066-3e9d-43cd-9c15-e0cd8dd7c143" />
 
-One way to brning some order here is to 
+
+One way to brning some order here is to:
 1. Select a `:Pet` node. 
 2. Then **Right click** and select **Display Linked Node from Menu** followed by **As Subject** 
 3. Select **Type** from the possible values. This should generate a graph from your `:Pet` to its `rdf:type`. 
