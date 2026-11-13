@@ -1,4 +1,4 @@
-This page is for random tips for using AllegroGraph's Gruff graphic browser. The current example shows how to link from nodes to URLs and how to order a graph by linking to a node some subset of the nodes have in common and doing a Tree Layout. 
+This page is for additional tips for using AllegroGraph's Gruff graphic browser. The user is assumed to have done the exercises for loading ontologies into AllegroGraph and running the Materializer reasoner. The current example shows how to link from nodes to URLs and how to order a graph by linking to a node some subset of the nodes have in common and doing a Tree Layout. 
 
 # Define A Property to Link to
 OWL instances often have properties with URLs that can be useful to visit when browsing a graph in Gruff. For example, in the People Ontology the `rdfs:isDefinedBy` property points to articles on Wikipedia about the instance. To see this, lost the people ontology into AllegroGraph, run the reeasoner, start Gruff on the people repository and do the following:
