@@ -1,10 +1,10 @@
-This page is for random tips for using AllegroGraph's Gruff graphic browser.  I just have one but have to start somewhere and this page is still being worked on.
+This page is for random tips for using AllegroGraph's Gruff graphic browser. The current example shows how to link from nodes to URLs and how to order a graph by clicking to a node some subset of the nodes have in common and doing a Tree Layout. 
 
 # Define A Property to Link to
-OWL instances often have properties with IRIs that can be useful to visit when browsing a graph in Gruff. For example, in the People Ontology the `rdfs:isDefinedBy` property points to articles on Wikipedia about the instance. To see this, lost the people ontology into AllegroGraph, run the reeasoner, start Gruff on the people repository and do the following:
+OWL instances often have properties with URLs that can be useful to visit when browsing a graph in Gruff. For example, in the People Ontology the `rdfs:isDefinedBy` property points to articles on Wikipedia about the instance. To see this, lost the people ontology into AllegroGraph, run the reeasoner, start Gruff on the people repository and do the following:
 
 1. Choose Global Options → Node Label Predicates → Custom Predicates for Web Pages.
-2. Paste this full IRI into the dialog, without quotes or angle brackets: `http://www.w3.org/2000/01/rdf-schema#isDefinedBy` 
+2. Paste this full IRI into the dialog, without quotes or angle brackets: `http://www.w3.org/2000/01/rdf-schema#isDefinedBy` Note, you can add more than one property. For the People Ontology you could also add the property: `https://michaeldebellis.com/people/wikidata`.
 3. Accept the dialog. Then hold Ctrl and Shift while left-clicking a node. Gruff will open the URL supplied by that node’s `rdfs:isDefinedBy` property. Left clicking on a node is equivalent to the menu command: `View → Web Interaction → Invoke Web Browser on Node Value`. 
 
 Despite being under “Global Options,” this configuration is remembered per repository. If a node has no matching property, Gruff tries opening the node’s own IRI instead.
