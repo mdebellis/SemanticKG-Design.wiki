@@ -28,8 +28,8 @@ One way to brning some order here is to:
 1. Select a `:Pet` node. 
 2. Then **Right click** and select **Display Linked Node from Menu** followed by **As Subject** 
 3. Select **Type** from the possible values. This should generate a graph from your `:Pet` to its `rdf:type`. 
-4. Now **Right click** on **Pet **and select **Display Linked Node from Menu** followed by **As Object**. That should bring up a list of all the pets. At the top of the menu, there should be an option to** Select All**. Select that option. Now your pets should all have type links to the `:Pet` class. 
+4. Now **Right click** on **Pet** and select **Display Linked Node from Menu** followed by **As Object**. That should bring up a list of all the pets. At the top of the menu, there should be an option to **Select All**. Select that option. Now your pets should all have type links to the `:Pet` class. 
 5. Finally, left click on the **Pet** node to select it. Then select **Layout>Do tree layout from selected node**. Your graph should look something like the following: 
 <img width="899" height="396" alt="image" src="https://github.com/user-attachments/assets/b0842c9e-1ab6-482d-aeb1-a81283cf9c3c" />
 
-Finally, to see that linking is working, do **Control-Shift-Left** on **Spiny Norman**. That should take you to a YouTube video from Monty Python that desribes Spiny Norman. 
+Finally, to see that linking is working, do **Control-Shift-Left** on **Spiny Norman**. That should take you to a YouTube video from Monty Python that desribes the origin of Spiny Norman. 
